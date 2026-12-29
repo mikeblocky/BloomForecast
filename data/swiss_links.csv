@@ -1,0 +1,165 @@
+location,rank,station,km,height_difference,coverage
+Switzerland/Adelboden,0,abo,0.0449,29.0000,1.0000
+Switzerland/Alchenflüh ,0,kop,4.6302,28.0000,1.0000
+Switzerland/Altdorf,0,alt,3.2161,32.0000,1.0000
+Switzerland/Andeer,0,and,1.2428,-2.0000,0.0000
+Switzerland/Appenzell,0,stg,10.4553,-1.0000,1.0000
+Switzerland/Aurigeno,0,otl,8.5167,-17.0000,1.0000
+Switzerland/Azmoos,0,vad,6.3098,23.0000,1.0000
+Switzerland/Ballens,0,bie,4.0801,16.0000,0.0000
+Switzerland/Basel-Binningen,0,bas,0.8318,-1.0000,1.0000
+Switzerland/Bauma,1,tae,12.8945,101.0000,1.0000
+Switzerland/Bellelay,1,dem,16.9424,491.0000,1.0000
+Switzerland/Biel,2,crm,18.7587,60.0000,0.2196
+Switzerland/Birmensdorf,0,sma,10.2697,-104.0000,1.0000
+Switzerland/Blonay,0,vev,5.8926,195.0000,0.0000
+Switzerland/Bondo GR,2,gro,31.1792,501.0000,1.0000
+Switzerland/Boudry,0,neu,10.6389,-35.0000,1.0000
+Switzerland/Brusio-Piazzo,0,rob,9.9100,-228.0000,1.0000
+Switzerland/Buchs,0,vad,4.9768,-7.0000,1.0000
+Switzerland/Cartigny,0,gve,11.6208,-11.0000,1.0000
+Switzerland/Cernier,0,chm,5.4960,-236.0000,1.0000
+Switzerland/Cevio-Cavergno,1,otl,21.4012,63.0000,1.0000
+Switzerland/Changins,0,cgi,0.5845,-23.0000,1.0000
+Switzerland/Chardonne,2,puy,13.4376,44.0000,1.0000
+Switzerland/Chaumont,0,chm,0.0607,14.0000,1.0000
+Switzerland/Chur,0,chu,0.8851,84.0000,1.0000
+Switzerland/Comprovasco / Motto,2,pio,21.4787,-490.0000,1.0000
+Switzerland/Couvet,0,brl,7.2494,-300.0000,1.0000
+Switzerland/Davos-Dorf,0,dav,0.6901,-34.0000,1.0000
+Switzerland/Diessenhofen,0,sha,9.4133,-28.0000,1.0000
+Switzerland/Disentis,0,dis,0.8148,3.0000,1.0000
+Switzerland/Domat / Ems,0,chu,6.8739,24.0000,1.0000
+Switzerland/Dornach,0,bas,6.9293,-16.0000,1.0000
+Switzerland/Döttingen,0,bez,1.8047,24.0000,0.5603
+Switzerland/Echandens,1,puy,9.8527,-34.0000,1.0000
+Switzerland/Edlibach,2,wae,9.1867,265.0000,1.0000
+Switzerland/Einsiedeln,0,ein,0.5980,-1.0000,1.0000
+Switzerland/Elm,0,elm,0.2819,42.0000,1.0000
+Switzerland/Enges,0,chm,2.6611,-316.0000,1.0000
+Switzerland/Entlebuch,0,spf,6.2057,21.0000,0.0000
+Switzerland/Eschen-Boja,0,vad,10.1601,123.0000,1.0000
+Switzerland/Escholzmatt,2,lag,10.5959,166.0000,1.0000
+Switzerland/Estavayer-le-Lac,0,pay,7.8674,-40.0000,1.0000
+Switzerland/Faido,1,pio,9.5051,-275.0000,1.0000
+Switzerland/Fanas,1,rag,12.5353,413.0000,1.0000
+Switzerland/Fiesch,1,ulr,17.9701,-246.0000,1.0000
+Switzerland/Flawil,1,ebk,16.7159,7.0000,1.0000
+Switzerland/Frauenfeld,0,tae,9.0569,-134.0000,1.0000
+Switzerland/Gadmen,0,eng,10.4142,169.0000,1.0000
+Switzerland/Grellingen,0,bas,11.1475,34.0000,1.0000
+Switzerland/Grossdietwil,1,wyn,12.4396,188.0000,1.0000
+Switzerland/Gryon,2,evi,10.6171,618.0000,0.0949
+Switzerland/Grüsch,1,rag,11.5754,153.0000,1.0000
+Switzerland/Gstaad,0,chd,10.8938,72.0000,1.0000
+Switzerland/Gundetswil,0,tae,9.0115,-79.0000,1.0000
+Switzerland/Hallau,0,hll,0.9912,11.0000,1.0000
+Switzerland/Hard b. Weinfelden,0,gut,12.2800,10.0000,1.0000
+Switzerland/Heiden,0,stg,10.4151,24.0000,1.0000
+Switzerland/Herzogenbuchsee,0,wyn,10.1350,28.0000,1.0000
+Switzerland/Hochdorf,2,luz,14.4655,36.0000,1.0000
+Switzerland/Horgen,0,wae,8.7699,-35.0000,1.0000
+Switzerland/Höfen,0,thu,3.8260,150.0000,0.0000
+Switzerland/Jegenstorf II,0,ber,7.2564,-28.0000,1.0000
+Switzerland/Jenaz,1,chu,15.1043,244.0000,1.0000
+Switzerland/Kandersteg,0,abo,8.4186,-146.0000,1.0000
+Switzerland/L'Abergement,2,fre,11.4339,-545.0000,1.0000
+Switzerland/La BrÈvine,0,brl,0.8724,0.0000,1.0000
+Switzerland/La Valsainte,0,plf,12.6997,8.0000,0.3757
+Switzerland/Langnau i.E.,0,lag,0.0000,0.0000,1.0000
+Switzerland/Lanterswil,1,tae,15.1920,31.0000,1.0000
+Switzerland/Laufenburg,2,bez,12.9411,4.0000,0.5603
+Switzerland/Le Locle,0,cdf,4.8368,3.0000,1.0000
+Switzerland/Le SÈpey,1,chd,13.8844,237.0000,1.0000
+Switzerland/Les Diablerets,1,chd,13.9378,72.0000,1.0000
+Switzerland/Les Plans-sur-Bex,2,evi,9.5665,618.0000,0.0949
+Switzerland/Les Ponts-de-Martel,0,brl,9.2348,70.0000,1.0000
+Switzerland/Les Rangiers,0,dem,10.7095,426.0000,1.0000
+Switzerland/Leysin,1,chd,18.3892,222.0000,1.0000
+Switzerland/Leytron,0,sio,9.2233,-2.0000,1.0000
+Switzerland/Liddes,2,evo,28.4793,-475.0000,0.5908
+Switzerland/Liestal,1,bas,12.9913,34.0000,1.0000
+Switzerland/Linthal,0,gla,14.3054,178.0000,1.0000
+Switzerland/Locarno,0,otl,0.8792,-167.0000,1.0000
+Switzerland/Locarno-Monti,0,otl,0.0338,3.0000,1.0000
+Switzerland/Longirod,1,cgi,11.2292,442.0000,1.0000
+Switzerland/Luzern,0,luz,4.2955,126.0000,1.0000
+Switzerland/Martina,0,scu,17.1347,-254.0000,1.0000
+Switzerland/Meiringen I,0,mer,3.2984,311.0000,1.0000
+Switzerland/Mellingen,1,bus,15.2741,-31.0000,0.7581
+Switzerland/Merishausen,0,sha,8.2122,102.0000,1.0000
+Switzerland/Morgins VS,2,evi,14.8819,898.0000,0.0949
+Switzerland/Moudon,2,puy,17.0735,144.0000,1.0000
+Switzerland/Moutier,0,dem,8.4861,91.0000,1.0000
+Switzerland/Mugena,0,lug,7.1719,511.0000,1.0000
+Switzerland/Murg,1,gla,14.0528,-17.0000,1.0000
+"Switzerland/Muri, AG",1,chz,13.2028,107.0000,0.1080
+Switzerland/Möhlin,2,rue,14.3118,-306.0000,0.8701
+Switzerland/Neuch‚tel,0,neu,1.3370,65.0000,1.0000
+Switzerland/Neuhausen,0,sha,0.9446,-3.0000,1.0000
+Switzerland/Näfels,0,gla,6.4273,-77.0000,1.0000
+Switzerland/Oberehrendingen,1,bez,11.2435,164.0000,0.5603
+Switzerland/Oberlangenegg,1,lag,16.1158,166.0000,1.0000
+Switzerland/Oeschberg,0,kop,1.0410,0.0000,1.0000
+Switzerland/Olivone,1,pio,18.6640,-96.0000,1.0000
+Switzerland/Orbe / Bochuz,2,puy,25.3965,29.0000,1.0000
+Switzerland/Orvin,2,crm,16.9967,270.0000,0.2196
+Switzerland/Osogna,1,gro,14.8395,-48.0000,1.0000
+Switzerland/Osterfingen,0,hll,4.7296,-9.0000,1.0000
+Switzerland/Payerne,0,pay,0.0000,0.0000,1.0000
+Switzerland/Posieux,0,gra,1.5948,29.0000,1.0000
+Switzerland/Prato-Sornico,1,pio,13.6319,-240.0000,1.0000
+Switzerland/Rafz,0,sha,9.6954,77.0000,1.0000
+Switzerland/Rancate,0,sbo,3.9815,2.0000,0.9630
+"Switzerland/Raperswilen, TG",0,hai,2.8048,-124.0000,1.0000
+"Switzerland/Reinach, BL",0,bas,5.3485,-13.0000,1.0000
+Switzerland/Ried / Frutigen,1,abo,9.7760,-231.0000,1.0000
+Switzerland/Romanshorn,0,gut,8.4834,-35.0000,1.0000
+Switzerland/Rorschach,1,stg,8.9953,-326.0000,1.0000
+Switzerland/Sagno TI,0,sbo,7.8715,319.0000,0.9630
+Switzerland/Sargans II,0,rag,6.1139,-17.0000,1.0000
+Switzerland/Sarnen,1,luz,16.2162,46.0000,1.0000
+Switzerland/Schiers,1,chu,15.7737,244.0000,1.0000
+Switzerland/Schönenwerd,2,rue,11.9072,-161.0000,0.8701
+Switzerland/Scuol,0,scu,1.0025,-64.0000,1.0000
+Switzerland/Seewil,0,ber,7.6019,7.0000,1.0000
+Switzerland/Seewis Dorf,1,chu,13.0373,404.0000,1.0000
+Switzerland/Sent,0,scu,4.6428,136.0000,1.0000
+Switzerland/Seon,0,bus,7.5896,163.0000,0.7581
+Switzerland/Sihlbrugg,0,wae,7.6785,-5.0000,1.0000
+Switzerland/Silenen,0,alt,12.1575,72.0000,1.0000
+Switzerland/Simplon-Dorf,0,sim,0.2031,10.0000,1.0000
+Switzerland/St. Gallen / Winkeln,0,stg,5.9901,-121.0000,1.0000
+Switzerland/St. Luc,2,mve,13.2190,227.0000,1.0000
+Switzerland/Sta. Maria (Val Mustair),0,smm,0.3440,4.0000,1.0000
+Switzerland/Stampa,1,sia,15.9201,-804.0000,1.0000
+"Switzerland/Stein, AR II",0,stg,6.1335,49.0000,1.0000
+Switzerland/Therwil,0,bas,4.9901,-6.0000,1.0000
+Switzerland/Thusis,2,chu,19.1175,144.0000,1.0000
+Switzerland/Trient,2,evi,15.1873,818.0000,0.0949
+Switzerland/Unterseen,0,int,1.8875,-13.0000,1.0000
+Switzerland/Vallorbe,1,mah,14.6004,415.0000,0.1649
+Switzerland/Vals,2,sbe,17.6883,-389.0000,1.0000
+Switzerland/Vergeletto,0,cim,14.4404,-561.0000,0.9308
+Switzerland/Versoix,0,gve,4.8164,29.0000,1.0000
+Switzerland/Villnachern,1,bus,11.1497,28.0000,0.7581
+Switzerland/Vira / Gambarogno,0,mag,7.2288,7.0000,1.0000
+Switzerland/Visp,0,vis,3.9323,11.0000,1.0000
+"Switzerland/Wald, ZH",2,ebk,14.6116,-3.0000,1.0000
+"Switzerland/Wattwil, SG",0,ebk,1.8535,2.0000,1.0000
+Switzerland/Wengen,1,int,8.5185,722.0000,1.0000
+Switzerland/Wetzikon,2,wae,15.1759,70.0000,1.0000
+"Switzerland/Wil, SG",0,tae,11.7172,61.0000,1.0000
+Switzerland/Wildhaus,0,ebk,20.0453,477.0000,1.0000
+Switzerland/Wiliberg,2,bus,12.2888,263.0000,0.7581
+Switzerland/Winterthur,0,tae,8.3445,41.0000,1.0000
+Switzerland/Wolhusen,2,luz,17.7518,126.0000,1.0000
+Switzerland/Worb BE,0,ber,11.3517,47.0000,1.0000
+Switzerland/Wynau,0,wyn,1.6086,28.0000,1.0000
+Switzerland/Wädenswil,0,wae,0.2982,-5.0000,1.0000
+Switzerland/Zizers,0,chu,7.2608,44.0000,1.0000
+Switzerland/Zofingen,1,wyn,12.3613,18.0000,1.0000
+Switzerland/Zweisimmen,1,chd,19.6418,-63.0000,1.0000
+Switzerland/Zürich-Albisgütli,0,sma,5.4440,-74.0000,1.0000
+Switzerland/Zürich-MeteoSchweiz,0,sma,0.3335,-49.0000,1.0000
+Switzerland/Zürich-Witikon,0,sma,2.9979,16.0000,1.0000

@@ -1,0 +1,991 @@
+region,period,method,subset,actual,early,usual,late
+Japan,2024-25,Agreement,All,early,33,11,0
+Japan,2024-25,Agreement,All,usual,13,36,1
+Japan,2024-25,Agreement,All,late,0,7,3
+Japan,2024-25,Agreement,Unusual,early,26,1,0
+Japan,2024-25,Agreement,Unusual,usual,0,10,1
+Japan,2024-25,Agreement,Unusual,late,0,5,3
+Japan,2024-25,Agreement,2024,early,13,3,0
+Japan,2024-25,Agreement,2024,usual,0,26,1
+Japan,2024-25,Agreement,2024,late,0,6,3
+Japan,2024-25,Agreement,2025,early,20,8,0
+Japan,2024-25,Agreement,2025,usual,13,10,0
+Japan,2024-25,Agreement,2025,late,0,1,0
+Japan,2024-25,Chill,All,early,33,11,0
+Japan,2024-25,Chill,All,usual,13,37,0
+Japan,2024-25,Chill,All,late,0,9,1
+Japan,2024-25,Chill,Unusual,early,26,1,0
+Japan,2024-25,Chill,Unusual,usual,0,11,0
+Japan,2024-25,Chill,Unusual,late,0,7,1
+Japan,2024-25,Chill,2024,early,13,3,0
+Japan,2024-25,Chill,2024,usual,0,27,0
+Japan,2024-25,Chill,2024,late,0,8,1
+Japan,2024-25,Chill,2025,early,20,8,0
+Japan,2024-25,Chill,2025,usual,13,10,0
+Japan,2024-25,Chill,2025,late,0,1,0
+Japan,2024-25,Consensus,All,early,35,9,0
+Japan,2024-25,Consensus,All,usual,16,34,0
+Japan,2024-25,Consensus,All,late,0,9,1
+Japan,2024-25,Consensus,Unusual,early,27,0,0
+Japan,2024-25,Consensus,Unusual,usual,0,11,0
+Japan,2024-25,Consensus,Unusual,late,0,7,1
+Japan,2024-25,Consensus,2024,early,13,3,0
+Japan,2024-25,Consensus,2024,usual,1,26,0
+Japan,2024-25,Consensus,2024,late,0,8,1
+Japan,2024-25,Consensus,2025,early,22,6,0
+Japan,2024-25,Consensus,2025,usual,15,8,0
+Japan,2024-25,Consensus,2025,late,0,1,0
+Japan,2024-25,Local,All,early,33,11,0
+Japan,2024-25,Local,All,usual,13,36,1
+Japan,2024-25,Local,All,late,0,10,0
+Japan,2024-25,Local,Unusual,early,26,1,0
+Japan,2024-25,Local,Unusual,usual,0,11,0
+Japan,2024-25,Local,Unusual,late,0,8,0
+Japan,2024-25,Local,2024,early,13,3,0
+Japan,2024-25,Local,2024,usual,0,26,1
+Japan,2024-25,Local,2024,late,0,9,0
+Japan,2024-25,Local,2025,early,20,8,0
+Japan,2024-25,Local,2025,usual,13,10,0
+Japan,2024-25,Local,2025,late,0,1,0
+Japan,2024-25,Outside priority,All,early,35,9,0
+Japan,2024-25,Outside priority,All,usual,16,34,0
+Japan,2024-25,Outside priority,All,late,0,9,1
+Japan,2024-25,Outside priority,Unusual,early,27,0,0
+Japan,2024-25,Outside priority,Unusual,usual,0,11,0
+Japan,2024-25,Outside priority,Unusual,late,0,7,1
+Japan,2024-25,Outside priority,2024,early,13,3,0
+Japan,2024-25,Outside priority,2024,usual,1,26,0
+Japan,2024-25,Outside priority,2024,late,0,8,1
+Japan,2024-25,Outside priority,2025,early,22,6,0
+Japan,2024-25,Outside priority,2025,usual,15,8,0
+Japan,2024-25,Outside priority,2025,late,0,1,0
+Japan,2024-25,Seasonal,All,early,34,10,0
+Japan,2024-25,Seasonal,All,usual,16,33,1
+Japan,2024-25,Seasonal,All,late,0,7,3
+Japan,2024-25,Seasonal,Unusual,early,26,1,0
+Japan,2024-25,Seasonal,Unusual,usual,0,10,1
+Japan,2024-25,Seasonal,Unusual,late,0,5,3
+Japan,2024-25,Seasonal,2024,early,13,3,0
+Japan,2024-25,Seasonal,2024,usual,1,25,1
+Japan,2024-25,Seasonal,2024,late,0,6,3
+Japan,2024-25,Seasonal,2025,early,21,7,0
+Japan,2024-25,Seasonal,2025,usual,15,8,0
+Japan,2024-25,Seasonal,2025,late,0,1,0
+Japan,2024-25,Selected,All,early,33,11,0
+Japan,2024-25,Selected,All,usual,13,37,0
+Japan,2024-25,Selected,All,late,0,9,1
+Japan,2024-25,Selected,Unusual,early,26,1,0
+Japan,2024-25,Selected,Unusual,usual,0,11,0
+Japan,2024-25,Selected,Unusual,late,0,7,1
+Japan,2024-25,Selected,2024,early,13,3,0
+Japan,2024-25,Selected,2024,usual,0,27,0
+Japan,2024-25,Selected,2024,late,0,8,1
+Japan,2024-25,Selected,2025,early,20,8,0
+Japan,2024-25,Selected,2025,usual,13,10,0
+Japan,2024-25,Selected,2025,late,0,1,0
+Japan,2024-25,combined500,All,early,30,14,0
+Japan,2024-25,combined500,All,usual,12,38,0
+Japan,2024-25,combined500,All,late,0,10,0
+Japan,2024-25,combined500,Unusual,early,26,1,0
+Japan,2024-25,combined500,Unusual,usual,0,11,0
+Japan,2024-25,combined500,Unusual,late,0,8,0
+Japan,2024-25,combined500,2024,early,13,3,0
+Japan,2024-25,combined500,2024,usual,0,27,0
+Japan,2024-25,combined500,2024,late,0,9,0
+Japan,2024-25,combined500,2025,early,17,11,0
+Japan,2024-25,combined500,2025,usual,12,11,0
+Japan,2024-25,combined500,2025,late,0,1,0
+Japan,2024-25,full50,All,early,32,12,0
+Japan,2024-25,full50,All,usual,12,38,0
+Japan,2024-25,full50,All,late,0,7,3
+Japan,2024-25,full50,Unusual,early,27,0,0
+Japan,2024-25,full50,Unusual,usual,0,11,0
+Japan,2024-25,full50,Unusual,late,0,5,3
+Japan,2024-25,full50,2024,early,13,3,0
+Japan,2024-25,full50,2024,usual,0,27,0
+Japan,2024-25,full50,2024,late,0,6,3
+Japan,2024-25,full50,2025,early,19,9,0
+Japan,2024-25,full50,2025,usual,12,11,0
+Japan,2024-25,full50,2025,late,0,1,0
+Japan,2024-25,mean,All,early,32,12,0
+Japan,2024-25,mean,All,usual,16,34,0
+Japan,2024-25,mean,All,late,0,10,0
+Japan,2024-25,mean,Unusual,early,26,1,0
+Japan,2024-25,mean,Unusual,usual,2,9,0
+Japan,2024-25,mean,Unusual,late,0,8,0
+Japan,2024-25,mean,2024,early,13,3,0
+Japan,2024-25,mean,2024,usual,2,25,0
+Japan,2024-25,mean,2024,late,0,9,0
+Japan,2024-25,mean,2025,early,19,9,0
+Japan,2024-25,mean,2025,usual,14,9,0
+Japan,2024-25,mean,2025,late,0,1,0
+Japan,2024-25,trees,All,early,35,9,0
+Japan,2024-25,trees,All,usual,16,32,2
+Japan,2024-25,trees,All,late,1,8,1
+Japan,2024-25,trees,Unusual,early,26,1,0
+Japan,2024-25,trees,Unusual,usual,0,10,1
+Japan,2024-25,trees,Unusual,late,0,7,1
+Japan,2024-25,trees,2024,early,13,3,0
+Japan,2024-25,trees,2024,usual,0,25,2
+Japan,2024-25,trees,2024,late,0,8,1
+Japan,2024-25,trees,2025,early,22,6,0
+Japan,2024-25,trees,2025,usual,16,7,0
+Japan,2024-25,trees,2025,late,1,0,0
+Japan,2026,Agreement,All,early,34,0,0
+Japan,2026,Agreement,All,usual,8,8,0
+Japan,2026,Agreement,All,late,0,0,0
+Japan,2026,Agreement,Unusual,early,22,0,0
+Japan,2026,Agreement,Unusual,usual,7,3,0
+Japan,2026,Agreement,Unusual,late,0,0,0
+Japan,2026,Agreement,2026,early,34,0,0
+Japan,2026,Agreement,2026,usual,8,8,0
+Japan,2026,Agreement,2026,late,0,0,0
+Japan,2026,Chill,All,early,34,0,0
+Japan,2026,Chill,All,usual,8,8,0
+Japan,2026,Chill,All,late,0,0,0
+Japan,2026,Chill,Unusual,early,22,0,0
+Japan,2026,Chill,Unusual,usual,7,3,0
+Japan,2026,Chill,Unusual,late,0,0,0
+Japan,2026,Chill,2026,early,34,0,0
+Japan,2026,Chill,2026,usual,8,8,0
+Japan,2026,Chill,2026,late,0,0,0
+Japan,2026,Consensus,All,early,34,0,0
+Japan,2026,Consensus,All,usual,10,6,0
+Japan,2026,Consensus,All,late,0,0,0
+Japan,2026,Consensus,Unusual,early,22,0,0
+Japan,2026,Consensus,Unusual,usual,8,2,0
+Japan,2026,Consensus,Unusual,late,0,0,0
+Japan,2026,Consensus,2026,early,34,0,0
+Japan,2026,Consensus,2026,usual,10,6,0
+Japan,2026,Consensus,2026,late,0,0,0
+Japan,2026,Local,All,early,34,0,0
+Japan,2026,Local,All,usual,12,4,0
+Japan,2026,Local,All,late,0,0,0
+Japan,2026,Local,Unusual,early,22,0,0
+Japan,2026,Local,Unusual,usual,9,1,0
+Japan,2026,Local,Unusual,late,0,0,0
+Japan,2026,Local,2026,early,34,0,0
+Japan,2026,Local,2026,usual,12,4,0
+Japan,2026,Local,2026,late,0,0,0
+Japan,2026,Outside priority,All,early,34,0,0
+Japan,2026,Outside priority,All,usual,10,6,0
+Japan,2026,Outside priority,All,late,0,0,0
+Japan,2026,Outside priority,Unusual,early,22,0,0
+Japan,2026,Outside priority,Unusual,usual,8,2,0
+Japan,2026,Outside priority,Unusual,late,0,0,0
+Japan,2026,Outside priority,2026,early,34,0,0
+Japan,2026,Outside priority,2026,usual,10,6,0
+Japan,2026,Outside priority,2026,late,0,0,0
+Japan,2026,Seasonal,All,early,34,0,0
+Japan,2026,Seasonal,All,usual,6,10,0
+Japan,2026,Seasonal,All,late,0,0,0
+Japan,2026,Seasonal,Unusual,early,22,0,0
+Japan,2026,Seasonal,Unusual,usual,5,5,0
+Japan,2026,Seasonal,Unusual,late,0,0,0
+Japan,2026,Seasonal,2026,early,34,0,0
+Japan,2026,Seasonal,2026,usual,6,10,0
+Japan,2026,Seasonal,2026,late,0,0,0
+Japan,2026,Selected,All,early,34,0,0
+Japan,2026,Selected,All,usual,8,8,0
+Japan,2026,Selected,All,late,0,0,0
+Japan,2026,Selected,Unusual,early,22,0,0
+Japan,2026,Selected,Unusual,usual,7,3,0
+Japan,2026,Selected,Unusual,late,0,0,0
+Japan,2026,Selected,2026,early,34,0,0
+Japan,2026,Selected,2026,usual,8,8,0
+Japan,2026,Selected,2026,late,0,0,0
+Japan,2026,combined500,All,early,34,0,0
+Japan,2026,combined500,All,usual,14,2,0
+Japan,2026,combined500,All,late,0,0,0
+Japan,2026,combined500,Unusual,early,22,0,0
+Japan,2026,combined500,Unusual,usual,10,0,0
+Japan,2026,combined500,Unusual,late,0,0,0
+Japan,2026,combined500,2026,early,34,0,0
+Japan,2026,combined500,2026,usual,14,2,0
+Japan,2026,combined500,2026,late,0,0,0
+Japan,2026,full50,All,early,34,0,0
+Japan,2026,full50,All,usual,10,6,0
+Japan,2026,full50,All,late,0,0,0
+Japan,2026,full50,Unusual,early,22,0,0
+Japan,2026,full50,Unusual,usual,7,3,0
+Japan,2026,full50,Unusual,late,0,0,0
+Japan,2026,full50,2026,early,34,0,0
+Japan,2026,full50,2026,usual,10,6,0
+Japan,2026,full50,2026,late,0,0,0
+Japan,2026,mean,All,early,34,0,0
+Japan,2026,mean,All,usual,14,2,0
+Japan,2026,mean,All,late,0,0,0
+Japan,2026,mean,Unusual,early,22,0,0
+Japan,2026,mean,Unusual,usual,10,0,0
+Japan,2026,mean,Unusual,late,0,0,0
+Japan,2026,mean,2026,early,34,0,0
+Japan,2026,mean,2026,usual,14,2,0
+Japan,2026,mean,2026,late,0,0,0
+Japan,2026,trees,All,early,34,0,0
+Japan,2026,trees,All,usual,8,8,0
+Japan,2026,trees,All,late,0,0,0
+Japan,2026,trees,Unusual,early,22,0,0
+Japan,2026,trees,Unusual,usual,6,4,0
+Japan,2026,trees,Unusual,late,0,0,0
+Japan,2026,trees,2026,early,34,0,0
+Japan,2026,trees,2026,usual,8,8,0
+Japan,2026,trees,2026,late,0,0,0
+South Korea,2023-26,Agreement,All,early,31,9,0
+South Korea,2023-26,Agreement,All,usual,6,24,11
+South Korea,2023-26,Agreement,All,late,1,2,2
+South Korea,2023-26,Agreement,Unusual,early,15,0,0
+South Korea,2023-26,Agreement,Unusual,usual,0,3,0
+South Korea,2023-26,Agreement,Unusual,late,0,0,0
+South Korea,2023-26,Agreement,2023,early,18,1,0
+South Korea,2023-26,Agreement,2023,usual,1,1,0
+South Korea,2023-26,Agreement,2023,late,0,0,0
+South Korea,2023-26,Agreement,2024,early,6,2,0
+South Korea,2023-26,Agreement,2024,usual,1,10,1
+South Korea,2023-26,Agreement,2024,late,0,2,0
+South Korea,2023-26,Agreement,2025,early,2,1,0
+South Korea,2023-26,Agreement,2025,usual,4,5,9
+South Korea,2023-26,Agreement,2025,late,1,0,0
+South Korea,2023-26,Agreement,2026,early,5,5,0
+South Korea,2023-26,Agreement,2026,usual,0,8,1
+South Korea,2023-26,Agreement,2026,late,0,0,2
+South Korea,2023-26,Chill,All,early,19,21,0
+South Korea,2023-26,Chill,All,usual,3,36,2
+South Korea,2023-26,Chill,All,late,0,4,1
+South Korea,2023-26,Chill,Unusual,early,13,2,0
+South Korea,2023-26,Chill,Unusual,usual,0,3,0
+South Korea,2023-26,Chill,Unusual,late,0,0,0
+South Korea,2023-26,Chill,2023,early,14,5,0
+South Korea,2023-26,Chill,2023,usual,0,2,0
+South Korea,2023-26,Chill,2023,late,0,0,0
+South Korea,2023-26,Chill,2024,early,2,6,0
+South Korea,2023-26,Chill,2024,usual,0,12,0
+South Korea,2023-26,Chill,2024,late,0,2,0
+South Korea,2023-26,Chill,2025,early,0,3,0
+South Korea,2023-26,Chill,2025,usual,3,13,2
+South Korea,2023-26,Chill,2025,late,0,1,0
+South Korea,2023-26,Chill,2026,early,3,7,0
+South Korea,2023-26,Chill,2026,usual,0,9,0
+South Korea,2023-26,Chill,2026,late,0,1,1
+South Korea,2023-26,Consensus,All,early,28,12,0
+South Korea,2023-26,Consensus,All,usual,5,33,3
+South Korea,2023-26,Consensus,All,late,1,4,0
+South Korea,2023-26,Consensus,Unusual,early,15,0,0
+South Korea,2023-26,Consensus,Unusual,usual,0,3,0
+South Korea,2023-26,Consensus,Unusual,late,0,0,0
+South Korea,2023-26,Consensus,2023,early,19,0,0
+South Korea,2023-26,Consensus,2023,usual,2,0,0
+South Korea,2023-26,Consensus,2023,late,0,0,0
+South Korea,2023-26,Consensus,2024,early,3,5,0
+South Korea,2023-26,Consensus,2024,usual,0,12,0
+South Korea,2023-26,Consensus,2024,late,0,2,0
+South Korea,2023-26,Consensus,2025,early,1,2,0
+South Korea,2023-26,Consensus,2025,usual,3,12,3
+South Korea,2023-26,Consensus,2025,late,1,0,0
+South Korea,2023-26,Consensus,2026,early,5,5,0
+South Korea,2023-26,Consensus,2026,usual,0,9,0
+South Korea,2023-26,Consensus,2026,late,0,2,0
+South Korea,2023-26,Local,All,early,22,18,0
+South Korea,2023-26,Local,All,usual,4,36,1
+South Korea,2023-26,Local,All,late,0,4,1
+South Korea,2023-26,Local,Unusual,early,14,1,0
+South Korea,2023-26,Local,Unusual,usual,0,3,0
+South Korea,2023-26,Local,Unusual,late,0,0,0
+South Korea,2023-26,Local,2023,early,15,4,0
+South Korea,2023-26,Local,2023,usual,1,1,0
+South Korea,2023-26,Local,2023,late,0,0,0
+South Korea,2023-26,Local,2024,early,2,6,0
+South Korea,2023-26,Local,2024,usual,0,12,0
+South Korea,2023-26,Local,2024,late,0,2,0
+South Korea,2023-26,Local,2025,early,2,1,0
+South Korea,2023-26,Local,2025,usual,3,14,1
+South Korea,2023-26,Local,2025,late,0,1,0
+South Korea,2023-26,Local,2026,early,3,7,0
+South Korea,2023-26,Local,2026,usual,0,9,0
+South Korea,2023-26,Local,2026,late,0,1,1
+South Korea,2023-26,Outside priority,All,early,28,12,0
+South Korea,2023-26,Outside priority,All,usual,5,33,3
+South Korea,2023-26,Outside priority,All,late,1,4,0
+South Korea,2023-26,Outside priority,Unusual,early,15,0,0
+South Korea,2023-26,Outside priority,Unusual,usual,0,3,0
+South Korea,2023-26,Outside priority,Unusual,late,0,0,0
+South Korea,2023-26,Outside priority,2023,early,19,0,0
+South Korea,2023-26,Outside priority,2023,usual,2,0,0
+South Korea,2023-26,Outside priority,2023,late,0,0,0
+South Korea,2023-26,Outside priority,2024,early,3,5,0
+South Korea,2023-26,Outside priority,2024,usual,0,12,0
+South Korea,2023-26,Outside priority,2024,late,0,2,0
+South Korea,2023-26,Outside priority,2025,early,1,2,0
+South Korea,2023-26,Outside priority,2025,usual,3,12,3
+South Korea,2023-26,Outside priority,2025,late,1,0,0
+South Korea,2023-26,Outside priority,2026,early,5,5,0
+South Korea,2023-26,Outside priority,2026,usual,0,9,0
+South Korea,2023-26,Outside priority,2026,late,0,2,0
+South Korea,2023-26,Seasonal,All,early,25,15,0
+South Korea,2023-26,Seasonal,All,usual,3,29,9
+South Korea,2023-26,Seasonal,All,late,1,4,0
+South Korea,2023-26,Seasonal,Unusual,early,14,1,0
+South Korea,2023-26,Seasonal,Unusual,usual,0,3,0
+South Korea,2023-26,Seasonal,Unusual,late,0,0,0
+South Korea,2023-26,Seasonal,2023,early,19,0,0
+South Korea,2023-26,Seasonal,2023,usual,1,1,0
+South Korea,2023-26,Seasonal,2023,late,0,0,0
+South Korea,2023-26,Seasonal,2024,early,6,2,0
+South Korea,2023-26,Seasonal,2024,usual,2,10,0
+South Korea,2023-26,Seasonal,2024,late,1,1,0
+South Korea,2023-26,Seasonal,2025,early,0,3,0
+South Korea,2023-26,Seasonal,2025,usual,0,9,9
+South Korea,2023-26,Seasonal,2025,late,0,1,0
+South Korea,2023-26,Seasonal,2026,early,0,10,0
+South Korea,2023-26,Seasonal,2026,usual,0,9,0
+South Korea,2023-26,Seasonal,2026,late,0,2,0
+South Korea,2023-26,Selected,All,early,31,9,0
+South Korea,2023-26,Selected,All,usual,6,29,6
+South Korea,2023-26,Selected,All,late,1,2,2
+South Korea,2023-26,Selected,Unusual,early,15,0,0
+South Korea,2023-26,Selected,Unusual,usual,0,3,0
+South Korea,2023-26,Selected,Unusual,late,0,0,0
+South Korea,2023-26,Selected,2023,early,18,1,0
+South Korea,2023-26,Selected,2023,usual,1,1,0
+South Korea,2023-26,Selected,2023,late,0,0,0
+South Korea,2023-26,Selected,2024,early,6,2,0
+South Korea,2023-26,Selected,2024,usual,1,10,1
+South Korea,2023-26,Selected,2024,late,0,2,0
+South Korea,2023-26,Selected,2025,early,2,1,0
+South Korea,2023-26,Selected,2025,usual,4,10,4
+South Korea,2023-26,Selected,2025,late,1,0,0
+South Korea,2023-26,Selected,2026,early,5,5,0
+South Korea,2023-26,Selected,2026,usual,0,8,1
+South Korea,2023-26,Selected,2026,late,0,0,2
+South Korea,2023-26,combined500,All,early,26,14,0
+South Korea,2023-26,combined500,All,usual,3,38,0
+South Korea,2023-26,combined500,All,late,0,5,0
+South Korea,2023-26,combined500,Unusual,early,14,1,0
+South Korea,2023-26,combined500,Unusual,usual,0,3,0
+South Korea,2023-26,combined500,Unusual,late,0,0,0
+South Korea,2023-26,combined500,2023,early,19,0,0
+South Korea,2023-26,combined500,2023,usual,1,1,0
+South Korea,2023-26,combined500,2023,late,0,0,0
+South Korea,2023-26,combined500,2024,early,2,6,0
+South Korea,2023-26,combined500,2024,usual,0,12,0
+South Korea,2023-26,combined500,2024,late,0,2,0
+South Korea,2023-26,combined500,2025,early,1,2,0
+South Korea,2023-26,combined500,2025,usual,2,16,0
+South Korea,2023-26,combined500,2025,late,0,1,0
+South Korea,2023-26,combined500,2026,early,4,6,0
+South Korea,2023-26,combined500,2026,usual,0,9,0
+South Korea,2023-26,combined500,2026,late,0,2,0
+South Korea,2023-26,full50,All,early,24,16,0
+South Korea,2023-26,full50,All,usual,3,34,4
+South Korea,2023-26,full50,All,late,0,5,0
+South Korea,2023-26,full50,Unusual,early,14,1,0
+South Korea,2023-26,full50,Unusual,usual,1,2,0
+South Korea,2023-26,full50,Unusual,late,0,0,0
+South Korea,2023-26,full50,2023,early,16,3,0
+South Korea,2023-26,full50,2023,usual,0,2,0
+South Korea,2023-26,full50,2023,late,0,0,0
+South Korea,2023-26,full50,2024,early,3,5,0
+South Korea,2023-26,full50,2024,usual,1,11,0
+South Korea,2023-26,full50,2024,late,0,2,0
+South Korea,2023-26,full50,2025,early,0,3,0
+South Korea,2023-26,full50,2025,usual,2,12,4
+South Korea,2023-26,full50,2025,late,0,1,0
+South Korea,2023-26,full50,2026,early,5,5,0
+South Korea,2023-26,full50,2026,usual,0,9,0
+South Korea,2023-26,full50,2026,late,0,2,0
+South Korea,2023-26,mean,All,early,27,13,0
+South Korea,2023-26,mean,All,usual,2,37,2
+South Korea,2023-26,mean,All,late,0,5,0
+South Korea,2023-26,mean,Unusual,early,14,1,0
+South Korea,2023-26,mean,Unusual,usual,0,3,0
+South Korea,2023-26,mean,Unusual,late,0,0,0
+South Korea,2023-26,mean,2023,early,19,0,0
+South Korea,2023-26,mean,2023,usual,0,2,0
+South Korea,2023-26,mean,2023,late,0,0,0
+South Korea,2023-26,mean,2024,early,3,5,0
+South Korea,2023-26,mean,2024,usual,0,12,0
+South Korea,2023-26,mean,2024,late,0,2,0
+South Korea,2023-26,mean,2025,early,1,2,0
+South Korea,2023-26,mean,2025,usual,2,14,2
+South Korea,2023-26,mean,2025,late,0,1,0
+South Korea,2023-26,mean,2026,early,4,6,0
+South Korea,2023-26,mean,2026,usual,0,9,0
+South Korea,2023-26,mean,2026,late,0,2,0
+South Korea,2023-26,trees,All,early,22,18,0
+South Korea,2023-26,trees,All,usual,3,38,0
+South Korea,2023-26,trees,All,late,0,5,0
+South Korea,2023-26,trees,Unusual,early,13,2,0
+South Korea,2023-26,trees,Unusual,usual,0,3,0
+South Korea,2023-26,trees,Unusual,late,0,0,0
+South Korea,2023-26,trees,2023,early,17,2,0
+South Korea,2023-26,trees,2023,usual,2,0,0
+South Korea,2023-26,trees,2023,late,0,0,0
+South Korea,2023-26,trees,2024,early,1,7,0
+South Korea,2023-26,trees,2024,usual,0,12,0
+South Korea,2023-26,trees,2024,late,0,2,0
+South Korea,2023-26,trees,2025,early,0,3,0
+South Korea,2023-26,trees,2025,usual,1,17,0
+South Korea,2023-26,trees,2025,late,0,1,0
+South Korea,2023-26,trees,2026,early,4,6,0
+South Korea,2023-26,trees,2026,usual,0,9,0
+South Korea,2023-26,trees,2026,late,0,2,0
+Switzerland,2013-23,Agreement,All,early,509,128,4
+Switzerland,2013-23,Agreement,All,usual,91,94,25
+Switzerland,2013-23,Agreement,All,late,31,78,104
+Switzerland,2013-23,Agreement,Unusual,early,245,18,0
+Switzerland,2013-23,Agreement,Unusual,usual,34,11,11
+Switzerland,2013-23,Agreement,Unusual,late,18,11,36
+Switzerland,2013-23,Agreement,2013,early,1,4,0
+Switzerland,2013-23,Agreement,2013,usual,0,9,14
+Switzerland,2013-23,Agreement,2013,late,0,12,79
+Switzerland,2013-23,Agreement,2014,early,63,4,0
+Switzerland,2013-23,Agreement,2014,usual,7,0,0
+Switzerland,2013-23,Agreement,2014,late,2,4,0
+Switzerland,2013-23,Agreement,2015,early,38,22,0
+Switzerland,2013-23,Agreement,2015,usual,12,24,0
+Switzerland,2013-23,Agreement,2015,late,1,17,2
+Switzerland,2013-23,Agreement,2016,early,42,12,0
+Switzerland,2013-23,Agreement,2016,usual,14,13,3
+Switzerland,2013-23,Agreement,2016,late,9,13,3
+Switzerland,2013-23,Agreement,2017,early,41,1,0
+Switzerland,2013-23,Agreement,2017,usual,7,2,0
+Switzerland,2013-23,Agreement,2017,late,3,2,0
+Switzerland,2013-23,Agreement,2018,early,32,29,2
+Switzerland,2013-23,Agreement,2018,usual,0,20,4
+Switzerland,2013-23,Agreement,2018,late,0,5,14
+Switzerland,2013-23,Agreement,2019,early,59,16,0
+Switzerland,2013-23,Agreement,2019,usual,11,2,0
+Switzerland,2013-23,Agreement,2019,late,3,6,1
+Switzerland,2013-23,Agreement,2020,early,60,5,0
+Switzerland,2013-23,Agreement,2020,usual,2,2,0
+Switzerland,2013-23,Agreement,2020,late,0,2,0
+Switzerland,2013-23,Agreement,2021,early,41,20,1
+Switzerland,2013-23,Agreement,2021,usual,8,11,4
+Switzerland,2013-23,Agreement,2021,late,4,13,2
+Switzerland,2013-23,Agreement,2022,early,71,7,1
+Switzerland,2013-23,Agreement,2022,usual,10,5,0
+Switzerland,2013-23,Agreement,2022,late,0,1,3
+Switzerland,2013-23,Agreement,2023,early,61,8,0
+Switzerland,2013-23,Agreement,2023,usual,20,6,0
+Switzerland,2013-23,Agreement,2023,late,9,3,0
+Switzerland,2013-23,Chill,All,early,494,143,4
+Switzerland,2013-23,Chill,All,usual,88,100,22
+Switzerland,2013-23,Chill,All,late,30,80,103
+Switzerland,2013-23,Chill,Unusual,early,237,26,0
+Switzerland,2013-23,Chill,Unusual,usual,33,12,11
+Switzerland,2013-23,Chill,Unusual,late,17,12,36
+Switzerland,2013-23,Chill,2013,early,1,4,0
+Switzerland,2013-23,Chill,2013,usual,0,9,14
+Switzerland,2013-23,Chill,2013,late,0,12,79
+Switzerland,2013-23,Chill,2014,early,63,4,0
+Switzerland,2013-23,Chill,2014,usual,7,0,0
+Switzerland,2013-23,Chill,2014,late,2,4,0
+Switzerland,2013-23,Chill,2015,early,38,22,0
+Switzerland,2013-23,Chill,2015,usual,12,24,0
+Switzerland,2013-23,Chill,2015,late,1,17,2
+Switzerland,2013-23,Chill,2016,early,42,12,0
+Switzerland,2013-23,Chill,2016,usual,14,13,3
+Switzerland,2013-23,Chill,2016,late,9,13,3
+Switzerland,2013-23,Chill,2017,early,41,1,0
+Switzerland,2013-23,Chill,2017,usual,7,2,0
+Switzerland,2013-23,Chill,2017,late,3,2,0
+Switzerland,2013-23,Chill,2018,early,32,29,2
+Switzerland,2013-23,Chill,2018,usual,0,20,4
+Switzerland,2013-23,Chill,2018,late,0,5,14
+Switzerland,2013-23,Chill,2019,early,57,18,0
+Switzerland,2013-23,Chill,2019,usual,11,2,0
+Switzerland,2013-23,Chill,2019,late,2,7,1
+Switzerland,2013-23,Chill,2020,early,53,12,0
+Switzerland,2013-23,Chill,2020,usual,2,2,0
+Switzerland,2013-23,Chill,2020,late,0,2,0
+Switzerland,2013-23,Chill,2021,early,37,24,1
+Switzerland,2013-23,Chill,2021,usual,6,16,1
+Switzerland,2013-23,Chill,2021,late,4,14,1
+Switzerland,2013-23,Chill,2022,early,70,8,1
+Switzerland,2013-23,Chill,2022,usual,9,6,0
+Switzerland,2013-23,Chill,2022,late,0,1,3
+Switzerland,2013-23,Chill,2023,early,60,9,0
+Switzerland,2013-23,Chill,2023,usual,20,6,0
+Switzerland,2013-23,Chill,2023,late,9,3,0
+Switzerland,2013-23,Consensus,All,early,528,110,3
+Switzerland,2013-23,Consensus,All,usual,97,91,22
+Switzerland,2013-23,Consensus,All,late,35,78,100
+Switzerland,2013-23,Consensus,Unusual,early,252,10,1
+Switzerland,2013-23,Consensus,Unusual,usual,36,9,11
+Switzerland,2013-23,Consensus,Unusual,late,20,12,33
+Switzerland,2013-23,Consensus,2013,early,1,4,0
+Switzerland,2013-23,Consensus,2013,usual,0,9,14
+Switzerland,2013-23,Consensus,2013,late,0,12,79
+Switzerland,2013-23,Consensus,2014,early,63,4,0
+Switzerland,2013-23,Consensus,2014,usual,7,0,0
+Switzerland,2013-23,Consensus,2014,late,2,4,0
+Switzerland,2013-23,Consensus,2015,early,38,22,0
+Switzerland,2013-23,Consensus,2015,usual,12,24,0
+Switzerland,2013-23,Consensus,2015,late,1,17,2
+Switzerland,2013-23,Consensus,2016,early,42,12,0
+Switzerland,2013-23,Consensus,2016,usual,14,13,3
+Switzerland,2013-23,Consensus,2016,late,9,13,3
+Switzerland,2013-23,Consensus,2017,early,41,1,0
+Switzerland,2013-23,Consensus,2017,usual,7,2,0
+Switzerland,2013-23,Consensus,2017,late,3,2,0
+Switzerland,2013-23,Consensus,2018,early,32,29,2
+Switzerland,2013-23,Consensus,2018,usual,0,20,4
+Switzerland,2013-23,Consensus,2018,late,0,5,14
+Switzerland,2013-23,Consensus,2019,early,69,6,0
+Switzerland,2013-23,Consensus,2019,usual,11,2,0
+Switzerland,2013-23,Consensus,2019,late,5,5,0
+Switzerland,2013-23,Consensus,2020,early,60,5,0
+Switzerland,2013-23,Consensus,2020,usual,3,1,0
+Switzerland,2013-23,Consensus,2020,late,1,1,0
+Switzerland,2013-23,Consensus,2021,early,42,19,1
+Switzerland,2013-23,Consensus,2021,usual,10,12,1
+Switzerland,2013-23,Consensus,2021,late,4,14,1
+Switzerland,2013-23,Consensus,2022,early,75,4,0
+Switzerland,2013-23,Consensus,2022,usual,11,4,0
+Switzerland,2013-23,Consensus,2022,late,0,3,1
+Switzerland,2013-23,Consensus,2023,early,65,4,0
+Switzerland,2013-23,Consensus,2023,usual,22,4,0
+Switzerland,2013-23,Consensus,2023,late,10,2,0
+Switzerland,2013-23,Local,All,early,499,138,4
+Switzerland,2013-23,Local,All,usual,86,102,22
+Switzerland,2013-23,Local,All,late,29,80,104
+Switzerland,2013-23,Local,Unusual,early,244,19,0
+Switzerland,2013-23,Local,Unusual,usual,31,14,11
+Switzerland,2013-23,Local,Unusual,late,17,12,36
+Switzerland,2013-23,Local,2013,early,1,4,0
+Switzerland,2013-23,Local,2013,usual,0,9,14
+Switzerland,2013-23,Local,2013,late,0,12,79
+Switzerland,2013-23,Local,2014,early,63,4,0
+Switzerland,2013-23,Local,2014,usual,7,0,0
+Switzerland,2013-23,Local,2014,late,2,4,0
+Switzerland,2013-23,Local,2015,early,38,22,0
+Switzerland,2013-23,Local,2015,usual,12,24,0
+Switzerland,2013-23,Local,2015,late,1,17,2
+Switzerland,2013-23,Local,2016,early,42,12,0
+Switzerland,2013-23,Local,2016,usual,14,13,3
+Switzerland,2013-23,Local,2016,late,9,13,3
+Switzerland,2013-23,Local,2017,early,41,1,0
+Switzerland,2013-23,Local,2017,usual,7,2,0
+Switzerland,2013-23,Local,2017,late,3,2,0
+Switzerland,2013-23,Local,2018,early,32,29,2
+Switzerland,2013-23,Local,2018,usual,0,20,4
+Switzerland,2013-23,Local,2018,late,0,5,14
+Switzerland,2013-23,Local,2019,early,53,22,0
+Switzerland,2013-23,Local,2019,usual,10,3,0
+Switzerland,2013-23,Local,2019,late,2,7,1
+Switzerland,2013-23,Local,2020,early,59,6,0
+Switzerland,2013-23,Local,2020,usual,2,2,0
+Switzerland,2013-23,Local,2020,late,0,2,0
+Switzerland,2013-23,Local,2021,early,38,23,1
+Switzerland,2013-23,Local,2021,usual,6,16,1
+Switzerland,2013-23,Local,2021,late,4,13,2
+Switzerland,2013-23,Local,2022,early,71,7,1
+Switzerland,2013-23,Local,2022,usual,8,7,0
+Switzerland,2013-23,Local,2022,late,0,1,3
+Switzerland,2013-23,Local,2023,early,61,8,0
+Switzerland,2013-23,Local,2023,usual,20,6,0
+Switzerland,2013-23,Local,2023,late,8,4,0
+Switzerland,2013-23,Outside priority,All,early,528,110,3
+Switzerland,2013-23,Outside priority,All,usual,97,91,22
+Switzerland,2013-23,Outside priority,All,late,35,78,100
+Switzerland,2013-23,Outside priority,Unusual,early,252,10,1
+Switzerland,2013-23,Outside priority,Unusual,usual,36,9,11
+Switzerland,2013-23,Outside priority,Unusual,late,20,12,33
+Switzerland,2013-23,Outside priority,2013,early,1,4,0
+Switzerland,2013-23,Outside priority,2013,usual,0,9,14
+Switzerland,2013-23,Outside priority,2013,late,0,12,79
+Switzerland,2013-23,Outside priority,2014,early,63,4,0
+Switzerland,2013-23,Outside priority,2014,usual,7,0,0
+Switzerland,2013-23,Outside priority,2014,late,2,4,0
+Switzerland,2013-23,Outside priority,2015,early,38,22,0
+Switzerland,2013-23,Outside priority,2015,usual,12,24,0
+Switzerland,2013-23,Outside priority,2015,late,1,17,2
+Switzerland,2013-23,Outside priority,2016,early,42,12,0
+Switzerland,2013-23,Outside priority,2016,usual,14,13,3
+Switzerland,2013-23,Outside priority,2016,late,9,13,3
+Switzerland,2013-23,Outside priority,2017,early,41,1,0
+Switzerland,2013-23,Outside priority,2017,usual,7,2,0
+Switzerland,2013-23,Outside priority,2017,late,3,2,0
+Switzerland,2013-23,Outside priority,2018,early,32,29,2
+Switzerland,2013-23,Outside priority,2018,usual,0,20,4
+Switzerland,2013-23,Outside priority,2018,late,0,5,14
+Switzerland,2013-23,Outside priority,2019,early,69,6,0
+Switzerland,2013-23,Outside priority,2019,usual,11,2,0
+Switzerland,2013-23,Outside priority,2019,late,5,5,0
+Switzerland,2013-23,Outside priority,2020,early,60,5,0
+Switzerland,2013-23,Outside priority,2020,usual,3,1,0
+Switzerland,2013-23,Outside priority,2020,late,1,1,0
+Switzerland,2013-23,Outside priority,2021,early,42,19,1
+Switzerland,2013-23,Outside priority,2021,usual,10,12,1
+Switzerland,2013-23,Outside priority,2021,late,4,14,1
+Switzerland,2013-23,Outside priority,2022,early,75,4,0
+Switzerland,2013-23,Outside priority,2022,usual,11,4,0
+Switzerland,2013-23,Outside priority,2022,late,0,3,1
+Switzerland,2013-23,Outside priority,2023,early,65,4,0
+Switzerland,2013-23,Outside priority,2023,usual,22,4,0
+Switzerland,2013-23,Outside priority,2023,late,10,2,0
+Switzerland,2013-23,Seasonal,All,early,550,89,2
+Switzerland,2013-23,Seasonal,All,usual,106,83,21
+Switzerland,2013-23,Seasonal,All,late,40,74,99
+Switzerland,2013-23,Seasonal,Unusual,early,256,7,0
+Switzerland,2013-23,Seasonal,Unusual,usual,38,7,11
+Switzerland,2013-23,Seasonal,Unusual,late,18,14,33
+Switzerland,2013-23,Seasonal,2013,early,1,4,0
+Switzerland,2013-23,Seasonal,2013,usual,0,9,14
+Switzerland,2013-23,Seasonal,2013,late,0,12,79
+Switzerland,2013-23,Seasonal,2014,early,63,4,0
+Switzerland,2013-23,Seasonal,2014,usual,7,0,0
+Switzerland,2013-23,Seasonal,2014,late,2,4,0
+Switzerland,2013-23,Seasonal,2015,early,38,22,0
+Switzerland,2013-23,Seasonal,2015,usual,12,24,0
+Switzerland,2013-23,Seasonal,2015,late,1,17,2
+Switzerland,2013-23,Seasonal,2016,early,42,12,0
+Switzerland,2013-23,Seasonal,2016,usual,14,13,3
+Switzerland,2013-23,Seasonal,2016,late,9,13,3
+Switzerland,2013-23,Seasonal,2017,early,41,1,0
+Switzerland,2013-23,Seasonal,2017,usual,7,2,0
+Switzerland,2013-23,Seasonal,2017,late,3,2,0
+Switzerland,2013-23,Seasonal,2018,early,32,29,2
+Switzerland,2013-23,Seasonal,2018,usual,0,20,4
+Switzerland,2013-23,Seasonal,2018,late,0,5,14
+Switzerland,2013-23,Seasonal,2019,early,72,3,0
+Switzerland,2013-23,Seasonal,2019,usual,12,1,0
+Switzerland,2013-23,Seasonal,2019,late,5,4,1
+Switzerland,2013-23,Seasonal,2020,early,63,2,0
+Switzerland,2013-23,Seasonal,2020,usual,3,1,0
+Switzerland,2013-23,Seasonal,2020,late,0,2,0
+Switzerland,2013-23,Seasonal,2021,early,53,9,0
+Switzerland,2013-23,Seasonal,2021,usual,15,8,0
+Switzerland,2013-23,Seasonal,2021,late,10,9,0
+Switzerland,2013-23,Seasonal,2022,early,77,2,0
+Switzerland,2013-23,Seasonal,2022,usual,12,3,0
+Switzerland,2013-23,Seasonal,2022,late,0,4,0
+Switzerland,2013-23,Seasonal,2023,early,68,1,0
+Switzerland,2013-23,Seasonal,2023,usual,24,2,0
+Switzerland,2013-23,Seasonal,2023,late,10,2,0
+Switzerland,2013-23,Selected,All,early,509,128,4
+Switzerland,2013-23,Selected,All,usual,91,94,25
+Switzerland,2013-23,Selected,All,late,31,78,104
+Switzerland,2013-23,Selected,Unusual,early,245,18,0
+Switzerland,2013-23,Selected,Unusual,usual,34,11,11
+Switzerland,2013-23,Selected,Unusual,late,18,11,36
+Switzerland,2013-23,Selected,2013,early,1,4,0
+Switzerland,2013-23,Selected,2013,usual,0,9,14
+Switzerland,2013-23,Selected,2013,late,0,12,79
+Switzerland,2013-23,Selected,2014,early,63,4,0
+Switzerland,2013-23,Selected,2014,usual,7,0,0
+Switzerland,2013-23,Selected,2014,late,2,4,0
+Switzerland,2013-23,Selected,2015,early,38,22,0
+Switzerland,2013-23,Selected,2015,usual,12,24,0
+Switzerland,2013-23,Selected,2015,late,1,17,2
+Switzerland,2013-23,Selected,2016,early,42,12,0
+Switzerland,2013-23,Selected,2016,usual,14,13,3
+Switzerland,2013-23,Selected,2016,late,9,13,3
+Switzerland,2013-23,Selected,2017,early,41,1,0
+Switzerland,2013-23,Selected,2017,usual,7,2,0
+Switzerland,2013-23,Selected,2017,late,3,2,0
+Switzerland,2013-23,Selected,2018,early,32,29,2
+Switzerland,2013-23,Selected,2018,usual,0,20,4
+Switzerland,2013-23,Selected,2018,late,0,5,14
+Switzerland,2013-23,Selected,2019,early,59,16,0
+Switzerland,2013-23,Selected,2019,usual,11,2,0
+Switzerland,2013-23,Selected,2019,late,3,6,1
+Switzerland,2013-23,Selected,2020,early,60,5,0
+Switzerland,2013-23,Selected,2020,usual,2,2,0
+Switzerland,2013-23,Selected,2020,late,0,2,0
+Switzerland,2013-23,Selected,2021,early,41,20,1
+Switzerland,2013-23,Selected,2021,usual,8,11,4
+Switzerland,2013-23,Selected,2021,late,4,13,2
+Switzerland,2013-23,Selected,2022,early,71,7,1
+Switzerland,2013-23,Selected,2022,usual,10,5,0
+Switzerland,2013-23,Selected,2022,late,0,1,3
+Switzerland,2013-23,Selected,2023,early,61,8,0
+Switzerland,2013-23,Selected,2023,usual,20,6,0
+Switzerland,2013-23,Selected,2023,late,9,3,0
+Switzerland,2013-23,combined500,All,early,490,149,2
+Switzerland,2013-23,combined500,All,usual,84,104,22
+Switzerland,2013-23,combined500,All,late,34,78,101
+Switzerland,2013-23,combined500,Unusual,early,242,21,0
+Switzerland,2013-23,combined500,Unusual,usual,33,12,11
+Switzerland,2013-23,combined500,Unusual,late,19,12,34
+Switzerland,2013-23,combined500,2013,early,1,4,0
+Switzerland,2013-23,combined500,2013,usual,0,9,14
+Switzerland,2013-23,combined500,2013,late,0,12,79
+Switzerland,2013-23,combined500,2014,early,63,4,0
+Switzerland,2013-23,combined500,2014,usual,7,0,0
+Switzerland,2013-23,combined500,2014,late,2,4,0
+Switzerland,2013-23,combined500,2015,early,38,22,0
+Switzerland,2013-23,combined500,2015,usual,12,24,0
+Switzerland,2013-23,combined500,2015,late,1,17,2
+Switzerland,2013-23,combined500,2016,early,42,12,0
+Switzerland,2013-23,combined500,2016,usual,14,13,3
+Switzerland,2013-23,combined500,2016,late,9,13,3
+Switzerland,2013-23,combined500,2017,early,41,1,0
+Switzerland,2013-23,combined500,2017,usual,7,2,0
+Switzerland,2013-23,combined500,2017,late,3,2,0
+Switzerland,2013-23,combined500,2018,early,32,29,2
+Switzerland,2013-23,combined500,2018,usual,0,20,4
+Switzerland,2013-23,combined500,2018,late,0,5,14
+Switzerland,2013-23,combined500,2019,early,51,24,0
+Switzerland,2013-23,combined500,2019,usual,10,3,0
+Switzerland,2013-23,combined500,2019,late,4,6,0
+Switzerland,2013-23,combined500,2020,early,56,9,0
+Switzerland,2013-23,combined500,2020,usual,2,2,0
+Switzerland,2013-23,combined500,2020,late,1,1,0
+Switzerland,2013-23,combined500,2021,early,37,25,0
+Switzerland,2013-23,combined500,2021,usual,4,18,1
+Switzerland,2013-23,combined500,2021,late,4,14,1
+Switzerland,2013-23,combined500,2022,early,67,12,0
+Switzerland,2013-23,combined500,2022,usual,7,8,0
+Switzerland,2013-23,combined500,2022,late,0,2,2
+Switzerland,2013-23,combined500,2023,early,62,7,0
+Switzerland,2013-23,combined500,2023,usual,21,5,0
+Switzerland,2013-23,combined500,2023,late,10,2,0
+Switzerland,2013-23,full50,All,early,488,149,4
+Switzerland,2013-23,full50,All,usual,89,96,25
+Switzerland,2013-23,full50,All,late,35,74,104
+Switzerland,2013-23,full50,Unusual,early,234,28,1
+Switzerland,2013-23,full50,Unusual,usual,34,11,11
+Switzerland,2013-23,full50,Unusual,late,21,8,36
+Switzerland,2013-23,full50,2013,early,1,4,0
+Switzerland,2013-23,full50,2013,usual,0,9,14
+Switzerland,2013-23,full50,2013,late,0,12,79
+Switzerland,2013-23,full50,2014,early,63,4,0
+Switzerland,2013-23,full50,2014,usual,7,0,0
+Switzerland,2013-23,full50,2014,late,2,4,0
+Switzerland,2013-23,full50,2015,early,38,22,0
+Switzerland,2013-23,full50,2015,usual,12,24,0
+Switzerland,2013-23,full50,2015,late,1,17,2
+Switzerland,2013-23,full50,2016,early,42,12,0
+Switzerland,2013-23,full50,2016,usual,14,13,3
+Switzerland,2013-23,full50,2016,late,9,13,3
+Switzerland,2013-23,full50,2017,early,41,1,0
+Switzerland,2013-23,full50,2017,usual,7,2,0
+Switzerland,2013-23,full50,2017,late,3,2,0
+Switzerland,2013-23,full50,2018,early,32,29,2
+Switzerland,2013-23,full50,2018,usual,0,20,4
+Switzerland,2013-23,full50,2018,late,0,5,14
+Switzerland,2013-23,full50,2019,early,59,16,0
+Switzerland,2013-23,full50,2019,usual,10,3,0
+Switzerland,2013-23,full50,2019,late,6,3,1
+Switzerland,2013-23,full50,2020,early,51,13,1
+Switzerland,2013-23,full50,2020,usual,2,2,0
+Switzerland,2013-23,full50,2020,late,1,1,0
+Switzerland,2013-23,full50,2021,early,37,25,0
+Switzerland,2013-23,full50,2021,usual,6,13,4
+Switzerland,2013-23,full50,2021,late,4,13,2
+Switzerland,2013-23,full50,2022,early,68,10,1
+Switzerland,2013-23,full50,2022,usual,9,6,0
+Switzerland,2013-23,full50,2022,late,0,1,3
+Switzerland,2013-23,full50,2023,early,56,13,0
+Switzerland,2013-23,full50,2023,usual,22,4,0
+Switzerland,2013-23,full50,2023,late,9,3,0
+Switzerland,2013-23,mean,All,early,504,135,2
+Switzerland,2013-23,mean,All,usual,89,98,23
+Switzerland,2013-23,mean,All,late,37,75,101
+Switzerland,2013-23,mean,Unusual,early,245,18,0
+Switzerland,2013-23,mean,Unusual,usual,35,10,11
+Switzerland,2013-23,mean,Unusual,late,21,10,34
+Switzerland,2013-23,mean,2013,early,1,4,0
+Switzerland,2013-23,mean,2013,usual,0,9,14
+Switzerland,2013-23,mean,2013,late,0,12,79
+Switzerland,2013-23,mean,2014,early,63,4,0
+Switzerland,2013-23,mean,2014,usual,7,0,0
+Switzerland,2013-23,mean,2014,late,2,4,0
+Switzerland,2013-23,mean,2015,early,38,22,0
+Switzerland,2013-23,mean,2015,usual,12,24,0
+Switzerland,2013-23,mean,2015,late,1,17,2
+Switzerland,2013-23,mean,2016,early,42,12,0
+Switzerland,2013-23,mean,2016,usual,14,13,3
+Switzerland,2013-23,mean,2016,late,9,13,3
+Switzerland,2013-23,mean,2017,early,41,1,0
+Switzerland,2013-23,mean,2017,usual,7,2,0
+Switzerland,2013-23,mean,2017,late,3,2,0
+Switzerland,2013-23,mean,2018,early,32,29,2
+Switzerland,2013-23,mean,2018,usual,0,20,4
+Switzerland,2013-23,mean,2018,late,0,5,14
+Switzerland,2013-23,mean,2019,early,59,16,0
+Switzerland,2013-23,mean,2019,usual,11,2,0
+Switzerland,2013-23,mean,2019,late,8,2,0
+Switzerland,2013-23,mean,2020,early,60,5,0
+Switzerland,2013-23,mean,2020,usual,2,2,0
+Switzerland,2013-23,mean,2020,late,0,2,0
+Switzerland,2013-23,mean,2021,early,36,26,0
+Switzerland,2013-23,mean,2021,usual,4,17,2
+Switzerland,2013-23,mean,2021,late,4,14,1
+Switzerland,2013-23,mean,2022,early,71,8,0
+Switzerland,2013-23,mean,2022,usual,10,5,0
+Switzerland,2013-23,mean,2022,late,0,2,2
+Switzerland,2013-23,mean,2023,early,61,8,0
+Switzerland,2013-23,mean,2023,usual,22,4,0
+Switzerland,2013-23,mean,2023,late,10,2,0
+Switzerland,2013-23,trees,All,early,441,197,3
+Switzerland,2013-23,trees,All,usual,74,114,22
+Switzerland,2013-23,trees,All,late,27,88,98
+Switzerland,2013-23,trees,Unusual,early,216,46,1
+Switzerland,2013-23,trees,Unusual,usual,30,15,11
+Switzerland,2013-23,trees,Unusual,late,17,16,32
+Switzerland,2013-23,trees,2013,early,1,4,0
+Switzerland,2013-23,trees,2013,usual,0,9,14
+Switzerland,2013-23,trees,2013,late,0,12,79
+Switzerland,2013-23,trees,2014,early,63,4,0
+Switzerland,2013-23,trees,2014,usual,7,0,0
+Switzerland,2013-23,trees,2014,late,2,4,0
+Switzerland,2013-23,trees,2015,early,38,22,0
+Switzerland,2013-23,trees,2015,usual,12,24,0
+Switzerland,2013-23,trees,2015,late,1,17,2
+Switzerland,2013-23,trees,2016,early,42,12,0
+Switzerland,2013-23,trees,2016,usual,14,13,3
+Switzerland,2013-23,trees,2016,late,9,13,3
+Switzerland,2013-23,trees,2017,early,41,1,0
+Switzerland,2013-23,trees,2017,usual,7,2,0
+Switzerland,2013-23,trees,2017,late,3,2,0
+Switzerland,2013-23,trees,2018,early,32,29,2
+Switzerland,2013-23,trees,2018,usual,0,20,4
+Switzerland,2013-23,trees,2018,late,0,5,14
+Switzerland,2013-23,trees,2019,early,44,31,0
+Switzerland,2013-23,trees,2019,usual,4,9,0
+Switzerland,2013-23,trees,2019,late,2,8,0
+Switzerland,2013-23,trees,2020,early,52,13,0
+Switzerland,2013-23,trees,2020,usual,2,2,0
+Switzerland,2013-23,trees,2020,late,1,1,0
+Switzerland,2013-23,trees,2021,early,27,34,1
+Switzerland,2013-23,trees,2021,usual,3,19,1
+Switzerland,2013-23,trees,2021,late,1,18,0
+Switzerland,2013-23,trees,2022,early,52,27,0
+Switzerland,2013-23,trees,2022,usual,4,11,0
+Switzerland,2013-23,trees,2022,late,0,4,0
+Switzerland,2013-23,trees,2023,early,49,20,0
+Switzerland,2013-23,trees,2023,usual,21,5,0
+Switzerland,2013-23,trees,2023,late,8,4,0
+Switzerland,2024-25,Agreement,All,early,80,1,0
+Switzerland,2024-25,Agreement,All,usual,7,4,0
+Switzerland,2024-25,Agreement,All,late,2,3,1
+Switzerland,2024-25,Agreement,Unusual,early,45,1,0
+Switzerland,2024-25,Agreement,Unusual,usual,2,1,0
+Switzerland,2024-25,Agreement,Unusual,late,2,2,0
+Switzerland,2024-25,Agreement,2024,early,29,0,0
+Switzerland,2024-25,Agreement,2024,usual,2,1,0
+Switzerland,2024-25,Agreement,2024,late,2,2,0
+Switzerland,2024-25,Agreement,2025,early,51,1,0
+Switzerland,2024-25,Agreement,2025,usual,5,3,0
+Switzerland,2024-25,Agreement,2025,late,0,1,1
+Switzerland,2024-25,Chill,All,early,77,4,0
+Switzerland,2024-25,Chill,All,usual,4,7,0
+Switzerland,2024-25,Chill,All,late,1,5,0
+Switzerland,2024-25,Chill,Unusual,early,43,3,0
+Switzerland,2024-25,Chill,Unusual,usual,1,2,0
+Switzerland,2024-25,Chill,Unusual,late,1,3,0
+Switzerland,2024-25,Chill,2024,early,27,2,0
+Switzerland,2024-25,Chill,2024,usual,1,2,0
+Switzerland,2024-25,Chill,2024,late,1,3,0
+Switzerland,2024-25,Chill,2025,early,50,2,0
+Switzerland,2024-25,Chill,2025,usual,3,5,0
+Switzerland,2024-25,Chill,2025,late,0,2,0
+Switzerland,2024-25,Consensus,All,early,80,1,0
+Switzerland,2024-25,Consensus,All,usual,5,6,0
+Switzerland,2024-25,Consensus,All,late,1,5,0
+Switzerland,2024-25,Consensus,Unusual,early,45,1,0
+Switzerland,2024-25,Consensus,Unusual,usual,1,2,0
+Switzerland,2024-25,Consensus,Unusual,late,1,3,0
+Switzerland,2024-25,Consensus,2024,early,28,1,0
+Switzerland,2024-25,Consensus,2024,usual,1,2,0
+Switzerland,2024-25,Consensus,2024,late,1,3,0
+Switzerland,2024-25,Consensus,2025,early,52,0,0
+Switzerland,2024-25,Consensus,2025,usual,4,4,0
+Switzerland,2024-25,Consensus,2025,late,0,2,0
+Switzerland,2024-25,Local,All,early,79,2,0
+Switzerland,2024-25,Local,All,usual,4,7,0
+Switzerland,2024-25,Local,All,late,1,4,1
+Switzerland,2024-25,Local,Unusual,early,45,1,0
+Switzerland,2024-25,Local,Unusual,usual,2,1,0
+Switzerland,2024-25,Local,Unusual,late,1,3,0
+Switzerland,2024-25,Local,2024,early,29,0,0
+Switzerland,2024-25,Local,2024,usual,2,1,0
+Switzerland,2024-25,Local,2024,late,1,3,0
+Switzerland,2024-25,Local,2025,early,50,2,0
+Switzerland,2024-25,Local,2025,usual,2,6,0
+Switzerland,2024-25,Local,2025,late,0,1,1
+Switzerland,2024-25,Outside priority,All,early,80,1,0
+Switzerland,2024-25,Outside priority,All,usual,5,6,0
+Switzerland,2024-25,Outside priority,All,late,1,5,0
+Switzerland,2024-25,Outside priority,Unusual,early,45,1,0
+Switzerland,2024-25,Outside priority,Unusual,usual,1,2,0
+Switzerland,2024-25,Outside priority,Unusual,late,1,3,0
+Switzerland,2024-25,Outside priority,2024,early,28,1,0
+Switzerland,2024-25,Outside priority,2024,usual,1,2,0
+Switzerland,2024-25,Outside priority,2024,late,1,3,0
+Switzerland,2024-25,Outside priority,2025,early,52,0,0
+Switzerland,2024-25,Outside priority,2025,usual,4,4,0
+Switzerland,2024-25,Outside priority,2025,late,0,2,0
+Switzerland,2024-25,Seasonal,All,early,79,2,0
+Switzerland,2024-25,Seasonal,All,usual,5,6,0
+Switzerland,2024-25,Seasonal,All,late,1,5,0
+Switzerland,2024-25,Seasonal,Unusual,early,44,2,0
+Switzerland,2024-25,Seasonal,Unusual,usual,1,2,0
+Switzerland,2024-25,Seasonal,Unusual,late,1,3,0
+Switzerland,2024-25,Seasonal,2024,early,27,2,0
+Switzerland,2024-25,Seasonal,2024,usual,1,2,0
+Switzerland,2024-25,Seasonal,2024,late,1,3,0
+Switzerland,2024-25,Seasonal,2025,early,52,0,0
+Switzerland,2024-25,Seasonal,2025,usual,4,4,0
+Switzerland,2024-25,Seasonal,2025,late,0,2,0
+Switzerland,2024-25,Selected,All,early,80,1,0
+Switzerland,2024-25,Selected,All,usual,7,4,0
+Switzerland,2024-25,Selected,All,late,2,3,1
+Switzerland,2024-25,Selected,Unusual,early,45,1,0
+Switzerland,2024-25,Selected,Unusual,usual,2,1,0
+Switzerland,2024-25,Selected,Unusual,late,2,2,0
+Switzerland,2024-25,Selected,2024,early,29,0,0
+Switzerland,2024-25,Selected,2024,usual,2,1,0
+Switzerland,2024-25,Selected,2024,late,2,2,0
+Switzerland,2024-25,Selected,2025,early,51,1,0
+Switzerland,2024-25,Selected,2025,usual,5,3,0
+Switzerland,2024-25,Selected,2025,late,0,1,1
+Switzerland,2024-25,combined500,All,early,81,0,0
+Switzerland,2024-25,combined500,All,usual,4,7,0
+Switzerland,2024-25,combined500,All,late,1,5,0
+Switzerland,2024-25,combined500,Unusual,early,46,0,0
+Switzerland,2024-25,combined500,Unusual,usual,1,2,0
+Switzerland,2024-25,combined500,Unusual,late,1,3,0
+Switzerland,2024-25,combined500,2024,early,29,0,0
+Switzerland,2024-25,combined500,2024,usual,1,2,0
+Switzerland,2024-25,combined500,2024,late,1,3,0
+Switzerland,2024-25,combined500,2025,early,52,0,0
+Switzerland,2024-25,combined500,2025,usual,3,5,0
+Switzerland,2024-25,combined500,2025,late,0,2,0
+Switzerland,2024-25,full50,All,early,78,3,0
+Switzerland,2024-25,full50,All,usual,5,6,0
+Switzerland,2024-25,full50,All,late,1,5,0
+Switzerland,2024-25,full50,Unusual,early,43,3,0
+Switzerland,2024-25,full50,Unusual,usual,1,2,0
+Switzerland,2024-25,full50,Unusual,late,1,3,0
+Switzerland,2024-25,full50,2024,early,27,2,0
+Switzerland,2024-25,full50,2024,usual,1,2,0
+Switzerland,2024-25,full50,2024,late,1,3,0
+Switzerland,2024-25,full50,2025,early,51,1,0
+Switzerland,2024-25,full50,2025,usual,4,4,0
+Switzerland,2024-25,full50,2025,late,0,2,0
+Switzerland,2024-25,mean,All,early,80,1,0
+Switzerland,2024-25,mean,All,usual,6,5,0
+Switzerland,2024-25,mean,All,late,2,4,0
+Switzerland,2024-25,mean,Unusual,early,45,1,0
+Switzerland,2024-25,mean,Unusual,usual,2,1,0
+Switzerland,2024-25,mean,Unusual,late,2,2,0
+Switzerland,2024-25,mean,2024,early,29,0,0
+Switzerland,2024-25,mean,2024,usual,2,1,0
+Switzerland,2024-25,mean,2024,late,2,2,0
+Switzerland,2024-25,mean,2025,early,51,1,0
+Switzerland,2024-25,mean,2025,usual,4,4,0
+Switzerland,2024-25,mean,2025,late,0,2,0
+Switzerland,2024-25,trees,All,early,70,11,0
+Switzerland,2024-25,trees,All,usual,4,7,0
+Switzerland,2024-25,trees,All,late,0,6,0
+Switzerland,2024-25,trees,Unusual,early,38,8,0
+Switzerland,2024-25,trees,Unusual,usual,2,1,0
+Switzerland,2024-25,trees,Unusual,late,0,4,0
+Switzerland,2024-25,trees,2024,early,23,6,0
+Switzerland,2024-25,trees,2024,usual,2,1,0
+Switzerland,2024-25,trees,2024,late,0,4,0
+Switzerland,2024-25,trees,2025,early,47,5,0
+Switzerland,2024-25,trees,2025,usual,2,6,0
+Switzerland,2024-25,trees,2025,late,0,2,0

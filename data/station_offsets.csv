@@ -1,0 +1,241 @@
+location,year,issue,source,n,degrees
+South Korea/Jeju,2023,69.0,jma_gsm,29,-0.40428921568627446
+South Korea/Seogwipo,2023,70.0,jma_gsm,29,-0.2694852941176472
+South Korea/Busan,2023,71.0,jma_gsm,29,-0.10759823529411777
+South Korea/Pohang,2023,72.0,jma_gsm,29,0.12794107843137273
+South Korea/Daegu,2023,72.0,jma_gsm,29,1.6712004901960786
+South Korea/Changwon,2023,72.0,jma_gsm,29,-0.8698540196078435
+South Korea/Yeosu,2023,73.0,jma_gsm,29,-0.7846819607843136
+South Korea/Ulsan,2023,73.0,jma_gsm,29,-0.47267196078431356
+South Korea/Gwangju,2023,74.0,jma_gsm,29,0.9433823529411763
+South Korea/Jeonju,2023,76.0,jma_gsm,29,1.2843144117647058
+South Korea/Daejeon,2023,77.0,jma_gsm,29,0.8542888235294117
+South Korea/Mokpo,2023,77.0,jma_gsm,29,0.12377460784313724
+South Korea/Andong,2023,78.0,jma_gsm,29,1.0590688235294117
+South Korea/Cheongju,2023,78.0,jma_gsm,29,1.2183815686274508
+South Korea/Bukgangneung,2023,80.0,jma_gsm,29,0.8687498039215685
+South Korea/Heuksando,2023,81.0,jma_gsm,29,-0.30085705882352953
+South Korea/Bukchuncheon,2023,82.0,jma_gsm,29,0.5457099999999999
+South Korea/Seoul,2023,82.0,jma_gsm,29,1.8345587254901958
+South Korea/Suwon,2023,83.0,jma_gsm,29,0.7889705882352943
+South Korea/Incheon,2023,85.0,jma_gsm,29,1.6720583333333334
+South Korea/Baengnyeongdo,2023,94.0,jma_gsm,29,1.2862749019607844
+South Korea/Jeonju,2024,76.0,ecmwf_ifs,0,0.0
+South Korea/Mokpo,2024,77.0,ecmwf_ifs,0,0.0
+South Korea/Daejeon,2024,77.0,ecmwf_ifs,0,0.0
+South Korea/Cheongju,2024,78.0,ecmwf_ifs,0,0.0
+South Korea/Andong,2024,78.0,ecmwf_ifs,0,0.0
+South Korea/Bukgangneung,2024,80.0,ecmwf_ifs,0,0.0
+South Korea/Ulleungdo,2024,80.0,ecmwf_ifs,0,0.0
+South Korea/Heuksando,2024,81.0,ecmwf_ifs,0,0.0
+South Korea/Seoul,2024,82.0,ecmwf_ifs,0,0.0
+South Korea/Bukchuncheon,2024,82.0,ecmwf_ifs,0,0.0
+South Korea/Suwon,2024,83.0,ecmwf_ifs,0,0.0
+South Korea/Incheon,2024,85.0,ecmwf_ifs,0,0.0
+South Korea/Baengnyeongdo,2024,94.0,ecmwf_ifs,0,0.0
+South Korea/Jeju,2024,69.0,jma_gsm,29,-0.516482254901961
+South Korea/Seogwipo,2024,70.0,jma_gsm,29,-1.1609684313725492
+South Korea/Busan,2024,71.0,jma_gsm,29,-1.078492843137255
+South Korea/Pohang,2024,72.0,jma_gsm,29,-0.6766544117647061
+South Korea/Daegu,2024,72.0,jma_gsm,29,0.3786760784313724
+South Korea/Changwon,2024,72.0,jma_gsm,29,-1.5620703921568628
+South Korea/Yeosu,2024,73.0,jma_gsm,29,-1.4302695098039218
+South Korea/Ulsan,2024,73.0,jma_gsm,29,-1.5878068627450983
+South Korea/Gwangju,2024,74.0,jma_gsm,29,-0.022855294117647224
+South Korea/Jeju,2025,69.0,ecmwf_ifs,0,0.0
+South Korea/Seogwipo,2025,70.0,ecmwf_ifs,0,0.0
+South Korea/Busan,2025,71.0,ecmwf_ifs,0,0.0
+South Korea/Daegu,2025,72.0,ecmwf_ifs,0,0.0
+South Korea/Pohang,2025,72.0,ecmwf_ifs,0,0.0
+South Korea/Changwon,2025,72.0,ecmwf_ifs,0,0.0
+South Korea/Ulsan,2025,73.0,ecmwf_ifs,0,0.0
+South Korea/Yeosu,2025,73.0,ecmwf_ifs,0,0.0
+South Korea/Gwangju,2025,74.0,ecmwf_ifs,0,0.0
+South Korea/Jeonju,2025,76.0,ecmwf_ifs,0,0.0
+South Korea/Mokpo,2025,77.0,ecmwf_ifs,0,0.0
+South Korea/Daejeon,2025,77.0,ecmwf_ifs,0,0.0
+South Korea/Andong,2025,78.0,ecmwf_ifs,0,0.0
+South Korea/Cheongju,2025,78.0,ecmwf_ifs,0,0.0
+South Korea/Bukgangneung,2025,80.0,ecmwf_ifs,0,0.0
+South Korea/Ulleungdo,2025,80.0,ecmwf_ifs,0,0.0
+South Korea/Heuksando,2025,81.0,ecmwf_ifs,0,0.0
+South Korea/Bukchuncheon,2025,82.0,ecmwf_ifs,0,0.0
+South Korea/Seoul,2025,82.0,ecmwf_ifs,0,0.0
+South Korea/Suwon,2025,83.0,ecmwf_ifs,0,0.0
+South Korea/Incheon,2025,85.0,ecmwf_ifs,0,0.0
+South Korea/Baengnyeongdo,2025,94.0,ecmwf_ifs,0,0.0
+South Korea/Jeju,2026,69.0,ecmwf_ifs,29,0.5851715686274508
+South Korea/Seogwipo,2026,70.0,ecmwf_ifs,29,1.9545340196078431
+South Korea/Changwon,2026,72.0,ecmwf_ifs,29,1.226470980392157
+South Korea/Daegu,2026,72.0,ecmwf_ifs,29,0.8855394117647057
+South Korea/Pohang,2026,72.0,ecmwf_ifs,29,1.007229901960784
+South Korea/Ulsan,2026,73.0,ecmwf_ifs,29,1.4743873529411764
+South Korea/Yeosu,2026,73.0,ecmwf_ifs,29,1.0007354901960783
+South Korea/Gwangju,2026,74.0,ecmwf_ifs,29,1.2547799019607844
+South Korea/Jeonju,2026,76.0,ecmwf_ifs,29,1.1124996078431377
+South Korea/Daejeon,2026,77.0,ecmwf_ifs,29,1.2922792156862746
+South Korea/Mokpo,2026,77.0,ecmwf_ifs,29,0.31115166666666655
+South Korea/Andong,2026,78.0,ecmwf_ifs,29,0.38100490196078435
+South Korea/Cheongju,2026,78.0,ecmwf_ifs,29,1.5649501960784316
+South Korea/Ulleungdo,2026,80.0,ecmwf_ifs,29,0.3817392156862744
+South Korea/Bukgangneung,2026,80.0,ecmwf_ifs,29,1.1360288235294116
+South Korea/Heuksando,2026,81.0,ecmwf_ifs,29,0.5064949019607843
+South Korea/Seoul,2026,82.0,ecmwf_ifs,29,2.29620137254902
+South Korea/Bukchuncheon,2026,82.0,ecmwf_ifs,29,0.6731614705882353
+South Korea/Suwon,2026,83.0,ecmwf_ifs,29,1.0012258823529412
+South Korea/Incheon,2026,85.0,ecmwf_ifs,29,1.2083330392156861
+South Korea/Baengnyeongdo,2026,94.0,ecmwf_ifs,21,0.8299688461538461
+Japan/Kochi,2024,76.0,ecmwf_ifs,0,0.0
+Japan/Fukuoka,2024,78.0,ecmwf_ifs,0,0.0
+Japan/Yokohama,2024,78.0,ecmwf_ifs,0,0.0
+Japan/Shizuoka,2024,78.0,ecmwf_ifs,0,0.0
+Japan/Tokyo,2024,78.0,ecmwf_ifs,0,0.0
+Japan/Kofu,2024,78.0,ecmwf_ifs,0,0.0
+Japan/Kumamoto,2024,79.0,ecmwf_ifs,0,0.0
+Japan/Nagasaki,2024,79.0,ecmwf_ifs,0,0.0
+Japan/Miyazaki,2024,79.0,ecmwf_ifs,0,0.0
+Japan/Saga,2024,80.0,ecmwf_ifs,0,0.0
+Japan/Oita,2024,80.0,ecmwf_ifs,0,0.0
+Japan/Nagoya,2024,80.0,ecmwf_ifs,0,0.0
+Japan/Hiroshima,2024,80.0,ecmwf_ifs,0,0.0
+Japan/Kagoshima,2024,80.0,ecmwf_ifs,0,0.0
+Japan/Wakayama,2024,80.0,ecmwf_ifs,0,0.0
+Japan/Gifu,2024,81.0,ecmwf_ifs,0,0.0
+Japan/Matsuyama,2024,81.0,ecmwf_ifs,0,0.0
+Japan/Takamatsu,2024,81.0,ecmwf_ifs,0,0.0
+Japan/Tsu,2024,81.0,ecmwf_ifs,0,0.0
+Japan/Kumagaya,2024,81.0,ecmwf_ifs,0,0.0
+Japan/Nara,2024,81.0,ecmwf_ifs,0,0.0
+Japan/Kyoto,2024,82.0,ecmwf_ifs,0,0.0
+Japan/Okayama,2024,82.0,ecmwf_ifs,0,0.0
+Japan/Kobe,2024,82.0,ecmwf_ifs,0,0.0
+Japan/Osaka,2024,82.0,ecmwf_ifs,0,0.0
+Japan/Tokushima,2024,82.0,ecmwf_ifs,0,0.0
+Japan/Shimonoseki,2024,82.0,ecmwf_ifs,0,0.0
+Japan/Matsue,2024,83.0,ecmwf_ifs,0,0.0
+Japan/Tottori,2024,83.0,ecmwf_ifs,0,0.0
+Japan/Maebashi,2024,83.0,ecmwf_ifs,0,0.0
+Japan/Utsunomiya,2024,84.0,ecmwf_ifs,0,0.0
+Japan/Mito,2024,84.0,ecmwf_ifs,0,0.0
+Japan/Choshi,2024,84.0,ecmwf_ifs,0,0.0
+Japan/Hikone,2024,85.0,ecmwf_ifs,0,0.0
+Japan/Fukui,2024,85.0,ecmwf_ifs,0,0.0
+Japan/Kanazawa,2024,86.0,ecmwf_ifs,0,0.0
+Japan/Toyama,2024,87.0,ecmwf_ifs,0,0.0
+Japan/Niigata,2024,91.0,ecmwf_ifs,0,0.0
+Japan/Sendai,2024,92.0,ecmwf_ifs,0,0.0
+Japan/Nagano,2024,93.0,ecmwf_ifs,0,0.0
+Japan/Yamagata,2024,95.0,ecmwf_ifs,0,0.0
+Japan/Akita,2024,99.0,ecmwf_ifs,0,0.0
+Japan/Morioka,2024,103.0,ecmwf_ifs,0,0.0
+Japan/Aomori,2024,104.0,ecmwf_ifs,0,0.0
+Japan/Hakodate,2024,109.0,ecmwf_ifs,0,0.0
+Japan/Obihiro,2024,114.0,ecmwf_ifs,0,0.0
+Japan/Sapporo,2024,114.0,ecmwf_ifs,0,0.0
+Japan/Asahikawa,2024,114.0,ecmwf_ifs,0,0.0
+Japan/Muroran,2024,118.0,ecmwf_ifs,0,0.0
+Japan/Abashiri,2024,119.0,ecmwf_ifs,0,0.0
+Japan/Wakkanai,2024,124.0,ecmwf_ifs,0,0.0
+Japan/Kushiro,2024,126.0,ecmwf_ifs,0,0.0
+Japan/Kochi,2025,76.0,ecmwf_ifs,0,0.0
+Japan/Fukuoka,2025,78.0,ecmwf_ifs,0,0.0
+Japan/Shizuoka,2025,78.0,ecmwf_ifs,0,0.0
+Japan/Tokyo,2025,78.0,ecmwf_ifs,0,0.0
+Japan/Yokohama,2025,78.0,ecmwf_ifs,0,0.0
+Japan/Kofu,2025,78.0,ecmwf_ifs,0,0.0
+Japan/Nagasaki,2025,79.0,ecmwf_ifs,0,0.0
+Japan/Miyazaki,2025,79.0,ecmwf_ifs,0,0.0
+Japan/Kumamoto,2025,79.0,ecmwf_ifs,0,0.0
+Japan/Wakayama,2025,80.0,ecmwf_ifs,0,0.0
+Japan/Hiroshima,2025,80.0,ecmwf_ifs,0,0.0
+Japan/Saga,2025,80.0,ecmwf_ifs,0,0.0
+Japan/Oita,2025,80.0,ecmwf_ifs,0,0.0
+Japan/Kagoshima,2025,80.0,ecmwf_ifs,0,0.0
+Japan/Nagoya,2025,80.0,ecmwf_ifs,0,0.0
+Japan/Matsuyama,2025,81.0,ecmwf_ifs,0,0.0
+Japan/Kumagaya,2025,81.0,ecmwf_ifs,0,0.0
+Japan/Takamatsu,2025,81.0,ecmwf_ifs,0,0.0
+Japan/Gifu,2025,81.0,ecmwf_ifs,0,0.0
+Japan/Nara,2025,81.0,ecmwf_ifs,0,0.0
+Japan/Tsu,2025,81.0,ecmwf_ifs,0,0.0
+Japan/Osaka,2025,82.0,ecmwf_ifs,0,0.0
+Japan/Kobe,2025,82.0,ecmwf_ifs,0,0.0
+Japan/Tokushima,2025,82.0,ecmwf_ifs,0,0.0
+Japan/Okayama,2025,82.0,ecmwf_ifs,0,0.0
+Japan/Kyoto,2025,82.0,ecmwf_ifs,0,0.0
+Japan/Shimonoseki,2025,82.0,ecmwf_ifs,0,0.0
+Japan/Maebashi,2025,83.0,ecmwf_ifs,0,0.0
+Japan/Tottori,2025,83.0,ecmwf_ifs,0,0.0
+Japan/Matsue,2025,83.0,ecmwf_ifs,0,0.0
+Japan/Mito,2025,84.0,ecmwf_ifs,0,0.0
+Japan/Utsunomiya,2025,84.0,ecmwf_ifs,0,0.0
+Japan/Choshi,2025,84.0,ecmwf_ifs,0,0.0
+Japan/Hikone,2025,85.0,ecmwf_ifs,0,0.0
+Japan/Fukui,2025,85.0,ecmwf_ifs,0,0.0
+Japan/Kanazawa,2025,86.0,ecmwf_ifs,0,0.0
+Japan/Toyama,2025,87.0,ecmwf_ifs,0,0.0
+Japan/Niigata,2025,91.0,ecmwf_ifs,0,0.0
+Japan/Sendai,2025,92.0,ecmwf_ifs,0,0.0
+Japan/Nagano,2025,93.0,ecmwf_ifs,0,0.0
+Japan/Yamagata,2025,95.0,ecmwf_ifs,0,0.0
+Japan/Akita,2025,99.0,ecmwf_ifs,0,0.0
+Japan/Morioka,2025,103.0,ecmwf_ifs,0,0.0
+Japan/Aomori,2025,104.0,ecmwf_ifs,0,0.0
+Japan/Hakodate,2025,109.0,ecmwf_ifs,0,0.0
+Japan/Asahikawa,2025,114.0,ecmwf_ifs,0,0.0
+Japan/Obihiro,2025,114.0,ecmwf_ifs,0,0.0
+Japan/Sapporo,2025,114.0,ecmwf_ifs,0,0.0
+Japan/Muroran,2025,118.0,ecmwf_ifs,0,0.0
+Japan/Abashiri,2025,119.0,ecmwf_ifs,0,0.0
+Japan/Wakkanai,2025,124.0,ecmwf_ifs,0,0.0
+Japan/Kushiro,2025,126.0,ecmwf_ifs,0,0.0
+Japan/Kochi,2026,76.0,ecmwf_ifs,29,1.465073529411765
+Japan/Kofu,2026,78.0,ecmwf_ifs,29,1.5052696078431371
+Japan/Shizuoka,2026,78.0,ecmwf_ifs,29,1.2759803921568624
+Japan/Tokyo,2026,78.0,ecmwf_ifs,29,1.0227941176470585
+Japan/Yokohama,2026,78.0,ecmwf_ifs,29,1.0153186274509802
+Japan/Fukuoka,2026,78.0,ecmwf_ifs,29,1.4522058823529413
+Japan/Kumamoto,2026,79.0,ecmwf_ifs,29,1.5552696078431374
+Japan/Miyazaki,2026,79.0,ecmwf_ifs,29,1.0247549019607842
+Japan/Nagasaki,2026,79.0,ecmwf_ifs,29,0.7273284313725492
+Japan/Oita,2026,80.0,ecmwf_ifs,29,0.8537990196078433
+Japan/Saga,2026,80.0,ecmwf_ifs,29,1.1415441176470584
+Japan/Nagoya,2026,80.0,ecmwf_ifs,29,1.213602941176471
+Japan/Wakayama,2026,80.0,ecmwf_ifs,29,0.9616421568627449
+Japan/Hiroshima,2026,80.0,ecmwf_ifs,29,1.6300245098039217
+Japan/Kagoshima,2026,80.0,ecmwf_ifs,29,1.5025735294117641
+Japan/Nara,2026,81.0,ecmwf_ifs,29,1.2035539215686275
+Japan/Matsuyama,2026,81.0,ecmwf_ifs,29,0.7269607843137258
+Japan/Takamatsu,2026,81.0,ecmwf_ifs,29,0.5698529411764708
+Japan/Gifu,2026,81.0,ecmwf_ifs,29,1.7
+Japan/Tsu,2026,81.0,ecmwf_ifs,29,0.825857843137255
+Japan/Kumagaya,2026,81.0,ecmwf_ifs,29,0.9618872549019608
+Japan/Osaka,2026,82.0,ecmwf_ifs,29,1.3797794117647055
+Japan/Kobe,2026,82.0,ecmwf_ifs,29,1.5692401960784312
+Japan/Shimonoseki,2026,82.0,ecmwf_ifs,29,1.0775735294117648
+Japan/Kyoto,2026,82.0,ecmwf_ifs,29,1.1952205882352944
+Japan/Okayama,2026,82.0,ecmwf_ifs,29,1.0306372549019605
+Japan/Tokushima,2026,82.0,ecmwf_ifs,29,1.049877450980392
+Japan/Matsue,2026,83.0,ecmwf_ifs,29,0.009681372549019606
+Japan/Tottori,2026,83.0,ecmwf_ifs,29,0.17095588235294104
+Japan/Maebashi,2026,83.0,ecmwf_ifs,29,1.4441176470588237
+Japan/Utsunomiya,2026,84.0,ecmwf_ifs,29,1.2964460784313723
+Japan/Choshi,2026,84.0,ecmwf_ifs,29,0.6162990196078431
+Japan/Mito,2026,84.0,ecmwf_ifs,29,0.853799019607843
+Japan/Hikone,2026,85.0,ecmwf_ifs,29,0.5503676470588232
+Japan/Fukui,2026,85.0,ecmwf_ifs,29,0.5797794117647058
+Japan/Kanazawa,2026,86.0,ecmwf_ifs,29,0.7051470588235292
+Japan/Toyama,2026,87.0,ecmwf_ifs,28,0.9979797979797981
+Japan/Niigata,2026,91.0,ecmwf_ifs,24,0.4492816091954024
+Japan/Sendai,2026,92.0,ecmwf_ifs,23,1.5452380952380946
+Japan/Nagano,2026,93.0,ecmwf_ifs,22,0.42515432098765416
+Japan/Yamagata,2026,95.0,ecmwf_ifs,20,0.7466666666666668
+Japan/Akita,2026,99.0,ecmwf_ifs,16,0.6934523809523809
+Japan/Aomori,2026,104.0,ecmwf_ifs,13,0.5412037037037035
+Japan/Hakodate,2026,109.0,ecmwf_ifs,13,1.0594907407407408
+Japan/Sapporo,2026,114.0,ecmwf_ifs,13,1.3439814814814814
+Japan/Asahikawa,2026,114.0,ecmwf_ifs,13,0.7157407407407407
+Japan/Muroran,2026,118.0,ecmwf_ifs,16,1.682936507936508
+Japan/Abashiri,2026,119.0,ecmwf_ifs,17,-0.6892045454545457
+Japan/Wakkanai,2026,124.0,ecmwf_ifs,22,0.4484567901234567
+Japan/Kushiro,2026,126.0,ecmwf_ifs,24,0.4104885057471264

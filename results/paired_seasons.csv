@@ -1,0 +1,1169 @@
+region,location,year,issue,window,calendar_alert,new_alert,gain,error_change
+Japan,Japan/Wakkanai,2024,124.0,1,1,True,0,-1.7029594002852413
+Japan,Japan/Wakkanai,2025,124.0,1,1,True,0,-0.8739239394679021
+Japan,Japan/Asahikawa,2024,114.0,1,1,True,0,-0.9393763680540506
+Japan,Japan/Asahikawa,2025,114.0,1,1,True,0,0.12870305003118432
+Japan,Japan/Abashiri,2024,119.0,1,1,True,0,-3.1571872435394353
+Japan,Japan/Abashiri,2025,119.0,1,1,True,0,-2.681923254964503
+Japan,Japan/Sapporo,2024,114.0,1,1,True,0,-5.268059158076606
+Japan,Japan/Sapporo,2025,114.0,1,1,True,0,-0.4053302930005467
+Japan,Japan/Obihiro,2024,114.0,1,1,True,0,1.1805393044965484
+Japan,Japan/Obihiro,2025,114.0,1,1,True,0,0.23636512787812514
+Japan,Japan/Kushiro,2024,126.0,1,1,True,0,-3.199992444859401
+Japan,Japan/Kushiro,2025,126.0,1,1,True,0,-2.4931660829128397
+Japan,Japan/Muroran,2024,118.0,1,1,True,0,-4.042067899921652
+Japan,Japan/Muroran,2025,118.0,1,1,True,0,-1.2814686633105223
+Japan,Japan/Hakodate,2024,109.0,1,1,True,0,-1.2708024421774038
+Japan,Japan/Hakodate,2025,109.0,1,1,True,0,-0.03379746797822403
+Japan,Japan/Aomori,2024,104.0,1,1,True,0,-1.9209541908843946
+Japan,Japan/Aomori,2025,104.0,1,1,True,0,-0.245181451140553
+Japan,Japan/Akita,2024,99.0,1,1,True,0,-0.3948152068965989
+Japan,Japan/Akita,2025,99.0,1,1,True,0,-0.6052984736312528
+Japan,Japan/Morioka,2024,103.0,1,1,True,0,-4.590603055967692
+Japan,Japan/Morioka,2025,103.0,1,1,True,0,0.013102862287073691
+Japan,Japan/Yamagata,2024,95.0,1,1,True,0,-1.9743451313630551
+Japan,Japan/Yamagata,2025,95.0,1,1,True,0,1.790672273082178
+Japan,Japan/Sendai,2024,92.0,1,1,True,0,-0.35340311200219077
+Japan,Japan/Sendai,2025,92.0,1,1,True,0,0.49058869295663055
+Japan,Japan/Niigata,2024,91.0,1,1,True,0,0.38129109910659764
+Japan,Japan/Niigata,2025,91.0,1,1,True,0,-0.06447654637901312
+Japan,Japan/Kanazawa,2024,86.0,1,1,True,0,-1.377865753018439
+Japan,Japan/Kanazawa,2025,86.0,1,1,True,0,-1.811049414671384
+Japan,Japan/Toyama,2024,87.0,0,1,True,0,-0.7518811094231648
+Japan,Japan/Toyama,2025,87.0,1,1,True,0,2.3617489573606765
+Japan,Japan/Nagano,2024,93.0,1,1,True,0,-0.03262493941002731
+Japan,Japan/Nagano,2025,93.0,1,1,True,0,0.46332413028369235
+Japan,Japan/Utsunomiya,2024,84.0,0,0,True,-1,-0.2597224074193125
+Japan,Japan/Utsunomiya,2025,84.0,0,1,True,0,0.010536634965135683
+Japan,Japan/Fukui,2024,85.0,1,0,True,1,-1.5220540182660194
+Japan,Japan/Fukui,2025,85.0,0,1,True,0,-0.7979267904948681
+Japan,Japan/Maebashi,2024,83.0,0,1,False,1,-2.0712543447100744
+Japan,Japan/Maebashi,2025,83.0,0,1,True,0,1.9592065389853737
+Japan,Japan/Kumagaya,2024,81.0,0,1,False,1,-1.9736204469255618
+Japan,Japan/Kumagaya,2025,81.0,0,1,True,0,0.15335980156682982
+Japan,Japan/Mito,2024,84.0,0,0,True,-1,1.7780844914670348
+Japan,Japan/Mito,2025,84.0,0,1,True,0,1.3205856620394973
+Japan,Japan/Gifu,2024,81.0,0,1,True,0,-2.4667665656129403
+Japan,Japan/Gifu,2025,81.0,1,1,True,0,-0.3693922679479851
+Japan,Japan/Nagoya,2024,80.0,0,1,False,1,-2.249960242052416
+Japan,Japan/Nagoya,2025,80.0,0,1,True,0,-0.09893315648728018
+Japan,Japan/Kofu,2024,78.0,0,1,False,1,-6.082054227969078
+Japan,Japan/Kofu,2025,78.0,0,1,False,1,-5.425995226913918
+Japan,Japan/Choshi,2024,84.0,0,0,False,0,-0.24469659550442402
+Japan,Japan/Choshi,2025,84.0,1,1,True,0,0.5875621558789854
+Japan,Japan/Tsu,2024,81.0,1,1,True,0,0.7300916783034599
+Japan,Japan/Tsu,2025,81.0,1,1,True,0,0.6612975624158293
+Japan,Japan/Shizuoka,2024,78.0,0,1,False,1,-7.884834472197525
+Japan,Japan/Shizuoka,2025,78.0,0,1,False,1,-5.011789508471248
+Japan,Japan/Tokyo,2024,78.0,0,1,False,1,-3.1400083499495386
+Japan,Japan/Tokyo,2025,78.0,1,1,True,0,-1.1842673429645254
+Japan,Japan/Yokohama,2024,78.0,0,1,False,1,-6.044605295717348
+Japan,Japan/Yokohama,2025,78.0,0,1,False,1,-5.169462698536258
+Japan,Japan/Matsue,2024,83.0,1,0,True,1,-1.565536890000415
+Japan,Japan/Matsue,2025,83.0,1,1,True,0,-1.8757029599426214
+Japan,Japan/Tottori,2024,83.0,0,0,True,-1,0.8239035945941153
+Japan,Japan/Tottori,2025,83.0,1,1,True,0,1.4394754947053663
+Japan,Japan/Kyoto,2024,82.0,0,0,False,0,0.06546957547055571
+Japan,Japan/Kyoto,2025,82.0,1,1,True,0,2.2581392253782586
+Japan,Japan/Hikone,2024,85.0,0,0,True,-1,-0.18391303254313063
+Japan,Japan/Hikone,2025,85.0,0,1,True,0,-1.374450584901619
+Japan,Japan/Shimonoseki,2024,82.0,0,0,False,0,-0.029893997425875563
+Japan,Japan/Shimonoseki,2025,82.0,1,0,True,1,1.8157248900197351
+Japan,Japan/Hiroshima,2024,80.0,0,1,False,1,-2.403669783624764
+Japan,Japan/Hiroshima,2025,80.0,1,0,True,1,-0.7587810015455092
+Japan,Japan/Okayama,2024,82.0,0,0,False,0,-0.8233150106298748
+Japan,Japan/Okayama,2025,82.0,1,0,True,1,2.927454497816959
+Japan,Japan/Kobe,2024,82.0,0,0,False,0,0.16676534658570796
+Japan,Japan/Kobe,2025,82.0,0,0,True,-1,3.660043912924813
+Japan,Japan/Osaka,2024,82.0,0,0,False,0,-1.1182330689793583
+Japan,Japan/Osaka,2025,82.0,1,1,True,0,1.5018981043503836
+Japan,Japan/Wakayama,2024,80.0,0,0,False,0,0.07954140031626417
+Japan,Japan/Wakayama,2025,80.0,1,0,True,1,-0.581956677361978
+Japan,Japan/Nara,2024,81.0,0,0,False,0,-0.8797270730642914
+Japan,Japan/Nara,2025,81.0,1,1,True,0,1.743455668678497
+Japan,Japan/Fukuoka,2024,78.0,0,1,False,1,-4.749278406547604
+Japan,Japan/Fukuoka,2025,78.0,1,1,True,0,1.4102040316372033
+Japan,Japan/Saga,2024,80.0,1,1,False,-1,-0.19726776455453487
+Japan,Japan/Saga,2025,80.0,1,0,True,1,-0.998375167939733
+Japan,Japan/Oita,2024,80.0,0,1,False,1,-2.487491922971971
+Japan,Japan/Oita,2025,80.0,0,0,True,-1,0.3751145108786125
+Japan,Japan/Nagasaki,2024,79.0,0,1,False,1,-1.450021383434048
+Japan,Japan/Nagasaki,2025,79.0,1,0,True,1,-0.32792777404549867
+Japan,Japan/Kumamoto,2024,79.0,0,1,False,1,-3.2762294455974437
+Japan,Japan/Kumamoto,2025,79.0,1,1,True,0,0.7743203225705462
+Japan,Japan/Kagoshima,2024,80.0,0,1,False,1,-7.236011765791995
+Japan,Japan/Kagoshima,2025,80.0,0,1,True,0,0.18227446277753945
+Japan,Japan/Miyazaki,2024,79.0,0,1,False,1,-4.3521667943493645
+Japan,Japan/Miyazaki,2025,79.0,1,1,True,0,-1.669509376145494
+Japan,Japan/Matsuyama,2024,81.0,0,0,True,-1,1.070962082730365
+Japan,Japan/Matsuyama,2025,81.0,1,0,True,1,-4.14539742175314
+Japan,Japan/Takamatsu,2024,81.0,0,0,False,0,0.5339055206178507
+Japan,Japan/Takamatsu,2025,81.0,1,0,True,1,0.3949309384782185
+Japan,Japan/Kochi,2024,76.0,0,1,False,1,-3.9210552909427676
+Japan,Japan/Kochi,2025,76.0,1,1,True,0,1.2115714011151164
+Japan,Japan/Tokushima,2024,82.0,0,0,False,0,-0.4922968156212053
+Japan,Japan/Tokushima,2025,82.0,0,1,True,0,0.7869143469273809
+Switzerland,Switzerland/L'Abergement,2013,94.0,0,0,False,0,1.2157564806577676
+Switzerland,Switzerland/Adelboden,2013,115.0,0,1,False,1,-3.930404163384888
+Switzerland,Switzerland/Altdorf,2013,89.0,0,0,False,0,0.17799280739100176
+Switzerland,Switzerland/Andeer,2013,110.0,1,1,False,-1,1.5965234832322586
+Switzerland,Switzerland/Appenzell,2013,106.0,0,0,False,0,-0.01269578865689458
+Switzerland,Switzerland/Aurigeno,2013,76.0,0,0,False,0,-2.1548808650499254
+Switzerland,Switzerland/Azmoos,2013,93.0,0,0,False,0,0.1848996881675582
+Switzerland,Switzerland/Basel-Binningen,2013,78.0,0,0,False,0,-0.4422417393952376
+Switzerland,Switzerland/Bellelay,2013,109.0,0,0,False,0,-1.0429299986088498
+Switzerland,Switzerland/Birmensdorf,2013,93.0,0,0,False,0,0.4480561173667086
+Switzerland,Switzerland/Biel,2013,88.0,0,0,False,0,0.2473143986926969
+Switzerland,Switzerland/Bondo GR,2013,103.0,0,0,False,0,-3.366489317961542
+Switzerland,Switzerland/Boudry,2013,89.0,0,0,False,0,0.18553445602222318
+Switzerland,Switzerland/Brusio-Piazzo,2013,90.0,0,0,False,0,-1.1375542245867312
+Switzerland,Switzerland/Bauma,2013,103.0,0,0,False,0,-1.7085941035954608
+Switzerland,Switzerland/Buchs,2013,88.0,0,0,False,0,0.867084928097424
+Switzerland,Switzerland/Cartigny,2013,86.0,0,0,False,0,0.2846724328131236
+Switzerland,Switzerland/Cevio-Cavergno,2013,79.0,0,0,False,0,-2.3851004076575517
+Switzerland,Switzerland/Changins,2013,91.0,0,0,False,0,-0.6217615169642476
+Switzerland,Switzerland/Chur,2013,88.0,0,0,False,0,0.7101596877092904
+Switzerland,Switzerland/Chaumont,2013,117.0,0,0,False,0,-3.324722659280922
+Switzerland,Switzerland/Couvet,2013,106.0,0,0,False,0,-0.7971349173839961
+Switzerland,Switzerland/Diessenhofen,2013,98.0,0,0,False,0,1.7453989085929367
+Switzerland,Switzerland/Domat / Ems,2013,89.0,0,0,False,0,0.6567304417596462
+Switzerland,Switzerland/Dornach,2013,80.0,0,0,False,0,-0.0901652443539902
+Switzerland,Switzerland/Döttingen,2013,96.0,0,0,False,0,-2.376486892601628
+Switzerland,Switzerland/Disentis,2013,112.0,1,1,True,0,-0.8875028242056269
+Switzerland,Switzerland/Eschen-Boja,2013,89.0,0,0,False,0,-0.13898334097539156
+Switzerland,Switzerland/Edlibach,2013,110.0,1,1,True,0,0.37392842528457493
+Switzerland,Switzerland/Escholzmatt,2013,110.0,0,0,True,-1,-0.5099783007947218
+Switzerland,Switzerland/Estavayer-le-Lac,2013,92.0,0,0,False,0,-0.6122779888306846
+Switzerland,Switzerland/Elm,2013,113.0,1,1,False,-1,1.275315760256949
+Switzerland,Switzerland/Entlebuch,2013,103.0,0,0,False,0,1.5086589820804024
+Switzerland,Switzerland/Enges,2013,109.0,0,0,False,0,-3.3136582018990453
+Switzerland,Switzerland/Frauenfeld,2013,88.0,0,0,False,0,0.48525601132768426
+Switzerland,Switzerland/Fiesch,2013,107.0,0,0,False,0,1.1989724492347293
+Switzerland,Switzerland/Flawil,2013,101.0,0,0,False,0,-1.536449919498219
+Switzerland,Switzerland/Gadmen,2013,122.0,0,1,False,1,-3.9287330536764475
+Switzerland,Switzerland/Grellingen,2013,86.0,0,0,False,0,-0.5865617910259138
+Switzerland,Switzerland/Gstaad,2013,122.0,1,0,False,0,2.7888220293320103
+Switzerland,Switzerland/Heiden,2013,104.0,0,0,False,0,0.08926738930036482
+Switzerland,Switzerland/Hallau,2013,100.0,0,0,False,0,-1.064041811148127
+Switzerland,Switzerland/Hochdorf,2013,90.0,0,0,False,0,1.0072930882347384
+Switzerland,Switzerland/Höfen,2013,102.0,0,0,False,0,1.528157604765454
+Switzerland,Switzerland/Horgen,2013,93.0,0,0,False,0,-0.39841804397836
+Switzerland,Switzerland/Herzogenbuchsee,2013,98.0,0,0,False,0,-1.7782601447877928
+Switzerland,Switzerland/Jenaz,2013,104.0,1,0,False,0,0.6595848436872505
+Switzerland,Switzerland/Laufenburg,2013,97.0,0,0,False,0,-1.5857202862115223
+Switzerland,Switzerland/Locarno,2013,77.0,0,0,False,0,-1.8514095602096639
+Switzerland,Switzerland/Leysin,2013,117.0,0,1,False,1,-3.5948765894695978
+Switzerland,Switzerland/Liddes,2013,112.0,0,0,False,0,-4.196514051186011
+Switzerland,Switzerland/Linthal,2013,104.0,0,0,False,0,0.3987251037127493
+Switzerland,Switzerland/Liestal,2013,86.0,0,0,False,0,0.05924873170823197
+Switzerland,Switzerland/Longirod,2013,109.0,0,1,True,0,-1.7338446554503086
+Switzerland,Switzerland/Le Locle,2013,119.0,0,0,False,0,-1.8638693206153931
+Switzerland,Switzerland/Locarno-Monti,2013,69.0,0,0,False,0,-1.916471130103865
+Switzerland,Switzerland/Les Ponts-de-Martel,2013,123.0,0,1,False,1,-3.345806385060186
+Switzerland,Switzerland/Luzern,2013,101.0,0,0,False,0,-0.14366484090319442
+Switzerland,Switzerland/Moudon,2013,98.0,0,0,False,0,-0.08349696753742641
+Switzerland,Switzerland/Merishausen,2013,97.0,0,0,False,0,-2.0126794118195557
+Switzerland,Switzerland/Comprovasco / Motto,2013,80.0,0,0,False,0,-1.2327334960309226
+Switzerland,"Switzerland/Muri, AG",2013,100.0,0,0,False,0,-2.549025317045687
+Switzerland,Switzerland/Moutier,2013,102.0,0,0,False,0,0.2170665302519561
+Switzerland,Switzerland/Martina,2013,116.0,0,1,False,1,-0.8606155135125984
+Switzerland,Switzerland/Murg,2013,96.0,0,0,False,0,-1.9864609206441868
+Switzerland,Switzerland/Näfels,2013,101.0,0,0,False,0,-1.6399103657919802
+Switzerland,Switzerland/Neuhausen,2013,95.0,0,0,False,0,1.4353790064013916
+Switzerland,Switzerland/Orbe / Bochuz,2013,98.0,0,0,False,0,0.6122310647285305
+Switzerland,Switzerland/Oeschberg,2013,102.0,0,0,False,0,-1.1946673490861404
+Switzerland,Switzerland/Oberehrendingen,2013,92.0,0,0,False,0,1.7226229725500373
+Switzerland,Switzerland/Orvin,2013,104.0,0,0,False,0,0.3223668101170647
+Switzerland,Switzerland/Osterfingen,2013,99.0,0,0,False,0,-1.3589547206665094
+Switzerland,Switzerland/Les Plans-sur-Bex,2013,115.0,0,0,False,0,-1.3135494250300699
+Switzerland,Switzerland/Posieux,2013,104.0,0,0,False,0,-0.11178964389998924
+Switzerland,Switzerland/Prato-Sornico,2013,91.0,0,0,False,0,0.5204876505800462
+Switzerland,"Switzerland/Stein, AR II",2013,106.0,0,0,False,0,-0.6537609951289429
+Switzerland,Switzerland/Rafz,2013,98.0,0,0,False,0,-1.773018688512476
+Switzerland,"Switzerland/Raperswilen, TG",2013,101.0,0,0,False,0,-1.5827184364829225
+Switzerland,Switzerland/Les Rangiers,2013,107.0,0,0,False,0,1.307999483137614
+Switzerland,Switzerland/Rorschach,2013,91.0,0,0,False,0,-0.1658912958667793
+Switzerland,Switzerland/Scuol,2013,114.0,1,0,False,0,-0.04401509910130308
+Switzerland,Switzerland/Schiers,2013,104.0,1,0,True,1,-5.295787287759929
+Switzerland,Switzerland/Schönenwerd,2013,97.0,0,0,False,0,1.9965093501952786
+Switzerland,Switzerland/Seewil,2013,91.0,0,0,False,0,1.2402048999086333
+Switzerland,Switzerland/Seon,2013,94.0,0,0,False,0,0.39907493068027566
+Switzerland,Switzerland/Seewis Dorf,2013,104.0,1,0,False,0,-1.9426656955547186
+Switzerland,Switzerland/Sagno TI,2013,81.0,0,0,False,0,-3.4391538951341225
+Switzerland,Switzerland/Sargans II,2013,94.0,0,0,False,0,1.0102185302041828
+Switzerland,Switzerland/Simplon-Dorf,2013,123.0,0,1,False,1,-2.0629648786385886
+Switzerland,Switzerland/Sihlbrugg,2013,96.0,0,0,False,0,-0.3135108426072515
+Switzerland,Switzerland/Silenen,2013,95.0,0,0,False,0,0.920066435026607
+Switzerland,Switzerland/St. Luc,2013,121.0,1,1,False,-1,1.945509021673719
+Switzerland,Switzerland/Sarnen,2013,90.0,0,0,False,0,0.36365524635273605
+Switzerland,Switzerland/Stampa,2013,107.0,0,1,False,1,-2.211292176250466
+Switzerland,Switzerland/Sta. Maria (Val Mustair),2013,116.0,1,0,False,0,0.7081393747169529
+Switzerland,Switzerland/Therwil,2013,86.0,0,0,False,0,0.2185139620316816
+Switzerland,Switzerland/Trient,2013,121.0,1,0,False,0,0.02900739414842768
+Switzerland,Switzerland/Thusis,2013,94.0,0,0,False,0,-0.4475490253617931
+Switzerland,Switzerland/Unterseen,2013,88.0,0,0,False,0,0.9862119767274438
+Switzerland,Switzerland/Vals,2013,122.0,1,1,True,0,2.331027909213846
+Switzerland,Switzerland/Vergeletto,2013,101.0,0,0,False,0,1.130861004715081
+Switzerland,Switzerland/Versoix,2013,87.0,0,0,False,0,-3.038956253145379
+Switzerland,Switzerland/Villnachern,2013,91.0,0,0,False,0,0.9378961290746837
+Switzerland,Switzerland/La Valsainte,2013,114.0,0,0,False,0,1.7690811078639432
+Switzerland,Switzerland/Wädenswil,2013,92.0,0,0,False,0,-0.30255597968901426
+Switzerland,"Switzerland/Wattwil, SG",2013,106.0,0,0,False,0,-0.41858296511614235
+Switzerland,Switzerland/Wetzikon,2013,95.0,0,0,False,0,-0.01726509931580633
+Switzerland,Switzerland/Wiliberg,2013,103.0,0,0,False,0,-2.1063209919275963
+Switzerland,Switzerland/Wildhaus,2013,116.0,0,0,False,0,1.1928178471175788
+Switzerland,"Switzerland/Wil, SG",2013,96.0,0,0,False,0,1.9265615007032082
+Switzerland,Switzerland/Wolhusen,2013,103.0,0,0,False,0,-1.606336116311276
+Switzerland,Switzerland/Worb BE,2013,98.0,0,0,False,0,-0.9329402500571318
+Switzerland,Switzerland/Winterthur,2013,97.0,0,0,False,0,2.7253976086709955
+Switzerland,Switzerland/Wynau,2013,99.0,0,0,False,0,-2.0979207838041862
+Switzerland,Switzerland/Zürich-Albisgütli,2013,94.0,0,0,False,0,0.20686630503897785
+Switzerland,Switzerland/Zürich-MeteoSchweiz,2013,88.0,0,0,False,0,-0.2689096379462992
+Switzerland,Switzerland/Zizers,2013,88.0,0,0,False,0,0.09253752034215879
+Switzerland,Switzerland/Zürich-Witikon,2013,92.0,0,0,False,0,-0.8199553234314685
+Switzerland,Switzerland/Zweisimmen,2013,114.0,1,0,False,0,0.7344603860868595
+Switzerland,Switzerland/L'Abergement,2014,94.0,1,1,True,0,4.186493456393244
+Switzerland,Switzerland/Altdorf,2014,89.0,1,1,True,0,2.3673963176512967
+Switzerland,Switzerland/Andeer,2014,110.0,1,1,True,0,-0.836431965050112
+Switzerland,Switzerland/Appenzell,2014,106.0,1,1,True,0,-1.3847382062186
+Switzerland,Switzerland/Aurigeno,2014,76.0,0,1,True,0,-3.1024280291172044
+Switzerland,Switzerland/Azmoos,2014,93.0,1,1,True,0,-0.10080706395166317
+Switzerland,Switzerland/Bellelay,2014,109.0,1,1,True,0,-3.508695377651309
+Switzerland,Switzerland/Birmensdorf,2014,93.0,1,1,True,0,-2.7342857991068072
+Switzerland,Switzerland/Biel,2014,88.0,1,1,True,0,3.9013334030853963
+Switzerland,Switzerland/Bondo GR,2014,103.0,1,1,True,0,-0.4517319410157583
+Switzerland,Switzerland/Boudry,2014,89.0,1,1,True,0,1.4936474302565532
+Switzerland,Switzerland/Brusio-Piazzo,2014,90.0,1,1,True,0,5.206960198719948
+Switzerland,Switzerland/Cartigny,2014,86.0,1,1,True,0,3.172033499477954
+Switzerland,Switzerland/Chardonne,2014,91.0,1,1,True,0,-4.247832180356239
+Switzerland,Switzerland/Cevio-Cavergno,2014,79.0,1,1,True,0,-3.3725172027569297
+Switzerland,Switzerland/Changins,2014,91.0,1,1,True,0,2.4723821782148416
+Switzerland,Switzerland/Chaumont,2014,117.0,1,1,True,0,-0.7157792259956519
+Switzerland,Switzerland/Couvet,2014,106.0,1,1,True,0,-1.4729951609903402
+Switzerland,Switzerland/Diessenhofen,2014,98.0,1,1,True,0,0.0950995066939555
+Switzerland,Switzerland/Domat / Ems,2014,89.0,1,1,True,0,3.5343405015473603
+Switzerland,Switzerland/Dornach,2014,80.0,1,1,True,0,0.9205398876386841
+Switzerland,Switzerland/Disentis,2014,112.0,1,1,True,0,-4.712331260636178
+Switzerland,Switzerland/Eschen-Boja,2014,89.0,1,1,True,0,3.2700329816374527
+Switzerland,Switzerland/Escholzmatt,2014,110.0,1,1,True,0,-0.7268595101352648
+Switzerland,Switzerland/Estavayer-le-Lac,2014,92.0,1,1,True,0,1.3054647562148745
+Switzerland,Switzerland/Entlebuch,2014,103.0,1,1,True,0,-0.33232783703108737
+Switzerland,Switzerland/Frauenfeld,2014,88.0,1,1,True,0,-0.025505605247104768
+Switzerland,Switzerland/Flawil,2014,101.0,1,1,True,0,-0.4971982273785951
+Switzerland,Switzerland/Grellingen,2014,86.0,1,1,True,0,2.8400949898700105
+Switzerland,Switzerland/Gstaad,2014,122.0,1,1,False,-1,6.550906899542301
+Switzerland,Switzerland/Hallau,2014,100.0,1,1,True,0,-0.24051011396268507
+Switzerland,Switzerland/Hochdorf,2014,90.0,1,1,True,0,-2.489499414735061
+Switzerland,Switzerland/Horgen,2014,93.0,1,1,True,0,-0.5993386312166233
+Switzerland,Switzerland/Jenaz,2014,104.0,1,1,True,0,-1.601918246267088
+Switzerland,Switzerland/Locarno,2014,77.0,0,1,True,0,-2.654159853312624
+Switzerland,Switzerland/Liestal,2014,86.0,1,1,True,0,-2.067620841570493
+Switzerland,Switzerland/Longirod,2014,109.0,1,1,True,0,0.6282146805004398
+Switzerland,Switzerland/Locarno-Monti,2014,69.0,0,1,False,1,-3.4127143527451977
+Switzerland,Switzerland/Les Ponts-de-Martel,2014,123.0,1,1,True,0,1.7521970694236693
+Switzerland,Switzerland/Comprovasco / Motto,2014,80.0,0,1,False,1,-4.37970298801142
+Switzerland,Switzerland/Moutier,2014,102.0,1,1,True,0,-3.866008327919575
+Switzerland,Switzerland/Martina,2014,116.0,1,1,True,0,-4.865081082849846
+Switzerland,Switzerland/Oberehrendingen,2014,92.0,1,1,True,0,3.878291479350686
+Switzerland,Switzerland/Les Plans-sur-Bex,2014,115.0,0,1,True,0,-3.012171806640298
+Switzerland,Switzerland/Prato-Sornico,2014,91.0,0,1,True,0,-2.909786094460703
+Switzerland,"Switzerland/Stein, AR II",2014,106.0,1,1,True,0,-0.2865647407938212
+Switzerland,"Switzerland/Raperswilen, TG",2014,101.0,1,1,True,0,0.31870253754922295
+Switzerland,Switzerland/Les Rangiers,2014,107.0,1,1,True,0,0.7919064253421286
+Switzerland,Switzerland/Rorschach,2014,91.0,1,1,True,0,2.3115968295944764
+Switzerland,Switzerland/Scuol,2014,114.0,1,1,True,0,3.2439607994523456
+Switzerland,Switzerland/Schönenwerd,2014,97.0,1,1,True,0,-2.0514507181055137
+Switzerland,Switzerland/Seewil,2014,91.0,1,1,True,0,3.2612631273117305
+Switzerland,Switzerland/Seon,2014,94.0,0,1,True,0,-0.924377323411818
+Switzerland,Switzerland/Le SÈpey,2014,114.0,1,1,True,0,8.501337986118983
+Switzerland,Switzerland/Sagno TI,2014,81.0,0,1,True,0,-5.06880585644317
+Switzerland,Switzerland/Sihlbrugg,2014,96.0,1,1,True,0,0.3917871093131353
+Switzerland,Switzerland/Silenen,2014,95.0,1,1,True,0,-0.940444041766705
+Switzerland,Switzerland/Sarnen,2014,90.0,1,1,True,0,3.0825510018761832
+Switzerland,Switzerland/Stampa,2014,107.0,1,1,True,0,0.24424146285065085
+Switzerland,Switzerland/Sta. Maria (Val Mustair),2014,116.0,1,1,True,0,-0.6688514027656769
+Switzerland,Switzerland/Therwil,2014,86.0,1,1,True,0,-2.205312617047298
+Switzerland,Switzerland/Trient,2014,121.0,1,1,True,0,3.0779169739778514
+Switzerland,Switzerland/Unterseen,2014,88.0,1,1,False,-1,4.535587992808587
+Switzerland,Switzerland/Vals,2014,122.0,1,1,True,0,0.9104234322119797
+Switzerland,Switzerland/Vergeletto,2014,101.0,0,1,True,0,-2.027056828075354
+Switzerland,Switzerland/Versoix,2014,87.0,1,1,True,0,3.463046057495111
+Switzerland,Switzerland/La Valsainte,2014,114.0,1,1,True,0,-2.1907006842441508
+Switzerland,Switzerland/Wädenswil,2014,92.0,1,1,True,0,0.3592512284930063
+Switzerland,"Switzerland/Wattwil, SG",2014,106.0,1,1,True,0,-2.3534888935687093
+Switzerland,Switzerland/Wetzikon,2014,95.0,1,1,True,0,-2.195596562216167
+Switzerland,Switzerland/Wiliberg,2014,103.0,1,1,True,0,5.686746351397375
+Switzerland,Switzerland/Wildhaus,2014,116.0,1,1,True,0,-1.4567305407603985
+Switzerland,Switzerland/Wolhusen,2014,103.0,1,1,True,0,-0.7939721801833723
+Switzerland,Switzerland/Worb BE,2014,98.0,1,1,True,0,-0.6555111971457652
+Switzerland,Switzerland/Winterthur,2014,97.0,1,1,True,0,-1.827068960497371
+Switzerland,Switzerland/Wynau,2014,99.0,1,1,True,0,-2.327104493526477
+Switzerland,Switzerland/Zürich-Albisgütli,2014,94.0,1,1,True,0,-0.006391544123943049
+Switzerland,Switzerland/Zürich-MeteoSchweiz,2014,88.0,1,1,True,0,2.9275134649431216
+Switzerland,Switzerland/Zizers,2014,88.0,1,1,True,0,0.8173477833518987
+Switzerland,Switzerland/Zürich-Witikon,2014,92.0,1,1,True,0,0.21628627956455304
+Switzerland,Switzerland/L'Abergement,2015,94.0,0,1,True,0,-0.17080208719080225
+Switzerland,Switzerland/Adelboden,2015,115.0,1,1,True,0,-5.766931457021839
+Switzerland,Switzerland/Altdorf,2015,89.0,0,1,True,0,-1.4796767960520825
+Switzerland,Switzerland/Andeer,2015,110.0,1,1,True,0,-1.6627447064597476
+Switzerland,Switzerland/Appenzell,2015,106.0,1,1,True,0,-2.399156166061873
+Switzerland,Switzerland/Aurigeno,2015,76.0,0,0,False,0,-2.9511031782151385
+Switzerland,Switzerland/Azmoos,2015,93.0,1,1,True,0,-2.3092551356054685
+Switzerland,Switzerland/Basel-Binningen,2015,78.0,0,1,False,1,-2.771704248130874
+Switzerland,Switzerland/Bellelay,2015,109.0,0,1,True,0,-1.3539727036967761
+Switzerland,Switzerland/Birmensdorf,2015,93.0,0,1,True,0,-1.4434361161681784
+Switzerland,Switzerland/Biel,2015,88.0,0,1,True,0,-0.6043142467777869
+Switzerland,Switzerland/Bondo GR,2015,103.0,1,1,True,0,2.058561898842364
+Switzerland,Switzerland/Boudry,2015,89.0,0,1,True,0,-1.240702748017382
+Switzerland,Switzerland/Brusio-Piazzo,2015,90.0,0,1,True,0,-3.693245348461261
+Switzerland,Switzerland/Bauma,2015,103.0,1,1,True,0,0.9061917632765999
+Switzerland,Switzerland/Buchs,2015,88.0,0,1,True,0,-1.8801828848648547
+Switzerland,Switzerland/Cartigny,2015,86.0,0,1,True,0,-1.9859362271111012
+Switzerland,Switzerland/Cevio-Cavergno,2015,79.0,0,1,False,1,-5.070155860780169
+Switzerland,Switzerland/Chur,2015,88.0,0,1,True,0,-2.6876207362017155
+Switzerland,Switzerland/Chaumont,2015,117.0,1,1,True,0,0.8693396438432561
+Switzerland,Switzerland/Couvet,2015,106.0,0,1,True,0,-2.4585452373784458
+Switzerland,Switzerland/Diessenhofen,2015,98.0,1,1,True,0,0.977424128846466
+Switzerland,Switzerland/Domat / Ems,2015,89.0,0,1,True,0,-2.136592283832112
+Switzerland,Switzerland/Dornach,2015,80.0,0,1,False,1,-2.1418447203564543
+Switzerland,Switzerland/Döttingen,2015,96.0,1,1,True,0,0.17979963917220942
+Switzerland,Switzerland/Eschen-Boja,2015,89.0,0,1,True,0,-2.5371829718313315
+Switzerland,Switzerland/Escholzmatt,2015,110.0,1,1,True,0,-1.6423447619186007
+Switzerland,Switzerland/Estavayer-le-Lac,2015,92.0,0,1,False,1,-1.845272384771448
+Switzerland,Switzerland/Elm,2015,113.0,1,1,True,0,-0.8278286528558443
+Switzerland,Switzerland/Entlebuch,2015,103.0,1,1,True,0,-0.399547848815768
+Switzerland,Switzerland/Enges,2015,109.0,1,1,True,0,-0.15606838386109967
+Switzerland,Switzerland/Frauenfeld,2015,88.0,1,1,True,0,0.04841474301388082
+Switzerland,Switzerland/Fiesch,2015,107.0,1,1,True,0,1.5165832780238642
+Switzerland,Switzerland/Flawil,2015,101.0,1,1,False,-1,-0.15826904467780722
+Switzerland,Switzerland/Gadmen,2015,122.0,1,1,True,0,4.512247428575716
+Switzerland,Switzerland/Grellingen,2015,86.0,0,1,True,0,-1.565706581757829
+Switzerland,Switzerland/Gstaad,2015,122.0,1,1,False,-1,3.6003550036529974
+Switzerland,Switzerland/Hard b. Weinfelden,2015,100.0,1,1,True,0,1.9874878021851696
+Switzerland,Switzerland/Heiden,2015,104.0,1,1,True,0,-1.2139546882526533
+Switzerland,Switzerland/Hallau,2015,100.0,1,1,True,0,1.6471643622494385
+Switzerland,Switzerland/Hochdorf,2015,90.0,1,1,True,0,-1.716903131476677
+Switzerland,Switzerland/Höfen,2015,102.0,1,1,True,0,-1.4733833923368787
+Switzerland,Switzerland/Horgen,2015,93.0,0,1,True,0,-2.8354119483299405
+Switzerland,Switzerland/Herzogenbuchsee,2015,98.0,1,1,True,0,-0.03393412806878615
+Switzerland,Switzerland/Jenaz,2015,104.0,1,1,True,0,1.6520858946554062
+Switzerland,Switzerland/Laufenburg,2015,97.0,0,1,True,0,-1.009095893284229
+Switzerland,Switzerland/Locarno,2015,77.0,0,1,False,1,-2.4533863525934034
+Switzerland,Switzerland/Leysin,2015,117.0,1,1,True,0,-0.8912063085522188
+Switzerland,Switzerland/Liddes,2015,112.0,0,1,False,1,-9.385649010284972
+Switzerland,Switzerland/Linthal,2015,104.0,1,1,True,0,-1.821277401941602
+Switzerland,Switzerland/Liestal,2015,86.0,0,1,True,0,-1.501048780816876
+Switzerland,Switzerland/Le Locle,2015,119.0,1,1,True,0,-0.19774313941279953
+Switzerland,Switzerland/Locarno-Monti,2015,69.0,0,0,False,0,-2.6015041211507057
+Switzerland,Switzerland/Les Ponts-de-Martel,2015,123.0,1,1,True,0,-0.14059229467097634
+Switzerland,Switzerland/Luzern,2015,101.0,1,1,True,0,1.5669168420088706
+Switzerland,Switzerland/Moudon,2015,98.0,1,1,True,0,2.1150348212411965
+Switzerland,Switzerland/Merishausen,2015,97.0,1,1,True,0,0.860127415116902
+Switzerland,"Switzerland/Muri, AG",2015,100.0,1,1,True,0,-0.06572887090266377
+Switzerland,Switzerland/Moutier,2015,102.0,1,1,True,0,-1.0800197093499095
+Switzerland,Switzerland/Martina,2015,116.0,1,1,True,0,1.501221862206278
+Switzerland,Switzerland/Murg,2015,96.0,1,1,True,0,-1.0245329151982459
+Switzerland,Switzerland/Näfels,2015,101.0,1,1,True,0,-0.05557415748812922
+Switzerland,Switzerland/Neuhausen,2015,95.0,1,1,True,0,1.2375002556180528
+Switzerland,Switzerland/Orbe / Bochuz,2015,98.0,1,1,True,0,1.8255581151780218
+Switzerland,Switzerland/Oeschberg,2015,102.0,1,1,True,0,0.17554045151139963
+Switzerland,Switzerland/Oberehrendingen,2015,92.0,1,1,True,0,-2.7586774285886833
+Switzerland,Switzerland/Orvin,2015,104.0,1,1,True,0,1.7963143914392
+Switzerland,Switzerland/Osterfingen,2015,99.0,1,1,True,0,1.5873724709328947
+Switzerland,Switzerland/Les Plans-sur-Bex,2015,115.0,1,1,True,0,-1.8381432114919312
+Switzerland,Switzerland/Posieux,2015,104.0,1,1,True,0,1.152227892439993
+Switzerland,Switzerland/Prato-Sornico,2015,91.0,0,1,True,0,-4.0887792279709565
+Switzerland,"Switzerland/Stein, AR II",2015,106.0,1,1,True,0,-1.8872307602724874
+Switzerland,Switzerland/Rafz,2015,98.0,1,1,True,0,-0.234089810651402
+Switzerland,"Switzerland/Raperswilen, TG",2015,101.0,1,1,True,0,0.8459333297998821
+Switzerland,Switzerland/Les Rangiers,2015,107.0,1,1,True,0,-0.5726820231468661
+Switzerland,Switzerland/Rorschach,2015,91.0,0,1,True,0,-2.543683591814217
+Switzerland,Switzerland/Scuol,2015,114.0,1,1,True,0,-0.47149112054141185
+Switzerland,Switzerland/Schiers,2015,104.0,1,1,True,0,1.4349991753536777
+Switzerland,Switzerland/Schönenwerd,2015,97.0,1,1,True,0,0.40923688883787523
+Switzerland,Switzerland/Seewil,2015,91.0,0,1,True,0,-0.08178635379901933
+Switzerland,Switzerland/Seon,2015,94.0,0,1,True,0,-2.4786998743484787
+Switzerland,Switzerland/Seewis Dorf,2015,104.0,1,1,True,0,1.3449917935675044
+Switzerland,Switzerland/Le SÈpey,2015,114.0,1,1,True,0,3.6979006227470137
+Switzerland,Switzerland/Sagno TI,2015,81.0,0,0,False,0,-4.670661316256291
+Switzerland,Switzerland/Sargans II,2015,94.0,0,1,True,0,-2.6066332143785553
+Switzerland,Switzerland/Simplon-Dorf,2015,123.0,1,1,True,0,-1.4028719495929902
+Switzerland,Switzerland/Sihlbrugg,2015,96.0,1,1,True,0,1.5391846610584308
+Switzerland,Switzerland/Silenen,2015,95.0,1,1,True,0,1.1923488964412998
+Switzerland,Switzerland/St. Luc,2015,121.0,1,1,True,0,-1.5259022540381721
+Switzerland,Switzerland/Sarnen,2015,90.0,0,1,True,0,-2.0274105399872706
+Switzerland,Switzerland/Stampa,2015,107.0,1,1,True,0,3.818180146161872
+Switzerland,Switzerland/Sta. Maria (Val Mustair),2015,116.0,1,1,True,0,1.6519980378440202
+Switzerland,Switzerland/Therwil,2015,86.0,0,1,False,1,-2.1563266583657956
+Switzerland,Switzerland/Trient,2015,121.0,1,1,True,0,2.321694632971452
+Switzerland,Switzerland/Thusis,2015,94.0,1,1,True,0,0.6239957219813244
+Switzerland,Switzerland/Unterseen,2015,88.0,0,1,False,1,-3.1434869438509905
+Switzerland,Switzerland/Vals,2015,122.0,1,1,True,0,2.7985783570609906
+Switzerland,Switzerland/Vergeletto,2015,101.0,1,1,False,-1,2.41067987924262
+Switzerland,Switzerland/Villnachern,2015,91.0,1,1,True,0,-1.9795920451829296
+Switzerland,Switzerland/Vira / Gambarogno,2015,82.0,0,1,False,1,-2.0943960639406427
+Switzerland,Switzerland/La Valsainte,2015,114.0,1,1,True,0,0.9699426983252115
+Switzerland,Switzerland/Wädenswil,2015,92.0,0,1,True,0,-3.1568522643706505
+Switzerland,"Switzerland/Wattwil, SG",2015,106.0,0,1,True,0,-2.4136793169708683
+Switzerland,Switzerland/Wengen,2015,112.0,0,1,True,0,-3.6496275200579893
+Switzerland,Switzerland/Wetzikon,2015,95.0,1,1,False,-1,1.3058006258919985
+Switzerland,Switzerland/Wiliberg,2015,103.0,1,1,True,0,1.6912812832481574
+Switzerland,Switzerland/Wildhaus,2015,116.0,0,1,True,0,-0.8000307626172942
+Switzerland,"Switzerland/Wil, SG",2015,96.0,1,1,False,-1,-0.05132712459855093
+Switzerland,Switzerland/Wolhusen,2015,103.0,1,1,True,0,-0.017743297224518173
+Switzerland,Switzerland/Worb BE,2015,98.0,1,1,True,0,0.8214665946620541
+Switzerland,Switzerland/Winterthur,2015,97.0,1,0,True,1,-0.5216439033620746
+Switzerland,Switzerland/Wynau,2015,99.0,1,1,True,0,-0.0031142690995327182
+Switzerland,Switzerland/Zürich-MeteoSchweiz,2015,88.0,0,1,True,0,-1.768353099812054
+Switzerland,Switzerland/Zizers,2015,88.0,0,1,True,0,-2.657744446440118
+Switzerland,Switzerland/Zürich-Witikon,2015,92.0,1,1,True,0,-2.654139654727837
+Switzerland,Switzerland/Zweisimmen,2015,114.0,1,1,True,0,-0.06137343844785548
+Switzerland,Switzerland/L'Abergement,2016,94.0,1,1,True,0,1.355867481212722
+Switzerland,Switzerland/Adelboden,2016,115.0,0,1,True,0,-4.425831153878299
+Switzerland,Switzerland/Altdorf,2016,89.0,1,1,True,0,0.6577768399201736
+Switzerland,Switzerland/Andeer,2016,110.0,1,1,True,0,-1.8998646943985102
+Switzerland,Switzerland/Appenzell,2016,106.0,0,1,True,0,-3.1580332880998725
+Switzerland,Switzerland/Aurigeno,2016,76.0,0,1,False,1,-4.8802678227427325
+Switzerland,Switzerland/Azmoos,2016,93.0,1,1,True,0,2.0815473619553497
+Switzerland,Switzerland/Basel-Binningen,2016,78.0,0,1,True,0,-1.9872454004752216
+Switzerland,Switzerland/Bellelay,2016,109.0,0,1,True,0,-0.40740269890209646
+Switzerland,Switzerland/Birmensdorf,2016,93.0,0,1,True,0,-0.38587930439085927
+Switzerland,Switzerland/Bondo GR,2016,103.0,1,1,True,0,-0.4387165861063673
+Switzerland,Switzerland/Boudry,2016,89.0,1,1,False,-1,2.201465569142528
+Switzerland,Switzerland/Brusio-Piazzo,2016,90.0,0,1,False,1,-4.454595384485021
+Switzerland,Switzerland/Bauma,2016,103.0,1,1,True,0,-0.7847778884643102
+Switzerland,Switzerland/Buchs,2016,88.0,1,1,True,0,2.0197345826053423
+Switzerland,Switzerland/Cartigny,2016,86.0,1,1,False,-1,2.5915292565617865
+Switzerland,Switzerland/Cevio-Cavergno,2016,79.0,0,1,False,1,-6.070588986167713
+Switzerland,Switzerland/Changins,2016,91.0,0,1,False,1,-2.8496071984095233
+Switzerland,Switzerland/Chur,2016,88.0,1,1,True,0,2.7616602714349945
+Switzerland,Switzerland/Chaumont,2016,117.0,0,1,True,0,0.05874011286221914
+Switzerland,Switzerland/Couvet,2016,106.0,1,1,True,0,-0.7951404171758902
+Switzerland,Switzerland/Diessenhofen,2016,98.0,1,1,True,0,-1.2012681840504467
+Switzerland,Switzerland/Domat / Ems,2016,89.0,1,1,True,0,2.265269437677979
+Switzerland,Switzerland/Dornach,2016,80.0,0,1,False,1,0.14013058590938043
+Switzerland,Switzerland/Döttingen,2016,96.0,1,1,True,0,-2.093912734457562
+Switzerland,Switzerland/Eschen-Boja,2016,89.0,1,1,True,0,2.2485218429514022
+Switzerland,Switzerland/Escholzmatt,2016,110.0,0,1,True,0,-0.9836538728232753
+Switzerland,Switzerland/Estavayer-le-Lac,2016,92.0,0,1,False,1,-2.939100123668018
+Switzerland,Switzerland/Entlebuch,2016,103.0,1,1,True,0,0.18968119100794656
+Switzerland,Switzerland/Enges,2016,109.0,1,1,True,0,1.2256306229760696
+Switzerland,Switzerland/Frauenfeld,2016,88.0,0,0,True,-1,-0.16047876209088408
+Switzerland,Switzerland/Fiesch,2016,107.0,1,1,True,0,2.208073661160287
+Switzerland,Switzerland/Flawil,2016,101.0,1,1,True,0,0.6102442155996366
+Switzerland,Switzerland/Gadmen,2016,122.0,1,1,True,0,-0.05800397170919247
+Switzerland,Switzerland/Grellingen,2016,86.0,1,0,False,0,1.2518221826631404
+Switzerland,Switzerland/Gstaad,2016,122.0,0,0,False,0,2.1692052551749965
+Switzerland,Switzerland/Hard b. Weinfelden,2016,100.0,1,1,True,0,-3.5723069249380437
+Switzerland,Switzerland/Heiden,2016,104.0,1,1,True,0,2.44881030923575
+Switzerland,Switzerland/Hallau,2016,100.0,1,1,True,0,1.0520949632765975
+Switzerland,Switzerland/Hochdorf,2016,90.0,1,1,True,0,-0.030925781655537277
+Switzerland,Switzerland/Höfen,2016,102.0,1,1,True,0,1.7867405543064416
+Switzerland,Switzerland/Herzogenbuchsee,2016,98.0,1,1,True,0,-0.42670145182388985
+Switzerland,Switzerland/Jenaz,2016,104.0,1,1,True,0,-2.517560014992622
+Switzerland,Switzerland/Laufenburg,2016,97.0,1,1,True,0,0.06910984611340698
+Switzerland,Switzerland/Locarno,2016,77.0,0,1,False,1,-3.944075648890472
+Switzerland,Switzerland/Leysin,2016,117.0,0,1,True,0,-2.4170158778948654
+Switzerland,Switzerland/Liddes,2016,112.0,0,1,False,1,-8.537990625691556
+Switzerland,Switzerland/Liestal,2016,86.0,1,0,True,1,0.7481370718379399
+Switzerland,Switzerland/Le Locle,2016,119.0,0,1,True,0,-0.32952038598839994
+Switzerland,Switzerland/Locarno-Monti,2016,69.0,0,0,False,0,-3.4534115427013106
+Switzerland,Switzerland/Les Ponts-de-Martel,2016,123.0,0,0,False,0,-1.1549655107084131
+Switzerland,Switzerland/Luzern,2016,101.0,1,1,True,0,-0.0765881579937
+Switzerland,Switzerland/Moudon,2016,98.0,1,1,True,0,-2.57879707001008
+Switzerland,Switzerland/Merishausen,2016,97.0,0,1,True,0,0.4666976680836976
+Switzerland,Switzerland/Comprovasco / Motto,2016,80.0,0,1,False,1,-3.6376684976475566
+Switzerland,"Switzerland/Muri, AG",2016,100.0,1,1,True,0,-4.228371492093281
+Switzerland,Switzerland/Moutier,2016,102.0,0,1,True,0,-0.06376482016886342
+Switzerland,Switzerland/Martina,2016,116.0,0,1,True,0,-3.3841458206567783
+Switzerland,Switzerland/Murg,2016,96.0,1,1,True,0,-3.0045287936213816
+Switzerland,Switzerland/Näfels,2016,101.0,1,1,True,0,-2.790871037233976
+Switzerland,Switzerland/Neuhausen,2016,95.0,1,1,True,0,-0.10998664286831339
+Switzerland,Switzerland/Orbe / Bochuz,2016,98.0,1,1,True,0,-1.8056810353730945
+Switzerland,Switzerland/Oeschberg,2016,102.0,1,1,True,0,-4.404494342412925
+Switzerland,Switzerland/Oberehrendingen,2016,92.0,1,1,True,0,2.9357324651263985
+Switzerland,Switzerland/Orvin,2016,104.0,1,1,True,0,-0.9180386943016323
+Switzerland,Switzerland/Osterfingen,2016,99.0,1,1,True,0,0.080685444147794
+Switzerland,Switzerland/Les Plans-sur-Bex,2016,115.0,0,1,True,0,-1.9998351429044057
+Switzerland,Switzerland/Posieux,2016,104.0,1,1,True,0,0.9935343324896708
+Switzerland,Switzerland/Prato-Sornico,2016,91.0,0,1,True,0,-2.9941882227871233
+Switzerland,"Switzerland/Stein, AR II",2016,106.0,0,1,True,0,-1.4532442925883657
+Switzerland,Switzerland/Rafz,2016,98.0,1,1,True,0,-1.0364098094991023
+Switzerland,"Switzerland/Raperswilen, TG",2016,101.0,1,1,True,0,0.5756443096901762
+Switzerland,Switzerland/Les Rangiers,2016,107.0,0,1,True,0,-0.12578527374067505
+Switzerland,Switzerland/Rorschach,2016,91.0,1,1,True,0,1.7279081227449593
+Switzerland,Switzerland/Scuol,2016,114.0,1,1,True,0,0.9727244177248666
+Switzerland,Switzerland/Schönenwerd,2016,97.0,1,1,True,0,1.023016715202841
+Switzerland,Switzerland/Seewil,2016,91.0,0,0,True,-1,-0.016930148896008745
+Switzerland,Switzerland/Seon,2016,94.0,0,1,True,0,-1.7079471099412338
+Switzerland,Switzerland/Seewis Dorf,2016,104.0,1,1,True,0,3.597757943988701
+Switzerland,Switzerland/Sagno TI,2016,81.0,0,1,False,1,-6.579342453178128
+Switzerland,Switzerland/Sargans II,2016,94.0,1,1,True,0,2.177295201573169
+Switzerland,Switzerland/Simplon-Dorf,2016,123.0,0,1,True,0,-0.18557038824991245
+Switzerland,Switzerland/Sihlbrugg,2016,96.0,1,1,True,0,-0.13344816014051375
+Switzerland,Switzerland/Silenen,2016,95.0,1,1,True,0,-0.667115023386863
+Switzerland,Switzerland/St. Luc,2016,121.0,0,0,True,-1,-0.4681930843142621
+Switzerland,Switzerland/Sarnen,2016,90.0,0,1,True,0,-1.2613700572492341
+Switzerland,Switzerland/Stampa,2016,107.0,1,1,True,0,0.605474697635989
+Switzerland,Switzerland/Sta. Maria (Val Mustair),2016,116.0,1,1,True,0,-0.2925621466793844
+Switzerland,Switzerland/Trient,2016,121.0,1,1,True,0,-0.9651220791862354
+Switzerland,Switzerland/Thusis,2016,94.0,1,1,True,0,1.7457271128017444
+Switzerland,Switzerland/Unterseen,2016,88.0,0,1,False,1,-1.1120964705876242
+Switzerland,Switzerland/Vals,2016,122.0,0,1,True,0,-0.11292576590295766
+Switzerland,Switzerland/Vergeletto,2016,101.0,0,1,True,0,-0.8541016016005054
+Switzerland,Switzerland/Villnachern,2016,91.0,1,1,True,0,1.0420670576142559
+Switzerland,Switzerland/Vira / Gambarogno,2016,82.0,0,1,False,1,-4.088108169232711
+Switzerland,Switzerland/Wädenswil,2016,92.0,1,1,True,0,2.9504393978890526
+Switzerland,"Switzerland/Wattwil, SG",2016,106.0,0,1,True,0,-1.332766931126507
+Switzerland,Switzerland/Wengen,2016,112.0,0,1,True,0,-2.7561699656551193
+Switzerland,Switzerland/Wetzikon,2016,95.0,0,1,True,0,0.976920566878765
+Switzerland,Switzerland/Wiliberg,2016,103.0,1,1,True,0,1.3496831091309005
+Switzerland,Switzerland/Wildhaus,2016,116.0,1,1,True,0,-0.08576490011062976
+Switzerland,Switzerland/Wolhusen,2016,103.0,1,1,True,0,-1.418683040606659
+Switzerland,Switzerland/Worb BE,2016,98.0,0,1,True,0,0.4584236842618914
+Switzerland,Switzerland/Winterthur,2016,97.0,0,1,True,0,1.6587045717844822
+Switzerland,Switzerland/Wynau,2016,99.0,1,1,True,0,1.344361453387517
+Switzerland,Switzerland/Zürich-Albisgütli,2016,94.0,1,1,True,0,-2.246922795367704
+Switzerland,Switzerland/Zürich-MeteoSchweiz,2016,88.0,1,1,True,0,-1.0693556816423575
+Switzerland,Switzerland/Zürich-Witikon,2016,92.0,1,1,True,0,2.145251881415475
+Switzerland,Switzerland/Zweisimmen,2016,114.0,1,1,True,0,-1.619438123944394
+Switzerland,Switzerland/Adelboden,2017,115.0,1,1,True,0,-1.6344859520925255
+Switzerland,Switzerland/Andeer,2017,110.0,1,1,True,0,-0.2897002393770407
+Switzerland,Switzerland/Aurigeno,2017,76.0,0,1,True,0,-7.1507940158321865
+Switzerland,Switzerland/Basel-Binningen,2017,78.0,1,1,True,0,-1.8421666248389137
+Switzerland,Switzerland/Birmensdorf,2017,93.0,1,1,True,0,0.5159451576470033
+Switzerland,Switzerland/Blonay,2017,92.0,1,1,True,0,-3.58439643618593
+Switzerland,Switzerland/Bondo GR,2017,103.0,1,1,True,0,0.0
+Switzerland,Switzerland/Boudry,2017,89.0,1,1,True,0,0.433961636328684
+Switzerland,Switzerland/Brusio-Piazzo,2017,90.0,1,1,True,0,-7.87728091918278
+Switzerland,Switzerland/Buchs,2017,88.0,1,1,True,0,0.4818206801985969
+Switzerland,Switzerland/Cevio-Cavergno,2017,79.0,1,1,True,0,-4.889752329991511
+Switzerland,Switzerland/Changins,2017,91.0,1,1,True,0,-0.0021711683856615593
+Switzerland,Switzerland/Chur,2017,88.0,1,1,True,0,-0.4490767856097193
+Switzerland,Switzerland/Chaumont,2017,117.0,0,1,True,0,0.6464233940637314
+Switzerland,Switzerland/Couvet,2017,106.0,1,1,True,0,0.47408536662701195
+Switzerland,Switzerland/Domat / Ems,2017,89.0,1,1,True,0,-0.09112176356723012
+Switzerland,Switzerland/Dornach,2017,80.0,1,1,True,0,1.3276862845944892
+Switzerland,Switzerland/Eschen-Boja,2017,89.0,1,1,True,0,-3.5956771009606143
+Switzerland,Switzerland/Frauenfeld,2017,88.0,0,1,True,0,-0.4366353084834351
+Switzerland,Switzerland/Gadmen,2017,122.0,0,1,True,0,-2.5656671223700034
+Switzerland,Switzerland/Grellingen,2017,86.0,1,1,True,0,0.17864326010842646
+Switzerland,Switzerland/Gstaad,2017,122.0,0,1,False,1,-5.424045468079614
+Switzerland,Switzerland/Hochdorf,2017,90.0,1,1,True,0,-0.8452676145278257
+Switzerland,Switzerland/Höfen,2017,102.0,1,1,True,0,-1.273263276612468
+Switzerland,Switzerland/Laufenburg,2017,97.0,1,1,True,0,-1.278482333630695
+Switzerland,Switzerland/Locarno,2017,77.0,0,1,True,0,-6.125800473966818
+Switzerland,Switzerland/Liestal,2017,86.0,1,1,True,0,-2.784954491807671
+Switzerland,Switzerland/Le Locle,2017,119.0,0,1,True,0,-0.5606643798426161
+Switzerland,Switzerland/Locarno-Monti,2017,69.0,0,1,False,1,-6.829600164240386
+Switzerland,Switzerland/Les Ponts-de-Martel,2017,123.0,1,1,True,0,-0.20635270214625745
+Switzerland,Switzerland/Merishausen,2017,97.0,1,1,True,0,0.13423553117594622
+Switzerland,Switzerland/Comprovasco / Motto,2017,80.0,0,1,True,0,-7.663085221750377
+Switzerland,Switzerland/Martina,2017,116.0,1,1,True,0,-4.202965500786362
+Switzerland,Switzerland/Neuhausen,2017,95.0,1,1,True,0,0.8962097811977134
+Switzerland,Switzerland/Oberehrendingen,2017,92.0,1,1,True,0,1.1725009219309115
+Switzerland,Switzerland/Les Plans-sur-Bex,2017,115.0,1,1,True,0,2.9835468285964755
+Switzerland,Switzerland/Prato-Sornico,2017,91.0,0,1,True,0,-5.776070751709048
+Switzerland,Switzerland/Rorschach,2017,91.0,1,1,True,0,0.6401112568471596
+Switzerland,Switzerland/Schönenwerd,2017,97.0,1,1,True,0,-1.7332128013320691
+Switzerland,Switzerland/Seewil,2017,91.0,1,1,True,0,-2.1857183658718693
+Switzerland,Switzerland/Sagno TI,2017,81.0,1,1,True,0,-4.0203529849051005
+Switzerland,Switzerland/Sargans II,2017,94.0,1,1,True,0,0.0
+Switzerland,Switzerland/St. Luc,2017,121.0,1,1,True,0,3.8600370435626576
+Switzerland,Switzerland/Sarnen,2017,90.0,1,1,True,0,0.262439027871336
+Switzerland,Switzerland/Unterseen,2017,88.0,1,1,True,0,6.945355030785832
+Switzerland,Switzerland/Vals,2017,122.0,0,1,True,0,-2.1895100759257495
+Switzerland,Switzerland/Vergeletto,2017,101.0,1,1,True,0,-0.12360826210958109
+Switzerland,Switzerland/Villnachern,2017,91.0,1,1,True,0,-1.1868717206176083
+Switzerland,Switzerland/Wädenswil,2017,92.0,1,1,True,0,-0.6918977182657216
+Switzerland,"Switzerland/Wattwil, SG",2017,106.0,0,1,True,0,-1.3745874730747403
+Switzerland,Switzerland/Wetzikon,2017,95.0,1,1,True,0,-3.290310785784696
+Switzerland,"Switzerland/Wil, SG",2017,96.0,1,1,True,0,-0.4697565912623549
+Switzerland,Switzerland/Winterthur,2017,97.0,1,1,True,0,0.5191429798816838
+Switzerland,Switzerland/Zürich-MeteoSchweiz,2017,88.0,1,1,True,0,-0.6523576342526773
+Switzerland,Switzerland/Zizers,2017,88.0,1,1,True,0,0.0
+Switzerland,Switzerland/Zürich-Witikon,2017,92.0,1,1,True,0,-0.4649097515579701
+Switzerland,Switzerland/L'Abergement,2018,94.0,0,0,False,0,0.3643569952326488
+Switzerland,Switzerland/Adelboden,2018,115.0,1,1,True,0,1.5826286687437747
+Switzerland,Switzerland/Altdorf,2018,89.0,1,0,True,1,-0.5483683257782035
+Switzerland,Switzerland/Andeer,2018,110.0,1,1,True,0,0.31852406020478696
+Switzerland,Switzerland/Appenzell,2018,106.0,1,1,True,0,2.7447594687157544
+Switzerland,Switzerland/Aurigeno,2018,76.0,0,0,False,0,-4.734786349264327
+Switzerland,Switzerland/Azmoos,2018,93.0,1,0,False,0,-0.16749250018213502
+Switzerland,Switzerland/Basel-Binningen,2018,78.0,0,0,False,0,-3.039838457999208
+Switzerland,Switzerland/Bellelay,2018,109.0,1,1,True,0,2.6934628954199393
+Switzerland,Switzerland/Birmensdorf,2018,93.0,1,0,False,0,1.2577936049873109
+Switzerland,Switzerland/Blonay,2018,92.0,0,0,False,0,-0.02705166501023859
+Switzerland,Switzerland/Biel,2018,88.0,0,0,False,0,-1.8570045388835208
+Switzerland,Switzerland/Bondo GR,2018,103.0,1,1,False,-1,3.0039814948615597
+Switzerland,Switzerland/Boudry,2018,89.0,0,0,False,0,-0.8887645542946658
+Switzerland,Switzerland/Brusio-Piazzo,2018,90.0,0,0,False,0,-2.831542410051492
+Switzerland,Switzerland/Bauma,2018,103.0,1,1,True,0,-0.9445957741198034
+Switzerland,Switzerland/Buchs,2018,88.0,1,0,False,0,-0.7071982579679714
+Switzerland,Switzerland/Chardonne,2018,91.0,0,0,False,0,-1.8955340952326973
+Switzerland,Switzerland/Cevio-Cavergno,2018,79.0,0,1,False,1,-4.8042706548531875
+Switzerland,Switzerland/Changins,2018,91.0,0,0,False,0,-0.40874870044716216
+Switzerland,Switzerland/Chur,2018,88.0,1,0,False,0,0.19826117897091367
+Switzerland,Switzerland/Chaumont,2018,117.0,1,1,True,0,-0.6611630135097766
+Switzerland,Switzerland/Couvet,2018,106.0,1,1,True,0,-0.07045776147080884
+Switzerland,Switzerland/Diessenhofen,2018,98.0,1,0,True,1,-0.0010195542323647722
+Switzerland,Switzerland/Domat / Ems,2018,89.0,0,0,False,0,0.10037337015093861
+Switzerland,Switzerland/Dornach,2018,80.0,0,0,False,0,-1.972892814578886
+Switzerland,Switzerland/Döttingen,2018,96.0,1,0,False,0,0.3532283050712053
+Switzerland,Switzerland/Disentis,2018,112.0,1,1,True,0,-0.4368524346773617
+Switzerland,Switzerland/Eschen-Boja,2018,89.0,0,0,False,0,0.6717269531315915
+Switzerland,Switzerland/Escholzmatt,2018,110.0,1,1,True,0,2.0497786972148857
+Switzerland,Switzerland/Elm,2018,113.0,1,1,True,0,0.6576965352927697
+Switzerland,Switzerland/Entlebuch,2018,103.0,1,1,True,0,-0.17632103974244817
+Switzerland,Switzerland/Enges,2018,109.0,1,1,True,0,0.7903299264313892
+Switzerland,Switzerland/Frauenfeld,2018,88.0,0,0,False,0,0.02022807521172565
+Switzerland,Switzerland/Fiesch,2018,107.0,1,1,True,0,1.1807638406349286
+Switzerland,Switzerland/Flawil,2018,101.0,1,1,True,0,-0.2485907446316702
+Switzerland,Switzerland/Gadmen,2018,122.0,1,1,True,0,2.0937302248084935
+Switzerland,Switzerland/Gstaad,2018,122.0,1,1,True,0,3.8523737184915303
+Switzerland,Switzerland/Hard b. Weinfelden,2018,100.0,1,1,True,0,-0.0896255787347533
+Switzerland,Switzerland/Heiden,2018,104.0,1,1,True,0,1.3480901232292437
+Switzerland,Switzerland/Hallau,2018,100.0,1,1,True,0,0.7270037906021716
+Switzerland,Switzerland/Hochdorf,2018,90.0,0,0,False,0,-0.6691192030096134
+Switzerland,Switzerland/Horgen,2018,93.0,0,0,False,0,0.08802407978523297
+Switzerland,Switzerland/Herzogenbuchsee,2018,98.0,1,0,False,0,0.9326262140926436
+Switzerland,Switzerland/Jenaz,2018,104.0,1,1,True,0,-1.3131558150233777
+Switzerland,Switzerland/Laufenburg,2018,97.0,1,0,False,0,1.5671592001561923
+Switzerland,Switzerland/Locarno,2018,77.0,0,0,False,0,-2.8300150042684553
+Switzerland,Switzerland/Leysin,2018,117.0,1,1,True,0,2.6208206424651355
+Switzerland,Switzerland/Liddes,2018,112.0,0,0,False,0,-7.863608680922463
+Switzerland,Switzerland/Linthal,2018,104.0,1,1,True,0,-0.09901385945051544
+Switzerland,Switzerland/Liestal,2018,86.0,0,0,False,0,0.9813300395733373
+Switzerland,Switzerland/Le Locle,2018,119.0,1,1,True,0,1.0864708766077626
+Switzerland,Switzerland/Locarno-Monti,2018,69.0,0,0,False,0,-5.171193385208699
+Switzerland,Switzerland/Les Ponts-de-Martel,2018,123.0,1,1,True,0,2.6535460992483983
+Switzerland,Switzerland/Luzern,2018,101.0,1,1,True,0,0.1719893532267447
+Switzerland,Switzerland/Moudon,2018,98.0,1,1,False,-1,3.2204157976700416
+Switzerland,Switzerland/Merishausen,2018,97.0,1,0,False,0,0.09141017000458085
+Switzerland,Switzerland/Comprovasco / Motto,2018,80.0,0,0,False,0,-4.685212359877278
+Switzerland,"Switzerland/Muri, AG",2018,100.0,1,1,True,0,-0.8073094538984842
+Switzerland,Switzerland/Moutier,2018,102.0,1,1,False,-1,0.5783328568026334
+Switzerland,Switzerland/Martina,2018,116.0,1,1,True,0,1.3650038603541574
+Switzerland,Switzerland/Murg,2018,96.0,1,0,False,0,-1.582241599006693
+Switzerland,Switzerland/Näfels,2018,101.0,1,0,True,1,-2.520147787201001
+Switzerland,Switzerland/Neuhausen,2018,95.0,0,0,False,0,-0.1769570556525477
+Switzerland,Switzerland/Orbe / Bochuz,2018,98.0,1,1,False,-1,1.9277471383672569
+Switzerland,Switzerland/Oberehrendingen,2018,92.0,0,0,False,0,-0.7305150156722626
+Switzerland,Switzerland/Osterfingen,2018,99.0,1,1,True,0,1.0829830660759843
+Switzerland,Switzerland/Les Plans-sur-Bex,2018,115.0,1,1,True,0,2.8258633893566607
+Switzerland,Switzerland/Posieux,2018,104.0,1,1,True,0,0.9440807605979451
+Switzerland,"Switzerland/Stein, AR II",2018,106.0,1,1,True,0,1.5780971036273872
+Switzerland,Switzerland/Rafz,2018,98.0,1,1,True,0,0.3889822857371126
+Switzerland,Switzerland/Les Rangiers,2018,107.0,1,1,True,0,1.825953240216295
+Switzerland,Switzerland/Rorschach,2018,91.0,1,0,False,0,1.5087990949722552
+Switzerland,Switzerland/Schiers,2018,104.0,1,1,True,0,1.0463598924845616
+Switzerland,Switzerland/Schönenwerd,2018,97.0,1,0,False,0,1.5390066786137497
+Switzerland,Switzerland/Seon,2018,94.0,0,0,False,0,1.3343819027038166
+Switzerland,Switzerland/Seewis Dorf,2018,104.0,1,1,True,0,-0.2545056479925716
+Switzerland,Switzerland/Sagno TI,2018,81.0,0,0,False,0,-4.172678826783896
+Switzerland,Switzerland/Sargans II,2018,94.0,1,0,False,0,0.021080166903571396
+Switzerland,Switzerland/Simplon-Dorf,2018,123.0,1,1,True,0,-1.4605104643943934
+Switzerland,Switzerland/Sihlbrugg,2018,96.0,1,0,False,0,0.3198530149729111
+Switzerland,Switzerland/Silenen,2018,95.0,1,0,False,0,-0.7391344217483216
+Switzerland,Switzerland/Sarnen,2018,90.0,0,0,False,0,0.8421161162947632
+Switzerland,Switzerland/Stampa,2018,107.0,1,1,False,-1,1.6432160224464578
+Switzerland,Switzerland/Sta. Maria (Val Mustair),2018,116.0,1,1,True,0,-2.7221119465291252
+Switzerland,Switzerland/Therwil,2018,86.0,0,0,False,0,1.8549762587230698
+Switzerland,Switzerland/Trient,2018,121.0,1,1,True,0,-0.7468018505413836
+Switzerland,Switzerland/Thusis,2018,94.0,1,1,False,-1,1.129687992446922
+Switzerland,Switzerland/Unterseen,2018,88.0,0,0,False,0,0.19624586177648373
+Switzerland,Switzerland/Vals,2018,122.0,1,1,True,0,-0.48240887576119285
+Switzerland,Switzerland/Vergeletto,2018,101.0,1,0,False,0,0.058234172686833396
+Switzerland,Switzerland/Villnachern,2018,91.0,0,0,False,0,-0.9070078025119677
+Switzerland,Switzerland/Vira / Gambarogno,2018,82.0,0,0,False,0,-1.5411379849531777
+Switzerland,"Switzerland/Wattwil, SG",2018,106.0,1,1,True,0,2.5063420365641615
+Switzerland,Switzerland/Wengen,2018,112.0,1,1,True,0,-1.0914811337733834
+Switzerland,Switzerland/Wetzikon,2018,95.0,1,0,False,0,0.5519652363852288
+Switzerland,Switzerland/Wiliberg,2018,103.0,1,1,True,0,0.18222460141777796
+Switzerland,"Switzerland/Wil, SG",2018,96.0,1,0,False,0,-0.48811930445088425
+Switzerland,Switzerland/Wolhusen,2018,103.0,1,0,True,1,-0.7992793247462533
+Switzerland,Switzerland/Worb BE,2018,98.0,1,1,False,-1,1.9125065047467569
+Switzerland,Switzerland/Winterthur,2018,97.0,1,0,False,0,-0.9960999539206314
+Switzerland,Switzerland/Wynau,2018,99.0,1,1,False,-1,1.8480619526995072
+Switzerland,Switzerland/Zürich-MeteoSchweiz,2018,88.0,0,0,False,0,-1.136691338526309
+Switzerland,Switzerland/Zizers,2018,88.0,1,0,False,0,0.49865364821837943
+Switzerland,Switzerland/Zürich-Witikon,2018,92.0,0,0,False,0,-0.761680425651405
+Switzerland,Switzerland/Zweisimmen,2018,114.0,1,1,True,0,1.0938170495877149
+Switzerland,Switzerland/L'Abergement,2019,94.0,1,1,True,0,2.2583495831569618
+Switzerland,Switzerland/Adelboden,2019,115.0,1,1,True,0,1.7112837925509687
+Switzerland,Switzerland/Altdorf,2019,89.0,1,1,True,0,1.6724324178827494
+Switzerland,Switzerland/Andeer,2019,110.0,0,1,True,0,-2.083792791656041
+Switzerland,Switzerland/Appenzell,2019,106.0,1,1,True,0,3.588922083056393
+Switzerland,Switzerland/Azmoos,2019,93.0,1,1,True,0,0.25115532130253015
+Switzerland,Switzerland/Bellelay,2019,109.0,1,1,True,0,2.7986952988377
+Switzerland,Switzerland/Birmensdorf,2019,93.0,1,1,True,0,-0.8854760697225927
+Switzerland,Switzerland/Blonay,2019,92.0,1,1,True,0,0.6477816899794275
+Switzerland,Switzerland/Biel,2019,88.0,0,1,True,0,-2.6615045547647043
+Switzerland,Switzerland/Bondo GR,2019,103.0,1,1,True,0,2.3736115497321446
+Switzerland,Switzerland/Boudry,2019,89.0,1,1,True,0,1.7483322540357111
+Switzerland,Switzerland/Brusio-Piazzo,2019,90.0,1,1,True,0,0.8908885392556867
+Switzerland,Switzerland/Bauma,2019,103.0,1,1,True,0,-0.21501012184606338
+Switzerland,Switzerland/Buchs,2019,88.0,1,1,True,0,2.0643832880499557
+Switzerland,Switzerland/Chardonne,2019,91.0,1,1,True,0,-4.247901682913939
+Switzerland,Switzerland/Cevio-Cavergno,2019,79.0,0,1,True,0,-5.710507542563253
+Switzerland,Switzerland/Changins,2019,91.0,1,1,True,0,3.0544723493849784
+Switzerland,Switzerland/Chur,2019,88.0,1,1,True,0,3.0758261291491333
+Switzerland,Switzerland/Chaumont,2019,117.0,0,1,True,0,-0.6939609537138729
+Switzerland,Switzerland/Couvet,2019,106.0,1,1,True,0,-0.9403249796426758
+Switzerland,Switzerland/Domat / Ems,2019,89.0,1,1,True,0,-3.21393962288328
+Switzerland,Switzerland/Dornach,2019,80.0,1,1,True,0,4.104219237675326
+Switzerland,Switzerland/Disentis,2019,112.0,1,1,True,0,-1.407988134632717
+Switzerland,Switzerland/Eschen-Boja,2019,89.0,1,1,True,0,-0.2716640631362939
+Switzerland,Switzerland/Escholzmatt,2019,110.0,1,1,True,0,1.643527442982185
+Switzerland,Switzerland/Estavayer-le-Lac,2019,92.0,1,1,True,0,4.469437501097574
+Switzerland,Switzerland/Entlebuch,2019,103.0,1,1,True,0,1.3341599490836282
+Switzerland,Switzerland/Enges,2019,109.0,1,1,True,0,1.0048026451586463
+Switzerland,Switzerland/Frauenfeld,2019,88.0,1,1,True,0,0.19082727516622544
+Switzerland,Switzerland/Fiesch,2019,107.0,1,1,True,0,0.26963931925705786
+Switzerland,Switzerland/Flawil,2019,101.0,1,1,True,0,0.8832750885818887
+Switzerland,Switzerland/Gadmen,2019,122.0,0,1,True,0,-1.7447019778977975
+Switzerland,Switzerland/Gstaad,2019,122.0,0,1,False,1,-1.1012666106006925
+Switzerland,Switzerland/Heiden,2019,104.0,1,1,True,0,-2.6928506853756344
+Switzerland,Switzerland/Hallau,2019,100.0,1,1,True,0,-0.43838587256647976
+Switzerland,Switzerland/Hochdorf,2019,90.0,1,1,True,0,-1.9955882430325813
+Switzerland,Switzerland/Höfen,2019,102.0,1,1,True,0,-0.8950158825857537
+Switzerland,Switzerland/Horgen,2019,93.0,1,1,True,0,-3.1178850202932438
+Switzerland,Switzerland/Herzogenbuchsee,2019,98.0,1,1,True,0,-2.385843530736917
+Switzerland,Switzerland/Jenaz,2019,104.0,1,1,True,0,1.6504692352419772
+Switzerland,Switzerland/Locarno,2019,77.0,1,1,True,0,-6.685079980257772
+Switzerland,Switzerland/Leysin,2019,117.0,1,1,True,0,0.44796856192182233
+Switzerland,Switzerland/Liddes,2019,112.0,0,1,False,1,-12.888697441784181
+Switzerland,Switzerland/Linthal,2019,104.0,1,1,True,0,1.841794667932401
+Switzerland,Switzerland/Longirod,2019,109.0,0,1,True,0,-3.7536008282037763
+Switzerland,Switzerland/Le Locle,2019,119.0,0,1,True,0,-1.8674418676979414
+Switzerland,Switzerland/Locarno-Monti,2019,69.0,0,1,True,0,-8.57359818755762
+Switzerland,Switzerland/Luzern,2019,101.0,1,1,True,0,-1.0392698247644638
+Switzerland,Switzerland/Moudon,2019,98.0,1,1,True,0,1.4191051108126125
+Switzerland,Switzerland/Merishausen,2019,97.0,1,1,True,0,1.5936603766727835
+Switzerland,Switzerland/Comprovasco / Motto,2019,80.0,0,1,False,1,-6.897758250615695
+Switzerland,Switzerland/Moutier,2019,102.0,1,1,True,0,-2.7160281026299398
+Switzerland,Switzerland/Martina,2019,116.0,0,1,True,0,-4.904686099371256
+Switzerland,Switzerland/Murg,2019,96.0,1,1,True,0,-2.0683889077949686
+Switzerland,Switzerland/Osterfingen,2019,99.0,1,1,True,0,-2.0103817955649568
+Switzerland,Switzerland/Les Plans-sur-Bex,2019,115.0,0,1,True,0,1.3791374514334134
+Switzerland,Switzerland/Posieux,2019,104.0,1,1,True,0,1.2009210111348345
+Switzerland,"Switzerland/Stein, AR II",2019,106.0,1,1,True,0,0.42808340405303014
+Switzerland,Switzerland/Rafz,2019,98.0,1,1,True,0,-2.7941270892939727
+Switzerland,Switzerland/Les Rangiers,2019,107.0,1,1,True,0,-0.6658575118626047
+Switzerland,Switzerland/Rorschach,2019,91.0,1,1,True,0,3.3283282033088835
+Switzerland,Switzerland/Scuol,2019,114.0,0,1,True,0,-2.59589923295429
+Switzerland,Switzerland/Schiers,2019,104.0,1,1,True,0,2.6692084296568
+Switzerland,Switzerland/Schönenwerd,2019,97.0,1,1,True,0,-0.8528151597462825
+Switzerland,Switzerland/Seewil,2019,91.0,1,1,True,0,-0.5528539451135677
+Switzerland,Switzerland/Seon,2019,94.0,1,1,True,0,-1.4013810910167983
+Switzerland,Switzerland/Seewis Dorf,2019,104.0,1,1,True,0,4.6166794600574494
+Switzerland,Switzerland/Sagno TI,2019,81.0,1,1,True,0,1.6439181745744875
+Switzerland,Switzerland/Sargans II,2019,94.0,0,1,True,0,-2.5969409370201895
+Switzerland,Switzerland/Simplon-Dorf,2019,123.0,1,1,True,0,-0.253686343959286
+Switzerland,Switzerland/Silenen,2019,95.0,1,1,True,0,0.7430386455713274
+Switzerland,Switzerland/Sarnen,2019,90.0,1,1,True,0,2.0071356203559994
+Switzerland,Switzerland/Stampa,2019,107.0,1,1,True,0,0.2843453305737569
+Switzerland,Switzerland/Sta. Maria (Val Mustair),2019,116.0,1,1,True,0,2.1561799775861568
+Switzerland,Switzerland/Therwil,2019,86.0,1,1,True,0,0.11576616854770538
+Switzerland,Switzerland/Thusis,2019,94.0,1,1,True,0,2.894199739834713
+Switzerland,Switzerland/Unterseen,2019,88.0,0,1,True,0,-4.905473669027138
+Switzerland,Switzerland/Vals,2019,122.0,0,1,True,0,-2.6834750448046183
+Switzerland,Switzerland/Villnachern,2019,91.0,1,1,True,0,-0.7832560153712258
+Switzerland,Switzerland/Visp,2019,85.0,1,1,True,0,-5.293258511009137
+Switzerland,Switzerland/Vira / Gambarogno,2019,82.0,1,1,True,0,-6.86358532477918
+Switzerland,Switzerland/Vallorbe,2019,108.0,1,1,True,0,4.227108772342641
+Switzerland,Switzerland/Wädenswil,2019,92.0,0,1,True,0,-2.643764933814955
+Switzerland,"Switzerland/Wattwil, SG",2019,106.0,1,1,True,0,0.07486899276180736
+Switzerland,Switzerland/Wengen,2019,112.0,1,1,True,0,1.3256587078249158
+Switzerland,Switzerland/Wetzikon,2019,95.0,1,1,True,0,0.3375824326483139
+Switzerland,Switzerland/Wiliberg,2019,103.0,1,1,True,0,3.1972782873438605
+Switzerland,Switzerland/Wildhaus,2019,116.0,1,1,True,0,0.13681315682597361
+Switzerland,Switzerland/Wolhusen,2019,103.0,1,1,True,0,-0.10249910548378871
+Switzerland,Switzerland/Worb BE,2019,98.0,1,1,True,0,-1.8255123985553254
+Switzerland,Switzerland/Winterthur,2019,97.0,1,1,True,0,-2.5849347795034134
+Switzerland,Switzerland/Wynau,2019,99.0,1,1,True,0,-1.2071271624506403
+Switzerland,Switzerland/Zürich-Albisgütli,2019,94.0,1,1,True,0,-1.7323655148722317
+Switzerland,Switzerland/Zürich-MeteoSchweiz,2019,88.0,1,1,True,0,1.6047947207800055
+Switzerland,Switzerland/Zizers,2019,88.0,1,1,True,0,0.7628777069800012
+Switzerland,Switzerland/Zürich-Witikon,2019,92.0,1,1,True,0,-0.809878566712257
+Switzerland,Switzerland/Zweisimmen,2019,114.0,0,1,True,0,-2.398158846058294
+Switzerland,Switzerland/L'Abergement,2020,94.0,1,1,True,0,-0.6762448856893482
+Switzerland,Switzerland/Altdorf,2020,89.0,1,1,True,0,-0.2512296808687733
+Switzerland,Switzerland/Andeer,2020,110.0,1,1,True,0,-1.7258547904659034
+Switzerland,Switzerland/Azmoos,2020,93.0,1,1,True,0,1.5459424948175808
+Switzerland,Switzerland/Basel-Binningen,2020,78.0,1,1,True,0,3.487120376096369
+Switzerland,Switzerland/Birmensdorf,2020,93.0,1,1,True,0,-0.7249665040422277
+Switzerland,Switzerland/Blonay,2020,92.0,1,1,True,0,-1.7806584958705045
+Switzerland,Switzerland/Biel,2020,88.0,1,1,True,0,-1.127608269159876
+Switzerland,Switzerland/Bondo GR,2020,103.0,1,1,True,0,2.266122796803824
+Switzerland,Switzerland/Boudry,2020,89.0,1,1,True,0,-0.16533574693044528
+Switzerland,Switzerland/Chardonne,2020,91.0,1,1,True,0,0.18344533345703695
+Switzerland,Switzerland/Cevio-Cavergno,2020,79.0,1,1,True,0,1.9444460358428852
+Switzerland,Switzerland/Changins,2020,91.0,1,1,True,0,-2.332922885710653
+Switzerland,Switzerland/Chur,2020,88.0,1,1,True,0,-2.8594775564938484
+Switzerland,Switzerland/Chaumont,2020,117.0,1,1,True,0,-2.9419029833731987
+Switzerland,Switzerland/Diessenhofen,2020,98.0,1,1,True,0,-4.846304045909786
+Switzerland,Switzerland/Domat / Ems,2020,89.0,1,1,True,0,-3.326465758871608
+Switzerland,Switzerland/Döttingen,2020,96.0,1,1,True,0,-7.7068706950946435
+Switzerland,Switzerland/Eschen-Boja,2020,89.0,1,1,True,0,-3.8067679234362846
+Switzerland,Switzerland/Heiden,2020,104.0,1,1,True,0,-2.3093580111242034
+Switzerland,Switzerland/Hallau,2020,100.0,1,1,True,0,-0.4951996796642142
+Switzerland,Switzerland/Hochdorf,2020,90.0,1,1,True,0,0.21499158586992273
+Switzerland,Switzerland/Höfen,2020,102.0,1,1,True,0,0.25156563779270513
+Switzerland,Switzerland/Horgen,2020,93.0,1,1,True,0,1.0019297864940784
+Switzerland,Switzerland/Herzogenbuchsee,2020,98.0,1,1,True,0,-3.6167315159224183
+Switzerland,Switzerland/Jenaz,2020,104.0,1,1,True,0,0.5602582676382717
+Switzerland,Switzerland/Laufenburg,2020,97.0,1,1,True,0,-3.3136553398989523
+Switzerland,Switzerland/Locarno,2020,77.0,1,1,True,0,2.9102943300821327
+Switzerland,Switzerland/Liddes,2020,112.0,0,1,True,0,-7.07171809287742
+Switzerland,Switzerland/Longirod,2020,109.0,1,1,True,0,-0.5731548228414436
+Switzerland,Switzerland/Le Locle,2020,119.0,1,1,True,0,-1.7846351926444548
+Switzerland,Switzerland/Locarno-Monti,2020,69.0,0,1,False,1,-7.366548703476017
+Switzerland,Switzerland/Luzern,2020,101.0,1,1,True,0,-0.43318508864579286
+Switzerland,Switzerland/Moudon,2020,98.0,1,1,True,0,2.5567940910201212
+Switzerland,Switzerland/Merishausen,2020,97.0,1,1,True,0,-4.259401595643958
+Switzerland,Switzerland/Comprovasco / Motto,2020,80.0,0,1,False,1,-6.129165959113671
+Switzerland,Switzerland/Moutier,2020,102.0,1,1,True,0,-0.843121889112707
+Switzerland,Switzerland/Martina,2020,116.0,1,1,True,0,-3.261505223408058
+Switzerland,Switzerland/Murg,2020,96.0,1,1,True,0,-0.9923690613801117
+Switzerland,Switzerland/Neuhausen,2020,95.0,0,1,True,0,1.6136515375664855
+Switzerland,Switzerland/Oberehrendingen,2020,92.0,1,1,True,0,4.042369576348751
+Switzerland,"Switzerland/Stein, AR II",2020,106.0,1,1,True,0,-0.9950189333579651
+Switzerland,Switzerland/Rafz,2020,98.0,1,1,True,0,-4.969943925824055
+Switzerland,Switzerland/Rorschach,2020,91.0,1,1,True,0,1.9009519046219792
+Switzerland,Switzerland/Schönenwerd,2020,97.0,1,1,True,0,-0.8858842891731866
+Switzerland,Switzerland/Seewil,2020,91.0,1,1,True,0,-4.387884776643467
+Switzerland,Switzerland/Seon,2020,94.0,1,1,True,0,-1.7594255743754097
+Switzerland,Switzerland/Seewis Dorf,2020,104.0,1,1,True,0,6.268781191941056
+Switzerland,Switzerland/Le SÈpey,2020,114.0,1,1,True,0,-3.6044908093893504
+Switzerland,Switzerland/Sagno TI,2020,81.0,0,1,True,0,-7.2524157124297925
+Switzerland,Switzerland/Sargans II,2020,94.0,1,1,True,0,-0.9385748001352656
+Switzerland,Switzerland/Silenen,2020,95.0,1,1,True,0,-1.1940003767256755
+Switzerland,Switzerland/Sarnen,2020,90.0,1,1,True,0,0.34721877799126943
+Switzerland,Switzerland/Thusis,2020,94.0,1,1,True,0,0.28189963782996763
+Switzerland,Switzerland/Unterseen,2020,88.0,1,1,False,-1,3.6943337862949956
+Switzerland,Switzerland/Vergeletto,2020,101.0,1,1,True,0,-5.024868841482721
+Switzerland,Switzerland/Villnachern,2020,91.0,1,1,True,0,-3.664706477498582
+Switzerland,Switzerland/Vira / Gambarogno,2020,82.0,1,1,True,0,-5.096835087518977
+Switzerland,Switzerland/Vallorbe,2020,108.0,1,1,True,0,-0.6166010058119138
+Switzerland,Switzerland/Wädenswil,2020,92.0,1,1,True,0,1.0296718353288696
+Switzerland,"Switzerland/Wattwil, SG",2020,106.0,1,1,True,0,0.15288542072229205
+Switzerland,Switzerland/Wetzikon,2020,95.0,1,1,True,0,-1.2775995204358592
+Switzerland,Switzerland/Wiliberg,2020,103.0,1,1,True,0,1.9408767717159403
+Switzerland,Switzerland/Worb BE,2020,98.0,1,1,True,0,0.5258564377115222
+Switzerland,Switzerland/Winterthur,2020,97.0,1,1,True,0,-2.5308094393914757
+Switzerland,Switzerland/Wynau,2020,99.0,1,1,True,0,-0.7272830007175495
+Switzerland,Switzerland/Zürich-Albisgütli,2020,94.0,1,1,True,0,-4.593757901071175
+Switzerland,Switzerland/Zürich-MeteoSchweiz,2020,88.0,1,1,True,0,0.6601199006489447
+Switzerland,Switzerland/Zizers,2020,88.0,1,1,True,0,-0.6046219788447633
+Switzerland,Switzerland/Zürich-Witikon,2020,92.0,1,1,True,0,-7.708501322555875
+Switzerland,Switzerland/Zweisimmen,2020,114.0,1,1,True,0,-0.6954362048176144
+Switzerland,Switzerland/L'Abergement,2021,94.0,0,1,True,0,-0.19988093741244484
+Switzerland,Switzerland/Adelboden,2021,115.0,0,1,True,0,-2.8193953599292136
+Switzerland,Switzerland/Altdorf,2021,89.0,1,1,True,0,-2.285518381211503
+Switzerland,Switzerland/Andeer,2021,110.0,0,1,True,0,2.7058667832560865
+Switzerland,Switzerland/Appenzell,2021,106.0,1,1,True,0,-1.020853522586128
+Switzerland,Switzerland/Aurigeno,2021,76.0,0,1,False,1,-4.345885239410389
+Switzerland,Switzerland/Azmoos,2021,93.0,1,1,True,0,-2.5099769439763886
+Switzerland,Switzerland/Basel-Binningen,2021,78.0,1,1,True,0,0.3031127254085497
+Switzerland,Switzerland/Bellelay,2021,109.0,0,1,False,1,-0.5186129871922697
+Switzerland,Switzerland/Birmensdorf,2021,93.0,1,1,True,0,-4.0680879412363655
+Switzerland,Switzerland/Blonay,2021,92.0,1,1,True,0,-1.0471461355661775
+Switzerland,Switzerland/Biel,2021,88.0,1,1,True,0,1.6443559034183899
+Switzerland,Switzerland/Bondo GR,2021,103.0,1,1,True,0,-2.4454612766182517
+Switzerland,Switzerland/Boudry,2021,89.0,1,1,True,0,0.47038986201591015
+Switzerland,Switzerland/Brusio-Piazzo,2021,90.0,0,1,False,1,-4.284556254069425
+Switzerland,Switzerland/Bauma,2021,103.0,1,1,True,0,1.3666111287954825
+Switzerland,Switzerland/Buchs,2021,88.0,1,1,True,0,-2.059832583740773
+Switzerland,Switzerland/Cevio-Cavergno,2021,79.0,0,1,True,0,-4.073623494757271
+Switzerland,Switzerland/Changins,2021,91.0,1,1,True,0,1.608480032624744
+Switzerland,Switzerland/Chur,2021,88.0,1,1,True,0,-0.9666646200437201
+Switzerland,Switzerland/Chaumont,2021,117.0,0,1,True,0,0.29128598794914495
+Switzerland,Switzerland/Couvet,2021,106.0,0,1,True,0,-1.3604612327074754
+Switzerland,Switzerland/Diessenhofen,2021,98.0,1,1,True,0,-6.155040396201002
+Switzerland,Switzerland/Domat / Ems,2021,89.0,1,1,True,0,0.7773185452664797
+Switzerland,Switzerland/Disentis,2021,112.0,1,1,True,0,-1.5790508211451386
+Switzerland,Switzerland/Eschen-Boja,2021,89.0,1,1,True,0,-0.8668401512666719
+Switzerland,Switzerland/Escholzmatt,2021,110.0,1,1,True,0,-0.6584570147705073
+Switzerland,Switzerland/Elm,2021,113.0,1,1,True,0,-2.7458860821160282
+Switzerland,Switzerland/Entlebuch,2021,103.0,0,1,True,0,1.3341201547853787
+Switzerland,Switzerland/Frauenfeld,2021,88.0,0,1,True,0,-1.4413778459217248
+Switzerland,Switzerland/Fiesch,2021,107.0,1,1,True,0,0.2964751332226214
+Switzerland,Switzerland/Gadmen,2021,122.0,0,1,True,0,-0.9006699247336449
+Switzerland,Switzerland/Grüsch,2021,106.0,1,1,True,0,-0.8503449938921976
+Switzerland,Switzerland/Gstaad,2021,122.0,1,1,False,-1,1.5591976179337905
+Switzerland,Switzerland/Hallau,2021,100.0,0,1,True,0,1.7155387177921724
+Switzerland,Switzerland/Hochdorf,2021,90.0,0,1,True,0,-0.4526610748114832
+Switzerland,Switzerland/Höfen,2021,102.0,1,1,True,0,-2.0773001089592347
+Switzerland,Switzerland/Herzogenbuchsee,2021,98.0,1,1,True,0,1.0879442611706551
+Switzerland,Switzerland/Jenaz,2021,104.0,1,1,True,0,0.17002640415605175
+Switzerland,Switzerland/Laufenburg,2021,97.0,1,1,True,0,-5.506932968376297
+Switzerland,Switzerland/Locarno,2021,77.0,1,1,True,0,-1.836833525202831
+Switzerland,Switzerland/Leytron,2021,85.0,1,1,True,0,2.0279333165941695
+Switzerland,Switzerland/Leysin,2021,117.0,0,1,True,0,-0.7707539156662513
+Switzerland,Switzerland/Liddes,2021,112.0,1,1,False,-1,2.869257029069135
+Switzerland,Switzerland/Linthal,2021,104.0,1,1,True,0,-1.8662640166383513
+Switzerland,Switzerland/Liestal,2021,86.0,1,1,True,0,-0.793590499970338
+Switzerland,Switzerland/Longirod,2021,109.0,0,1,True,0,-2.1489338210688302
+Switzerland,Switzerland/Le Locle,2021,119.0,0,1,False,1,-1.5496115032035362
+Switzerland,Switzerland/Locarno-Monti,2021,69.0,0,1,False,1,-3.8884660139593645
+Switzerland,Switzerland/Les Ponts-de-Martel,2021,123.0,1,0,True,1,-1.3026456650029528
+Switzerland,Switzerland/Luzern,2021,101.0,0,1,True,0,1.1417296696069172
+Switzerland,Switzerland/Moudon,2021,98.0,0,1,True,0,-1.3864807761283071
+Switzerland,Switzerland/Merishausen,2021,97.0,1,1,True,0,1.679897202527286
+Switzerland,Switzerland/Moutier,2021,102.0,0,1,True,0,-0.6456340912863521
+Switzerland,Switzerland/Martina,2021,116.0,1,1,False,-1,0.942095316654042
+Switzerland,Switzerland/Murg,2021,96.0,1,1,True,0,2.979529245754341
+Switzerland,Switzerland/Näfels,2021,101.0,1,0,True,1,-4.714354673594568
+Switzerland,Switzerland/Neuhausen,2021,95.0,1,1,True,0,1.2470100053747517
+Switzerland,Switzerland/Oberehrendingen,2021,92.0,1,1,True,0,2.952498730274029
+Switzerland,Switzerland/Oberlangenegg,2021,119.0,1,1,True,0,1.7454799748601557
+Switzerland,Switzerland/Les Plans-sur-Bex,2021,115.0,1,1,True,0,0.8369627195810989
+Switzerland,Switzerland/Posieux,2021,104.0,1,1,True,0,-3.9930731040339804
+Switzerland,Switzerland/Prato-Sornico,2021,91.0,1,1,True,0,3.066539346008736
+Switzerland,"Switzerland/Stein, AR II",2021,106.0,1,1,True,0,0.31708473952777405
+Switzerland,Switzerland/Rafz,2021,98.0,1,1,True,0,-6.745105421216298
+Switzerland,Switzerland/Scuol,2021,114.0,0,1,True,0,0.7862570568770639
+Switzerland,Switzerland/Schiers,2021,104.0,0,1,True,0,1.461294407244936
+Switzerland,Switzerland/Schönenwerd,2021,97.0,1,1,True,0,-3.1338336894535317
+Switzerland,Switzerland/Seon,2021,94.0,1,1,True,0,-1.1879284631361235
+Switzerland,Switzerland/Seewis Dorf,2021,104.0,1,0,True,1,-1.4828326793218753
+Switzerland,Switzerland/Sagno TI,2021,81.0,1,1,True,0,1.1012108818074786
+Switzerland,Switzerland/Sargans II,2021,94.0,1,1,True,0,-5.32020509437044
+Switzerland,Switzerland/Simplon-Dorf,2021,123.0,0,1,True,0,1.2791185942060697
+Switzerland,Switzerland/Silenen,2021,95.0,1,1,True,0,-2.4979364351420843
+Switzerland,Switzerland/St. Luc,2021,121.0,1,1,True,0,-1.8183560340308462
+Switzerland,Switzerland/Sarnen,2021,90.0,1,1,True,0,0.6596320188276446
+Switzerland,Switzerland/Stampa,2021,107.0,1,1,True,0,-0.33515760971957587
+Switzerland,Switzerland/Sta. Maria (Val Mustair),2021,116.0,1,0,False,0,-2.3689186979272625
+Switzerland,Switzerland/Trient,2021,121.0,1,1,True,0,0.5866742613365252
+Switzerland,Switzerland/Thusis,2021,94.0,1,1,True,0,-3.8239290171916025
+Switzerland,Switzerland/Unterseen,2021,88.0,0,1,False,1,-2.202947055266497
+Switzerland,Switzerland/Vals,2021,122.0,0,1,True,0,1.9612717668221613
+Switzerland,Switzerland/Vergeletto,2021,101.0,1,1,True,0,-1.0532957665564568
+Switzerland,Switzerland/Versoix,2021,87.0,1,1,True,0,4.978929776645363
+Switzerland,Switzerland/Villnachern,2021,91.0,1,1,True,0,-0.6080414410619932
+Switzerland,Switzerland/Visp,2021,85.0,1,1,True,0,-0.5989349563907584
+Switzerland,Switzerland/Vira / Gambarogno,2021,82.0,1,1,True,0,-2.366343292256307
+Switzerland,Switzerland/Vallorbe,2021,108.0,1,1,True,0,-1.225831671719317
+Switzerland,Switzerland/La Valsainte,2021,114.0,0,1,True,0,-0.24263830401302222
+Switzerland,Switzerland/Wädenswil,2021,92.0,1,1,True,0,1.0396205018987388
+Switzerland,"Switzerland/Wald, ZH",2021,101.0,1,1,True,0,-4.67002182356352
+Switzerland,"Switzerland/Wattwil, SG",2021,106.0,0,1,True,0,-0.434433005492437
+Switzerland,Switzerland/Wetzikon,2021,95.0,0,1,True,0,2.459803831344006
+Switzerland,Switzerland/Wiliberg,2021,103.0,1,1,True,0,-0.017995996049439356
+Switzerland,Switzerland/Wildhaus,2021,116.0,0,0,False,0,-3.0353268257313886
+Switzerland,"Switzerland/Wil, SG",2021,96.0,1,1,True,0,1.3980246619919203
+Switzerland,Switzerland/Wolhusen,2021,103.0,1,1,True,0,-2.538824394946291
+Switzerland,Switzerland/Worb BE,2021,98.0,1,1,True,0,-4.002354420205208
+Switzerland,Switzerland/Winterthur,2021,97.0,1,1,True,0,-3.4127984341760484
+Switzerland,Switzerland/Wynau,2021,99.0,0,1,True,0,2.0404571451768057
+Switzerland,Switzerland/Zürich-MeteoSchweiz,2021,88.0,1,1,True,0,-0.2824203971316548
+Switzerland,Switzerland/Zizers,2021,88.0,1,1,True,0,-4.315857133135262
+Switzerland,Switzerland/Zürich-Witikon,2021,92.0,1,1,True,0,-3.7937720539832283
+Switzerland,Switzerland/Zweisimmen,2021,114.0,1,1,True,0,0.40177108160644437
+Switzerland,Switzerland/L'Abergement,2022,94.0,1,1,True,0,-1.137703987749532
+Switzerland,Switzerland/Adelboden,2022,115.0,1,1,True,0,-0.8895313011386445
+Switzerland,Switzerland/Andeer,2022,110.0,1,1,True,0,-2.7832413558849254
+Switzerland,Switzerland/Appenzell,2022,106.0,1,1,True,0,2.4705746298819697
+Switzerland,Switzerland/Aurigeno,2022,76.0,0,1,False,1,-7.4927738987714765
+Switzerland,Switzerland/Basel-Binningen,2022,78.0,1,1,True,0,-1.8965264815580785
+Switzerland,Switzerland/Bellelay,2022,109.0,1,1,True,0,-0.8298107911930606
+Switzerland,Switzerland/Birmensdorf,2022,93.0,1,1,True,0,-0.8168890244435216
+Switzerland,Switzerland/Blonay,2022,92.0,1,1,True,0,-1.6948562079456035
+Switzerland,Switzerland/Biel,2022,88.0,1,1,True,0,-3.7545546509516985
+Switzerland,Switzerland/Bondo GR,2022,103.0,1,1,True,0,1.266742256125804
+Switzerland,Switzerland/Boudry,2022,89.0,1,1,True,0,-0.7076261884784198
+Switzerland,Switzerland/Brusio-Piazzo,2022,90.0,0,1,True,0,-5.8580060975312165
+Switzerland,Switzerland/Buchs,2022,88.0,1,1,True,0,-3.5024439010550585
+Switzerland,Switzerland/Cartigny,2022,86.0,1,1,True,0,-4.364562219214536
+Switzerland,Switzerland/Cevio-Cavergno,2022,79.0,1,1,True,0,-1.6099239653563435
+Switzerland,Switzerland/Changins,2022,91.0,1,1,True,0,0.2827439845526385
+Switzerland,Switzerland/Chur,2022,88.0,1,1,True,0,0.6913144488151648
+Switzerland,Switzerland/Chaumont,2022,117.0,1,1,True,0,0.804573279395008
+Switzerland,Switzerland/Couvet,2022,106.0,1,1,True,0,0.33460802910460785
+Switzerland,Switzerland/Domat / Ems,2022,89.0,1,1,True,0,-1.149346219151976
+Switzerland,Switzerland/Disentis,2022,112.0,1,1,True,0,0.8622499972927855
+Switzerland,Switzerland/Eschen-Boja,2022,89.0,1,1,True,0,0.8236494903517997
+Switzerland,Switzerland/Escholzmatt,2022,110.0,1,1,True,0,-2.4183483086337354
+Switzerland,Switzerland/Estavayer-le-Lac,2022,92.0,1,1,True,0,-3.907850787895489
+Switzerland,Switzerland/Entlebuch,2022,103.0,1,1,True,0,0.82080877602478
+Switzerland,Switzerland/Frauenfeld,2022,88.0,0,1,True,0,-2.171032487507805
+Switzerland,Switzerland/Fiesch,2022,107.0,1,1,True,0,3.174893586987059
+Switzerland,Switzerland/Flawil,2022,101.0,1,1,True,0,-0.23005877875165393
+Switzerland,Switzerland/Gadmen,2022,122.0,1,1,True,0,-5.390188967231802
+Switzerland,Switzerland/Grüsch,2022,106.0,1,1,True,0,-0.7025068776947307
+Switzerland,Switzerland/Heiden,2022,104.0,1,1,True,0,-0.9960568301557071
+Switzerland,Switzerland/Hallau,2022,100.0,1,1,True,0,-0.5511238440078081
+Switzerland,Switzerland/Hochdorf,2022,90.0,1,1,True,0,-0.4318492966489309
+Switzerland,Switzerland/Höfen,2022,102.0,1,1,True,0,0.565404418550326
+Switzerland,Switzerland/Horgen,2022,93.0,1,1,True,0,2.254485455206053
+Switzerland,Switzerland/Herzogenbuchsee,2022,98.0,1,1,True,0,-2.9063644311251133
+Switzerland,Switzerland/Jenaz,2022,104.0,1,1,True,0,0.5204628610596096
+Switzerland,Switzerland/Locarno,2022,77.0,0,1,True,0,-4.146017314849479
+Switzerland,Switzerland/Leytron,2022,85.0,1,1,True,0,1.326053552717429
+Switzerland,Switzerland/Leysin,2022,117.0,1,1,True,0,-1.3323075440169756
+Switzerland,Switzerland/Liddes,2022,112.0,1,1,True,0,3.582816521845512
+Switzerland,Switzerland/Longirod,2022,109.0,1,1,True,0,-3.3403919402622986
+Switzerland,Switzerland/Le Locle,2022,119.0,1,1,True,0,-1.9045856543186348
+Switzerland,Switzerland/Locarno-Monti,2022,69.0,0,1,False,1,-7.231682781610106
+Switzerland,Switzerland/Luzern,2022,101.0,1,1,True,0,0.6744113448900215
+Switzerland,Switzerland/Moudon,2022,98.0,1,1,True,0,-3.98449442576187
+Switzerland,Switzerland/Merishausen,2022,97.0,1,1,True,0,-0.6631127578132379
+Switzerland,Switzerland/Comprovasco / Motto,2022,80.0,0,1,False,1,-5.150104007940084
+Switzerland,"Switzerland/Muri, AG",2022,100.0,1,1,True,0,2.6934870937918305
+Switzerland,Switzerland/Moutier,2022,102.0,1,1,True,0,2.080732399550148
+Switzerland,Switzerland/Murg,2022,96.0,1,1,True,0,-1.0592997589473194
+Switzerland,Switzerland/Neuhausen,2022,95.0,1,1,True,0,0.07031008906120206
+Switzerland,Switzerland/Orbe / Bochuz,2022,98.0,1,1,True,0,2.1645676612771894
+Switzerland,Switzerland/Oberehrendingen,2022,92.0,1,1,True,0,2.9373831910881645
+Switzerland,Switzerland/Oberlangenegg,2022,119.0,1,1,True,0,-4.293713841889913
+Switzerland,Switzerland/Les Plans-sur-Bex,2022,115.0,1,1,True,0,2.5625380793571093
+Switzerland,Switzerland/Posieux,2022,104.0,1,1,True,0,-0.2989393598083545
+Switzerland,Switzerland/Prato-Sornico,2022,91.0,1,1,True,0,1.1944883007080076
+Switzerland,"Switzerland/Stein, AR II",2022,106.0,1,1,True,0,1.7781838990392345
+Switzerland,Switzerland/Rafz,2022,98.0,1,1,True,0,-4.942927717609814
+Switzerland,Switzerland/Les Rangiers,2022,107.0,1,1,True,0,0.7186172115628491
+Switzerland,Switzerland/Rorschach,2022,91.0,1,1,True,0,-2.333739340816903
+Switzerland,Switzerland/Scuol,2022,114.0,1,1,True,0,-3.0238915780676976
+Switzerland,Switzerland/Schiers,2022,104.0,1,1,True,0,-0.5299922826817696
+Switzerland,Switzerland/Schönenwerd,2022,97.0,1,1,True,0,-1.0035229457874033
+Switzerland,Switzerland/Seon,2022,94.0,1,1,True,0,-1.360136896535452
+Switzerland,Switzerland/Seewis Dorf,2022,104.0,1,1,True,0,1.6826640610289836
+Switzerland,Switzerland/Sagno TI,2022,81.0,0,1,False,1,-5.8642412622767885
+Switzerland,Switzerland/Sargans II,2022,94.0,1,1,True,0,-2.866956277189016
+Switzerland,Switzerland/Simplon-Dorf,2022,123.0,1,1,True,0,-3.7675199389980154
+Switzerland,Switzerland/Silenen,2022,95.0,1,1,True,0,-0.4328165469370049
+Switzerland,Switzerland/St. Luc,2022,121.0,1,1,True,0,3.4956624754112102
+Switzerland,Switzerland/Sarnen,2022,90.0,1,1,True,0,2.11482001764816
+Switzerland,Switzerland/Stampa,2022,107.0,1,1,True,0,0.5497220809065926
+Switzerland,Switzerland/Sta. Maria (Val Mustair),2022,116.0,1,1,True,0,-1.0106934717989198
+Switzerland,Switzerland/Trient,2022,121.0,1,1,True,0,-1.6771602088623094
+Switzerland,Switzerland/Thusis,2022,94.0,1,1,True,0,-0.2627891525381214
+Switzerland,Switzerland/Unterseen,2022,88.0,1,1,True,0,-2.5687580019977005
+Switzerland,Switzerland/Vals,2022,122.0,1,1,True,0,-3.8229244135796794
+Switzerland,Switzerland/Vergeletto,2022,101.0,1,1,True,0,-1.7780906758361805
+Switzerland,Switzerland/Versoix,2022,87.0,1,1,True,0,-5.879347971259836
+Switzerland,Switzerland/Visp,2022,85.0,1,1,True,0,2.7496417664905524
+Switzerland,Switzerland/Vira / Gambarogno,2022,82.0,1,1,True,0,-1.5190573799200173
+Switzerland,Switzerland/Vallorbe,2022,108.0,1,1,True,0,0.7655743823795724
+Switzerland,Switzerland/La Valsainte,2022,114.0,1,1,True,0,0.6823603969662386
+Switzerland,"Switzerland/Wattwil, SG",2022,106.0,1,1,True,0,-3.0247399016892125
+Switzerland,Switzerland/Wengen,2022,112.0,1,1,True,0,-2.865598578260151
+Switzerland,Switzerland/Wetzikon,2022,95.0,1,1,True,0,-0.7387472360004521
+Switzerland,Switzerland/Wiliberg,2022,103.0,1,1,True,0,1.6366300889794116
+Switzerland,Switzerland/Wildhaus,2022,116.0,0,1,True,0,0.5248059467723105
+Switzerland,"Switzerland/Wil, SG",2022,96.0,1,1,True,0,0.10320652861211599
+Switzerland,Switzerland/Wolhusen,2022,103.0,1,1,True,0,-0.7142500256001858
+Switzerland,Switzerland/Worb BE,2022,98.0,1,1,True,0,0.9923499254895081
+Switzerland,Switzerland/Wynau,2022,99.0,1,1,True,0,0.2215419072716429
+Switzerland,Switzerland/Zürich-MeteoSchweiz,2022,88.0,1,1,True,0,-1.55129356580124
+Switzerland,Switzerland/Zizers,2022,88.0,1,1,True,0,-2.08925135837666
+Switzerland,Switzerland/Zürich-Witikon,2022,92.0,0,1,True,0,-0.4928360262578302
+Switzerland,Switzerland/L'Abergement,2023,94.0,0,1,True,0,0.4899441602360959
+Switzerland,Switzerland/Adelboden,2023,115.0,1,1,True,0,-3.280820645372356
+Switzerland,Switzerland/Altdorf,2023,89.0,1,1,True,0,-0.060021737699209154
+Switzerland,Switzerland/Appenzell,2023,106.0,1,1,True,0,-1.1799080055968592
+Switzerland,Switzerland/Azmoos,2023,93.0,0,1,True,0,-2.1255820897502797
+Switzerland,Switzerland/Basel-Binningen,2023,78.0,1,1,True,0,-3.1257230770753424
+Switzerland,Switzerland/Bellelay,2023,109.0,0,1,True,0,1.3209411105135018
+Switzerland,Switzerland/Birmensdorf,2023,93.0,1,1,True,0,0.6111949019735263
+Switzerland,Switzerland/Blonay,2023,92.0,0,1,True,0,-1.5453581756364994
+Switzerland,Switzerland/Biel,2023,88.0,0,1,True,0,-2.4194932770383204
+Switzerland,Switzerland/Bondo GR,2023,103.0,1,1,True,0,-4.763546286413339
+Switzerland,Switzerland/Boudry,2023,89.0,1,1,True,0,0.5413628689547831
+Switzerland,Switzerland/Brusio-Piazzo,2023,90.0,0,1,True,0,-7.2539441130786315
+Switzerland,Switzerland/Bauma,2023,103.0,1,1,True,0,2.0940288043765385
+Switzerland,Switzerland/Buchs,2023,88.0,1,1,True,0,-1.9156112781043166
+Switzerland,Switzerland/Cartigny,2023,86.0,1,1,True,0,-3.1217587246337875
+Switzerland,Switzerland/Changins,2023,91.0,1,1,True,0,1.6168337966286508
+Switzerland,Switzerland/Chur,2023,88.0,1,1,True,0,-2.519098687096097
+Switzerland,Switzerland/Chaumont,2023,117.0,1,0,True,1,-0.14628413224608972
+Switzerland,Switzerland/Couvet,2023,106.0,0,1,True,0,-0.6119940946360387
+Switzerland,Switzerland/Diessenhofen,2023,98.0,1,1,True,0,2.2621121359261718
+Switzerland,Switzerland/Domat / Ems,2023,89.0,1,1,True,0,-3.868173168658183
+Switzerland,Switzerland/Dornach,2023,80.0,1,1,True,0,2.6419453015205043
+Switzerland,Switzerland/Döttingen,2023,96.0,1,1,True,0,0.24119264041882182
+Switzerland,Switzerland/Disentis,2023,112.0,1,1,True,0,-0.7997228710316868
+Switzerland,Switzerland/Escholzmatt,2023,110.0,1,1,True,0,0.8859501570878283
+Switzerland,Switzerland/Estavayer-le-Lac,2023,92.0,0,1,True,0,-2.790693631924105
+Switzerland,Switzerland/Elm,2023,113.0,1,1,True,0,0.06846663037085499
+Switzerland,Switzerland/Entlebuch,2023,103.0,0,1,True,0,-0.34926959316731754
+Switzerland,Switzerland/Enges,2023,109.0,1,1,True,0,-1.8907513819542574
+Switzerland,Switzerland/Frauenfeld,2023,88.0,0,1,True,0,-1.0590682085454333
+Switzerland,Switzerland/Fiesch,2023,107.0,1,1,True,0,-1.6187273909518662
+Switzerland,Switzerland/Flawil,2023,101.0,1,1,True,0,0.7899128627266476
+Switzerland,Switzerland/Gadmen,2023,122.0,0,1,True,0,-4.191035073925306
+Switzerland,Switzerland/Grüsch,2023,106.0,1,1,True,0,-2.0099809036178478
+Switzerland,Switzerland/Heiden,2023,104.0,0,1,True,0,0.13008243667696817
+Switzerland,Switzerland/Hallau,2023,100.0,0,1,True,0,0.8922804987179651
+Switzerland,Switzerland/Hochdorf,2023,90.0,1,1,True,0,-0.6410069093625728
+Switzerland,Switzerland/Höfen,2023,102.0,1,1,True,0,-0.7998054803210586
+Switzerland,Switzerland/Horgen,2023,93.0,1,1,True,0,-2.6709924910202645
+Switzerland,Switzerland/Herzogenbuchsee,2023,98.0,1,1,True,0,1.182837530372483
+Switzerland,Switzerland/Jenaz,2023,104.0,1,1,True,0,-1.8196308346488888
+Switzerland,Switzerland/Locarno,2023,77.0,1,1,True,0,-5.431294392904645
+Switzerland,Switzerland/Leytron,2023,85.0,1,1,True,0,-1.5321636605131523
+Switzerland,Switzerland/Leysin,2023,117.0,1,1,True,0,0.30316668876895747
+Switzerland,Switzerland/Linthal,2023,104.0,1,1,True,0,-1.1022531917526077
+Switzerland,Switzerland/Liestal,2023,86.0,1,1,True,0,-2.9606479890578505
+Switzerland,Switzerland/Longirod,2023,109.0,0,1,True,0,-2.009026521311835
+Switzerland,Switzerland/Le Locle,2023,119.0,1,1,True,0,1.1375459500089509
+Switzerland,Switzerland/Locarno-Monti,2023,69.0,0,1,True,0,-8.406353787931875
+Switzerland,Switzerland/Les Ponts-de-Martel,2023,123.0,1,1,True,0,0.13950849774149532
+Switzerland,Switzerland/Luzern,2023,101.0,1,1,True,0,-0.8895668784374919
+Switzerland,Switzerland/Merishausen,2023,97.0,1,1,True,0,1.0345518600157613
+Switzerland,Switzerland/Comprovasco / Motto,2023,80.0,0,1,False,1,-7.461849379455494
+Switzerland,Switzerland/Moutier,2023,102.0,1,1,True,0,0.7242632695472659
+Switzerland,Switzerland/Martina,2023,116.0,0,1,True,0,-2.2826592257865226
+Switzerland,Switzerland/Murg,2023,96.0,1,1,True,0,-1.1561382206283888
+Switzerland,Switzerland/Neuhausen,2023,95.0,0,1,True,0,-0.39442272135245027
+Switzerland,Switzerland/Oberehrendingen,2023,92.0,1,1,True,0,-3.166293184347328
+Switzerland,Switzerland/Oberlangenegg,2023,119.0,1,1,True,0,-0.37180410798398533
+Switzerland,Switzerland/Orvin,2023,104.0,1,1,True,0,-0.8357673237001837
+Switzerland,Switzerland/Les Plans-sur-Bex,2023,115.0,1,1,True,0,0.40770442642841775
+Switzerland,Switzerland/Posieux,2023,104.0,1,1,True,0,-4.44100037054665
+Switzerland,Switzerland/Prato-Sornico,2023,91.0,1,1,True,0,3.976965106461771
+Switzerland,"Switzerland/Stein, AR II",2023,106.0,1,1,True,0,-0.5267638118208247
+Switzerland,Switzerland/Rafz,2023,98.0,1,1,True,0,-0.2244375046062581
+Switzerland,Switzerland/Les Rangiers,2023,107.0,1,1,True,0,-0.8315845041466856
+Switzerland,Switzerland/Rorschach,2023,91.0,1,1,True,0,0.9509113231089614
+Switzerland,Switzerland/Scuol,2023,114.0,1,1,True,0,-1.1118404435050824
+Switzerland,Switzerland/Schiers,2023,104.0,1,1,True,0,-4.414780744993376
+Switzerland,Switzerland/Schönenwerd,2023,97.0,1,1,True,0,0.4505485848427986
+Switzerland,Switzerland/Seon,2023,94.0,1,1,True,0,-0.9208749629426869
+Switzerland,Switzerland/Seewis Dorf,2023,104.0,1,1,True,0,-4.271538843324935
+Switzerland,Switzerland/Sagno TI,2023,81.0,1,1,True,0,-7.025888982597159
+Switzerland,Switzerland/Sargans II,2023,94.0,0,1,True,0,-2.9409561186869535
+Switzerland,Switzerland/Simplon-Dorf,2023,123.0,1,1,True,0,1.0016115389643652
+Switzerland,Switzerland/Silenen,2023,95.0,1,1,True,0,0.19851262331699004
+Switzerland,Switzerland/St. Luc,2023,121.0,1,1,True,0,1.3016531520425838
+Switzerland,Switzerland/Sarnen,2023,90.0,1,1,True,0,-1.3664189110973552
+Switzerland,Switzerland/Stampa,2023,107.0,1,1,True,0,-2.7565328708499894
+Switzerland,Switzerland/Sta. Maria (Val Mustair),2023,116.0,1,1,True,0,-0.1864468424620167
+Switzerland,Switzerland/Trient,2023,121.0,1,1,True,0,0.3204249065115352
+Switzerland,Switzerland/Thusis,2023,94.0,1,1,True,0,1.147988307887962
+Switzerland,Switzerland/Unterseen,2023,88.0,0,1,True,0,-4.4506801207893325
+Switzerland,Switzerland/Vals,2023,122.0,1,1,True,0,2.9409180491558686
+Switzerland,Switzerland/Versoix,2023,87.0,1,1,True,0,-3.2342642864894984
+Switzerland,Switzerland/Villnachern,2023,91.0,1,1,True,0,-0.0016840114860467992
+Switzerland,Switzerland/Visp,2023,85.0,1,1,True,0,-2.9738819214149252
+Switzerland,Switzerland/Vira / Gambarogno,2023,82.0,0,1,True,0,-5.328990165354913
+Switzerland,Switzerland/Vallorbe,2023,108.0,1,1,True,0,0.7672203764706254
+Switzerland,Switzerland/La Valsainte,2023,114.0,1,1,True,0,0.04456013632914857
+Switzerland,Switzerland/Wädenswil,2023,92.0,1,1,True,0,-2.2754000232490394
+Switzerland,"Switzerland/Wald, ZH",2023,101.0,1,1,True,0,0.23064175453510316
+Switzerland,"Switzerland/Wattwil, SG",2023,106.0,0,1,True,0,-1.9815415045935296
+Switzerland,Switzerland/Wengen,2023,112.0,0,1,True,0,-2.7921955117033015
+Switzerland,Switzerland/Wetzikon,2023,95.0,1,1,True,0,1.8874767388983935
+Switzerland,Switzerland/Wiliberg,2023,103.0,1,1,True,0,-0.5529156344548385
+Switzerland,Switzerland/Wildhaus,2023,116.0,0,1,True,0,0.5722130803244356
+Switzerland,"Switzerland/Wil, SG",2023,96.0,1,1,True,0,0.9700781626530857
+Switzerland,Switzerland/Wolhusen,2023,103.0,1,1,True,0,0.8722699327052172
+Switzerland,Switzerland/Worb BE,2023,98.0,1,1,True,0,0.4699157093819126
+Switzerland,Switzerland/Winterthur,2023,97.0,1,1,True,0,1.7234562552592063
+Switzerland,Switzerland/Wynau,2023,99.0,0,1,True,0,0.445542584552844
+Switzerland,Switzerland/Zürich-Albisgütli,2023,94.0,1,1,True,0,-0.4196246574898943
+Switzerland,Switzerland/Zürich-MeteoSchweiz,2023,88.0,1,1,True,0,-1.049784085999434
+Switzerland,Switzerland/Zizers,2023,88.0,0,1,True,0,-2.697544884959969
+Switzerland,Switzerland/Zweisimmen,2023,114.0,1,1,True,0,-0.7403974989901885

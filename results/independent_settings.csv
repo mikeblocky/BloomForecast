@@ -1,0 +1,11 @@
+features,family,penalty,site_scale,region,rule
+alternate_stages,Ridge,2500.0,5,Japan,Stability
+alternate,Ridge,500.0,0,Japan,Probability
+alternate_stages,Ridge,500.0,5,Japan,Date
+alternate,Ridge,2500.0,5,Japan,Weather
+weather,Ridge,500.0,15,Japan,Macro F1
+alternate_stages,Ridge,2500.0,5,Switzerland,Stability
+alternate_stages,Ridge,2500.0,5,Switzerland,Probability
+stages,Ridge,2500.0,15,Switzerland,Date
+alternate,Ridge,2500.0,0,Switzerland,Weather
+stages,Ridge,2500.0,5,Switzerland,Macro F1

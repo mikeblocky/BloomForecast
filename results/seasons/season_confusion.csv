@@ -1,0 +1,1051 @@
+region,period,method,subset,actual,early,usual,late
+Japan,2024-25,Cautious,All,early,34,10,0
+Japan,2024-25,Cautious,All,usual,15,25,10
+Japan,2024-25,Cautious,All,late,0,5,5
+Japan,2024-25,Cautious,Unusual,early,26,1,0
+Japan,2024-25,Cautious,Unusual,usual,0,7,4
+Japan,2024-25,Cautious,Unusual,late,0,4,4
+Japan,2024-25,Cautious,Other,early,8,9,0
+Japan,2024-25,Cautious,Other,usual,15,18,6
+Japan,2024-25,Cautious,Other,late,0,1,1
+Japan,2024-25,Cautious,Stressed seasons,early,34,10,0
+Japan,2024-25,Cautious,Stressed seasons,usual,15,25,10
+Japan,2024-25,Cautious,Stressed seasons,late,0,5,5
+Japan,2024-25,Cautious,Extra weather,early,34,10,0
+Japan,2024-25,Cautious,Extra weather,usual,15,25,10
+Japan,2024-25,Cautious,Extra weather,late,0,5,5
+Japan,2024-25,Cautious,Warm,early,26,1,0
+Japan,2024-25,Cautious,Warm,usual,0,7,4
+Japan,2024-25,Cautious,Warm,late,0,4,4
+Japan,2024-25,Cautious,2024,early,13,3,0
+Japan,2024-25,Cautious,2024,usual,0,20,7
+Japan,2024-25,Cautious,2024,late,0,4,5
+Japan,2024-25,Cautious,2025,early,21,7,0
+Japan,2024-25,Cautious,2025,usual,15,5,3
+Japan,2024-25,Cautious,2025,late,0,1,0
+Japan,2024-25,Extended,All,early,33,11,0
+Japan,2024-25,Extended,All,usual,11,39,0
+Japan,2024-25,Extended,All,late,0,9,1
+Japan,2024-25,Extended,Unusual,early,26,1,0
+Japan,2024-25,Extended,Unusual,usual,0,11,0
+Japan,2024-25,Extended,Unusual,late,0,7,1
+Japan,2024-25,Extended,Other,early,7,10,0
+Japan,2024-25,Extended,Other,usual,11,28,0
+Japan,2024-25,Extended,Other,late,0,2,0
+Japan,2024-25,Extended,Stressed seasons,early,33,11,0
+Japan,2024-25,Extended,Stressed seasons,usual,11,39,0
+Japan,2024-25,Extended,Stressed seasons,late,0,9,1
+Japan,2024-25,Extended,Extra weather,early,33,11,0
+Japan,2024-25,Extended,Extra weather,usual,11,39,0
+Japan,2024-25,Extended,Extra weather,late,0,9,1
+Japan,2024-25,Extended,Warm,early,26,1,0
+Japan,2024-25,Extended,Warm,usual,0,11,0
+Japan,2024-25,Extended,Warm,late,0,7,1
+Japan,2024-25,Extended,2024,early,13,3,0
+Japan,2024-25,Extended,2024,usual,0,27,0
+Japan,2024-25,Extended,2024,late,0,8,1
+Japan,2024-25,Extended,2025,early,20,8,0
+Japan,2024-25,Extended,2025,usual,11,12,0
+Japan,2024-25,Extended,2025,late,0,1,0
+Japan,2024-25,Mixed,All,early,37,7,0
+Japan,2024-25,Mixed,All,usual,22,28,0
+Japan,2024-25,Mixed,All,late,1,8,1
+Japan,2024-25,Mixed,Unusual,early,27,0,0
+Japan,2024-25,Mixed,Unusual,usual,1,10,0
+Japan,2024-25,Mixed,Unusual,late,0,7,1
+Japan,2024-25,Mixed,Other,early,10,7,0
+Japan,2024-25,Mixed,Other,usual,21,18,0
+Japan,2024-25,Mixed,Other,late,1,1,0
+Japan,2024-25,Mixed,Stressed seasons,early,37,7,0
+Japan,2024-25,Mixed,Stressed seasons,usual,22,28,0
+Japan,2024-25,Mixed,Stressed seasons,late,1,8,1
+Japan,2024-25,Mixed,Extra weather,early,37,7,0
+Japan,2024-25,Mixed,Extra weather,usual,22,28,0
+Japan,2024-25,Mixed,Extra weather,late,1,8,1
+Japan,2024-25,Mixed,Warm,early,27,0,0
+Japan,2024-25,Mixed,Warm,usual,1,10,0
+Japan,2024-25,Mixed,Warm,late,0,7,1
+Japan,2024-25,Mixed,2024,early,14,2,0
+Japan,2024-25,Mixed,2024,usual,2,25,0
+Japan,2024-25,Mixed,2024,late,0,8,1
+Japan,2024-25,Mixed,2025,early,23,5,0
+Japan,2024-25,Mixed,2025,usual,20,3,0
+Japan,2024-25,Mixed,2025,late,1,0,0
+Japan,2024-25,Moderated,All,early,33,11,0
+Japan,2024-25,Moderated,All,usual,11,38,1
+Japan,2024-25,Moderated,All,late,0,8,2
+Japan,2024-25,Moderated,Unusual,early,26,1,0
+Japan,2024-25,Moderated,Unusual,usual,0,10,1
+Japan,2024-25,Moderated,Unusual,late,0,6,2
+Japan,2024-25,Moderated,Other,early,7,10,0
+Japan,2024-25,Moderated,Other,usual,11,28,0
+Japan,2024-25,Moderated,Other,late,0,2,0
+Japan,2024-25,Moderated,Stressed seasons,early,33,11,0
+Japan,2024-25,Moderated,Stressed seasons,usual,11,38,1
+Japan,2024-25,Moderated,Stressed seasons,late,0,8,2
+Japan,2024-25,Moderated,Extra weather,early,33,11,0
+Japan,2024-25,Moderated,Extra weather,usual,11,38,1
+Japan,2024-25,Moderated,Extra weather,late,0,8,2
+Japan,2024-25,Moderated,Warm,early,26,1,0
+Japan,2024-25,Moderated,Warm,usual,0,10,1
+Japan,2024-25,Moderated,Warm,late,0,6,2
+Japan,2024-25,Moderated,2024,early,13,3,0
+Japan,2024-25,Moderated,2024,usual,0,26,1
+Japan,2024-25,Moderated,2024,late,0,7,2
+Japan,2024-25,Moderated,2025,early,20,8,0
+Japan,2024-25,Moderated,2025,usual,11,12,0
+Japan,2024-25,Moderated,2025,late,0,1,0
+Japan,2024-25,Reference,All,early,34,10,0
+Japan,2024-25,Reference,All,usual,15,35,0
+Japan,2024-25,Reference,All,late,0,8,2
+Japan,2024-25,Reference,Unusual,early,26,1,0
+Japan,2024-25,Reference,Unusual,usual,0,11,0
+Japan,2024-25,Reference,Unusual,late,0,6,2
+Japan,2024-25,Reference,Other,early,8,9,0
+Japan,2024-25,Reference,Other,usual,15,24,0
+Japan,2024-25,Reference,Other,late,0,2,0
+Japan,2024-25,Reference,Stressed seasons,early,34,10,0
+Japan,2024-25,Reference,Stressed seasons,usual,15,35,0
+Japan,2024-25,Reference,Stressed seasons,late,0,8,2
+Japan,2024-25,Reference,Extra weather,early,34,10,0
+Japan,2024-25,Reference,Extra weather,usual,15,35,0
+Japan,2024-25,Reference,Extra weather,late,0,8,2
+Japan,2024-25,Reference,Warm,early,26,1,0
+Japan,2024-25,Reference,Warm,usual,0,11,0
+Japan,2024-25,Reference,Warm,late,0,6,2
+Japan,2024-25,Reference,2024,early,13,3,0
+Japan,2024-25,Reference,2024,usual,0,27,0
+Japan,2024-25,Reference,2024,late,0,7,2
+Japan,2024-25,Reference,2025,early,21,7,0
+Japan,2024-25,Reference,2025,usual,15,8,0
+Japan,2024-25,Reference,2025,late,0,1,0
+Japan,2024-25,Seasonal,All,early,34,10,0
+Japan,2024-25,Seasonal,All,usual,16,33,1
+Japan,2024-25,Seasonal,All,late,0,7,3
+Japan,2024-25,Seasonal,Unusual,early,26,1,0
+Japan,2024-25,Seasonal,Unusual,usual,0,10,1
+Japan,2024-25,Seasonal,Unusual,late,0,5,3
+Japan,2024-25,Seasonal,Other,early,8,9,0
+Japan,2024-25,Seasonal,Other,usual,16,23,0
+Japan,2024-25,Seasonal,Other,late,0,2,0
+Japan,2024-25,Seasonal,Stressed seasons,early,34,10,0
+Japan,2024-25,Seasonal,Stressed seasons,usual,16,33,1
+Japan,2024-25,Seasonal,Stressed seasons,late,0,7,3
+Japan,2024-25,Seasonal,Extra weather,early,34,10,0
+Japan,2024-25,Seasonal,Extra weather,usual,16,33,1
+Japan,2024-25,Seasonal,Extra weather,late,0,7,3
+Japan,2024-25,Seasonal,Warm,early,26,1,0
+Japan,2024-25,Seasonal,Warm,usual,0,10,1
+Japan,2024-25,Seasonal,Warm,late,0,5,3
+Japan,2024-25,Seasonal,2024,early,13,3,0
+Japan,2024-25,Seasonal,2024,usual,1,25,1
+Japan,2024-25,Seasonal,2024,late,0,6,3
+Japan,2024-25,Seasonal,2025,early,21,7,0
+Japan,2024-25,Seasonal,2025,usual,15,8,0
+Japan,2024-25,Seasonal,2025,late,0,1,0
+Japan,2024-25,Tuned,All,early,34,10,0
+Japan,2024-25,Tuned,All,usual,15,25,10
+Japan,2024-25,Tuned,All,late,0,5,5
+Japan,2024-25,Tuned,Unusual,early,26,1,0
+Japan,2024-25,Tuned,Unusual,usual,0,7,4
+Japan,2024-25,Tuned,Unusual,late,0,4,4
+Japan,2024-25,Tuned,Other,early,8,9,0
+Japan,2024-25,Tuned,Other,usual,15,18,6
+Japan,2024-25,Tuned,Other,late,0,1,1
+Japan,2024-25,Tuned,Stressed seasons,early,34,10,0
+Japan,2024-25,Tuned,Stressed seasons,usual,15,25,10
+Japan,2024-25,Tuned,Stressed seasons,late,0,5,5
+Japan,2024-25,Tuned,Extra weather,early,34,10,0
+Japan,2024-25,Tuned,Extra weather,usual,15,25,10
+Japan,2024-25,Tuned,Extra weather,late,0,5,5
+Japan,2024-25,Tuned,Warm,early,26,1,0
+Japan,2024-25,Tuned,Warm,usual,0,7,4
+Japan,2024-25,Tuned,Warm,late,0,4,4
+Japan,2024-25,Tuned,2024,early,13,3,0
+Japan,2024-25,Tuned,2024,usual,0,20,7
+Japan,2024-25,Tuned,2024,late,0,4,5
+Japan,2024-25,Tuned,2025,early,21,7,0
+Japan,2024-25,Tuned,2025,usual,15,5,3
+Japan,2024-25,Tuned,2025,late,0,1,0
+Japan,2026,Cautious,All,early,33,1,0
+Japan,2026,Cautious,All,usual,4,12,0
+Japan,2026,Cautious,All,late,0,0,0
+Japan,2026,Cautious,Unusual,early,22,0,0
+Japan,2026,Cautious,Unusual,usual,4,6,0
+Japan,2026,Cautious,Unusual,late,0,0,0
+Japan,2026,Cautious,Other,early,11,1,0
+Japan,2026,Cautious,Other,usual,0,6,0
+Japan,2026,Cautious,Other,late,0,0,0
+Japan,2026,Cautious,Stressed seasons,early,33,1,0
+Japan,2026,Cautious,Stressed seasons,usual,4,12,0
+Japan,2026,Cautious,Stressed seasons,late,0,0,0
+Japan,2026,Cautious,Extra weather,early,33,1,0
+Japan,2026,Cautious,Extra weather,usual,4,12,0
+Japan,2026,Cautious,Extra weather,late,0,0,0
+Japan,2026,Cautious,Warm,early,22,0,0
+Japan,2026,Cautious,Warm,usual,4,6,0
+Japan,2026,Cautious,Warm,late,0,0,0
+Japan,2026,Cautious,2026,early,33,1,0
+Japan,2026,Cautious,2026,usual,4,12,0
+Japan,2026,Cautious,2026,late,0,0,0
+Japan,2026,Extended,All,early,34,0,0
+Japan,2026,Extended,All,usual,6,10,0
+Japan,2026,Extended,All,late,0,0,0
+Japan,2026,Extended,Unusual,early,22,0,0
+Japan,2026,Extended,Unusual,usual,6,4,0
+Japan,2026,Extended,Unusual,late,0,0,0
+Japan,2026,Extended,Other,early,12,0,0
+Japan,2026,Extended,Other,usual,0,6,0
+Japan,2026,Extended,Other,late,0,0,0
+Japan,2026,Extended,Stressed seasons,early,34,0,0
+Japan,2026,Extended,Stressed seasons,usual,6,10,0
+Japan,2026,Extended,Stressed seasons,late,0,0,0
+Japan,2026,Extended,Extra weather,early,34,0,0
+Japan,2026,Extended,Extra weather,usual,6,10,0
+Japan,2026,Extended,Extra weather,late,0,0,0
+Japan,2026,Extended,Warm,early,22,0,0
+Japan,2026,Extended,Warm,usual,6,4,0
+Japan,2026,Extended,Warm,late,0,0,0
+Japan,2026,Extended,2026,early,34,0,0
+Japan,2026,Extended,2026,usual,6,10,0
+Japan,2026,Extended,2026,late,0,0,0
+Japan,2026,Mixed,All,early,34,0,0
+Japan,2026,Mixed,All,usual,10,6,0
+Japan,2026,Mixed,All,late,0,0,0
+Japan,2026,Mixed,Unusual,early,22,0,0
+Japan,2026,Mixed,Unusual,usual,8,2,0
+Japan,2026,Mixed,Unusual,late,0,0,0
+Japan,2026,Mixed,Other,early,12,0,0
+Japan,2026,Mixed,Other,usual,2,4,0
+Japan,2026,Mixed,Other,late,0,0,0
+Japan,2026,Mixed,Stressed seasons,early,34,0,0
+Japan,2026,Mixed,Stressed seasons,usual,10,6,0
+Japan,2026,Mixed,Stressed seasons,late,0,0,0
+Japan,2026,Mixed,Extra weather,early,34,0,0
+Japan,2026,Mixed,Extra weather,usual,10,6,0
+Japan,2026,Mixed,Extra weather,late,0,0,0
+Japan,2026,Mixed,Warm,early,22,0,0
+Japan,2026,Mixed,Warm,usual,8,2,0
+Japan,2026,Mixed,Warm,late,0,0,0
+Japan,2026,Mixed,2026,early,34,0,0
+Japan,2026,Mixed,2026,usual,10,6,0
+Japan,2026,Mixed,2026,late,0,0,0
+Japan,2026,Moderated,All,early,34,0,0
+Japan,2026,Moderated,All,usual,6,10,0
+Japan,2026,Moderated,All,late,0,0,0
+Japan,2026,Moderated,Unusual,early,22,0,0
+Japan,2026,Moderated,Unusual,usual,6,4,0
+Japan,2026,Moderated,Unusual,late,0,0,0
+Japan,2026,Moderated,Other,early,12,0,0
+Japan,2026,Moderated,Other,usual,0,6,0
+Japan,2026,Moderated,Other,late,0,0,0
+Japan,2026,Moderated,Stressed seasons,early,34,0,0
+Japan,2026,Moderated,Stressed seasons,usual,6,10,0
+Japan,2026,Moderated,Stressed seasons,late,0,0,0
+Japan,2026,Moderated,Extra weather,early,34,0,0
+Japan,2026,Moderated,Extra weather,usual,6,10,0
+Japan,2026,Moderated,Extra weather,late,0,0,0
+Japan,2026,Moderated,Warm,early,22,0,0
+Japan,2026,Moderated,Warm,usual,6,4,0
+Japan,2026,Moderated,Warm,late,0,0,0
+Japan,2026,Moderated,2026,early,34,0,0
+Japan,2026,Moderated,2026,usual,6,10,0
+Japan,2026,Moderated,2026,late,0,0,0
+Japan,2026,Reference,All,early,33,1,0
+Japan,2026,Reference,All,usual,4,12,0
+Japan,2026,Reference,All,late,0,0,0
+Japan,2026,Reference,Unusual,early,22,0,0
+Japan,2026,Reference,Unusual,usual,4,6,0
+Japan,2026,Reference,Unusual,late,0,0,0
+Japan,2026,Reference,Other,early,11,1,0
+Japan,2026,Reference,Other,usual,0,6,0
+Japan,2026,Reference,Other,late,0,0,0
+Japan,2026,Reference,Stressed seasons,early,33,1,0
+Japan,2026,Reference,Stressed seasons,usual,4,12,0
+Japan,2026,Reference,Stressed seasons,late,0,0,0
+Japan,2026,Reference,Extra weather,early,33,1,0
+Japan,2026,Reference,Extra weather,usual,4,12,0
+Japan,2026,Reference,Extra weather,late,0,0,0
+Japan,2026,Reference,Warm,early,22,0,0
+Japan,2026,Reference,Warm,usual,4,6,0
+Japan,2026,Reference,Warm,late,0,0,0
+Japan,2026,Reference,2026,early,33,1,0
+Japan,2026,Reference,2026,usual,4,12,0
+Japan,2026,Reference,2026,late,0,0,0
+Japan,2026,Seasonal,All,early,34,0,0
+Japan,2026,Seasonal,All,usual,6,10,0
+Japan,2026,Seasonal,All,late,0,0,0
+Japan,2026,Seasonal,Unusual,early,22,0,0
+Japan,2026,Seasonal,Unusual,usual,5,5,0
+Japan,2026,Seasonal,Unusual,late,0,0,0
+Japan,2026,Seasonal,Other,early,12,0,0
+Japan,2026,Seasonal,Other,usual,1,5,0
+Japan,2026,Seasonal,Other,late,0,0,0
+Japan,2026,Seasonal,Stressed seasons,early,34,0,0
+Japan,2026,Seasonal,Stressed seasons,usual,6,10,0
+Japan,2026,Seasonal,Stressed seasons,late,0,0,0
+Japan,2026,Seasonal,Extra weather,early,34,0,0
+Japan,2026,Seasonal,Extra weather,usual,6,10,0
+Japan,2026,Seasonal,Extra weather,late,0,0,0
+Japan,2026,Seasonal,Warm,early,22,0,0
+Japan,2026,Seasonal,Warm,usual,5,5,0
+Japan,2026,Seasonal,Warm,late,0,0,0
+Japan,2026,Seasonal,2026,early,34,0,0
+Japan,2026,Seasonal,2026,usual,6,10,0
+Japan,2026,Seasonal,2026,late,0,0,0
+Japan,2026,Tuned,All,early,33,1,0
+Japan,2026,Tuned,All,usual,4,12,0
+Japan,2026,Tuned,All,late,0,0,0
+Japan,2026,Tuned,Unusual,early,22,0,0
+Japan,2026,Tuned,Unusual,usual,4,6,0
+Japan,2026,Tuned,Unusual,late,0,0,0
+Japan,2026,Tuned,Other,early,11,1,0
+Japan,2026,Tuned,Other,usual,0,6,0
+Japan,2026,Tuned,Other,late,0,0,0
+Japan,2026,Tuned,Stressed seasons,early,33,1,0
+Japan,2026,Tuned,Stressed seasons,usual,4,12,0
+Japan,2026,Tuned,Stressed seasons,late,0,0,0
+Japan,2026,Tuned,Extra weather,early,33,1,0
+Japan,2026,Tuned,Extra weather,usual,4,12,0
+Japan,2026,Tuned,Extra weather,late,0,0,0
+Japan,2026,Tuned,Warm,early,22,0,0
+Japan,2026,Tuned,Warm,usual,4,6,0
+Japan,2026,Tuned,Warm,late,0,0,0
+Japan,2026,Tuned,2026,early,33,1,0
+Japan,2026,Tuned,2026,usual,4,12,0
+Japan,2026,Tuned,2026,late,0,0,0
+South Korea,2023-26,Cautious,All,early,30,10,0
+South Korea,2023-26,Cautious,All,usual,11,26,4
+South Korea,2023-26,Cautious,All,late,3,2,0
+South Korea,2023-26,Cautious,Unusual,early,15,0,0
+South Korea,2023-26,Cautious,Unusual,usual,3,0,0
+South Korea,2023-26,Cautious,Unusual,late,0,0,0
+South Korea,2023-26,Cautious,Other,early,15,10,0
+South Korea,2023-26,Cautious,Other,usual,8,26,4
+South Korea,2023-26,Cautious,Other,late,3,2,0
+South Korea,2023-26,Cautious,Stressed seasons,early,19,0,0
+South Korea,2023-26,Cautious,Stressed seasons,usual,1,1,0
+South Korea,2023-26,Cautious,Stressed seasons,late,0,0,0
+South Korea,2023-26,Cautious,Extra weather,early,11,9,0
+South Korea,2023-26,Cautious,Extra weather,usual,9,20,4
+South Korea,2023-26,Cautious,Extra weather,late,2,1,0
+South Korea,2023-26,Cautious,Warm,early,15,0,0
+South Korea,2023-26,Cautious,Warm,usual,2,0,0
+South Korea,2023-26,Cautious,Warm,late,0,0,0
+South Korea,2023-26,Cautious,Cold,early,0,0,0
+South Korea,2023-26,Cautious,Cold,usual,1,0,0
+South Korea,2023-26,Cautious,Cold,late,0,0,0
+South Korea,2023-26,Cautious,2023,early,19,0,0
+South Korea,2023-26,Cautious,2023,usual,1,1,0
+South Korea,2023-26,Cautious,2023,late,0,0,0
+South Korea,2023-26,Cautious,2024,early,7,1,0
+South Korea,2023-26,Cautious,2024,usual,7,5,0
+South Korea,2023-26,Cautious,2024,late,1,1,0
+South Korea,2023-26,Cautious,2025,early,1,2,0
+South Korea,2023-26,Cautious,2025,usual,2,13,3
+South Korea,2023-26,Cautious,2025,late,1,0,0
+South Korea,2023-26,Cautious,2026,early,3,7,0
+South Korea,2023-26,Cautious,2026,usual,1,7,1
+South Korea,2023-26,Cautious,2026,late,1,1,0
+South Korea,2023-26,Extended,All,early,16,24,0
+South Korea,2023-26,Extended,All,usual,1,32,8
+South Korea,2023-26,Extended,All,late,0,5,0
+South Korea,2023-26,Extended,Unusual,early,12,3,0
+South Korea,2023-26,Extended,Unusual,usual,1,2,0
+South Korea,2023-26,Extended,Unusual,late,0,0,0
+South Korea,2023-26,Extended,Other,early,4,21,0
+South Korea,2023-26,Extended,Other,usual,0,30,8
+South Korea,2023-26,Extended,Other,late,0,5,0
+South Korea,2023-26,Extended,Stressed seasons,early,12,7,0
+South Korea,2023-26,Extended,Stressed seasons,usual,0,2,0
+South Korea,2023-26,Extended,Stressed seasons,late,0,0,0
+South Korea,2023-26,Extended,Extra weather,early,4,16,0
+South Korea,2023-26,Extended,Extra weather,usual,0,25,8
+South Korea,2023-26,Extended,Extra weather,late,0,3,0
+South Korea,2023-26,Extended,Warm,early,12,3,0
+South Korea,2023-26,Extended,Warm,usual,1,1,0
+South Korea,2023-26,Extended,Warm,late,0,0,0
+South Korea,2023-26,Extended,Cold,early,0,0,0
+South Korea,2023-26,Extended,Cold,usual,0,1,0
+South Korea,2023-26,Extended,Cold,late,0,0,0
+South Korea,2023-26,Extended,2023,early,12,7,0
+South Korea,2023-26,Extended,2023,usual,0,2,0
+South Korea,2023-26,Extended,2023,late,0,0,0
+South Korea,2023-26,Extended,2024,early,3,5,0
+South Korea,2023-26,Extended,2024,usual,1,11,0
+South Korea,2023-26,Extended,2024,late,0,2,0
+South Korea,2023-26,Extended,2025,early,0,3,0
+South Korea,2023-26,Extended,2025,usual,0,10,8
+South Korea,2023-26,Extended,2025,late,0,1,0
+South Korea,2023-26,Extended,2026,early,1,9,0
+South Korea,2023-26,Extended,2026,usual,0,9,0
+South Korea,2023-26,Extended,2026,late,0,2,0
+South Korea,2023-26,Mixed,All,early,26,14,0
+South Korea,2023-26,Mixed,All,usual,5,30,6
+South Korea,2023-26,Mixed,All,late,0,5,0
+South Korea,2023-26,Mixed,Unusual,early,15,0,0
+South Korea,2023-26,Mixed,Unusual,usual,0,3,0
+South Korea,2023-26,Mixed,Unusual,late,0,0,0
+South Korea,2023-26,Mixed,Other,early,11,14,0
+South Korea,2023-26,Mixed,Other,usual,5,27,6
+South Korea,2023-26,Mixed,Other,late,0,5,0
+South Korea,2023-26,Mixed,Stressed seasons,early,18,1,0
+South Korea,2023-26,Mixed,Stressed seasons,usual,2,0,0
+South Korea,2023-26,Mixed,Stressed seasons,late,0,0,0
+South Korea,2023-26,Mixed,Extra weather,early,8,12,0
+South Korea,2023-26,Mixed,Extra weather,usual,3,24,6
+South Korea,2023-26,Mixed,Extra weather,late,0,3,0
+South Korea,2023-26,Mixed,Warm,early,15,0,0
+South Korea,2023-26,Mixed,Warm,usual,0,2,0
+South Korea,2023-26,Mixed,Warm,late,0,0,0
+South Korea,2023-26,Mixed,Cold,early,0,0,0
+South Korea,2023-26,Mixed,Cold,usual,0,1,0
+South Korea,2023-26,Mixed,Cold,late,0,0,0
+South Korea,2023-26,Mixed,2023,early,18,1,0
+South Korea,2023-26,Mixed,2023,usual,2,0,0
+South Korea,2023-26,Mixed,2023,late,0,0,0
+South Korea,2023-26,Mixed,2024,early,6,2,0
+South Korea,2023-26,Mixed,2024,usual,2,10,0
+South Korea,2023-26,Mixed,2024,late,0,2,0
+South Korea,2023-26,Mixed,2025,early,0,3,0
+South Korea,2023-26,Mixed,2025,usual,1,11,6
+South Korea,2023-26,Mixed,2025,late,0,1,0
+South Korea,2023-26,Mixed,2026,early,2,8,0
+South Korea,2023-26,Mixed,2026,usual,0,9,0
+South Korea,2023-26,Mixed,2026,late,0,2,0
+South Korea,2023-26,Moderated,All,early,25,15,0
+South Korea,2023-26,Moderated,All,usual,3,30,8
+South Korea,2023-26,Moderated,All,late,1,4,0
+South Korea,2023-26,Moderated,Unusual,early,14,1,0
+South Korea,2023-26,Moderated,Unusual,usual,1,2,0
+South Korea,2023-26,Moderated,Unusual,late,0,0,0
+South Korea,2023-26,Moderated,Other,early,11,14,0
+South Korea,2023-26,Moderated,Other,usual,2,28,8
+South Korea,2023-26,Moderated,Other,late,1,4,0
+South Korea,2023-26,Moderated,Stressed seasons,early,17,2,0
+South Korea,2023-26,Moderated,Stressed seasons,usual,1,1,0
+South Korea,2023-26,Moderated,Stressed seasons,late,0,0,0
+South Korea,2023-26,Moderated,Extra weather,early,8,12,0
+South Korea,2023-26,Moderated,Extra weather,usual,1,24,8
+South Korea,2023-26,Moderated,Extra weather,late,0,3,0
+South Korea,2023-26,Moderated,Warm,early,14,1,0
+South Korea,2023-26,Moderated,Warm,usual,1,1,0
+South Korea,2023-26,Moderated,Warm,late,0,0,0
+South Korea,2023-26,Moderated,Cold,early,0,0,0
+South Korea,2023-26,Moderated,Cold,usual,0,1,0
+South Korea,2023-26,Moderated,Cold,late,0,0,0
+South Korea,2023-26,Moderated,2023,early,17,2,0
+South Korea,2023-26,Moderated,2023,usual,1,1,0
+South Korea,2023-26,Moderated,2023,late,0,0,0
+South Korea,2023-26,Moderated,2024,early,5,3,0
+South Korea,2023-26,Moderated,2024,usual,2,10,0
+South Korea,2023-26,Moderated,2024,late,1,1,0
+South Korea,2023-26,Moderated,2025,early,0,3,0
+South Korea,2023-26,Moderated,2025,usual,0,10,8
+South Korea,2023-26,Moderated,2025,late,0,1,0
+South Korea,2023-26,Moderated,2026,early,3,7,0
+South Korea,2023-26,Moderated,2026,usual,0,9,0
+South Korea,2023-26,Moderated,2026,late,0,2,0
+South Korea,2023-26,Reference,All,early,20,20,0
+South Korea,2023-26,Reference,All,usual,1,36,4
+South Korea,2023-26,Reference,All,late,0,5,0
+South Korea,2023-26,Reference,Unusual,early,13,2,0
+South Korea,2023-26,Reference,Unusual,usual,1,2,0
+South Korea,2023-26,Reference,Unusual,late,0,0,0
+South Korea,2023-26,Reference,Other,early,7,18,0
+South Korea,2023-26,Reference,Other,usual,0,34,4
+South Korea,2023-26,Reference,Other,late,0,5,0
+South Korea,2023-26,Reference,Stressed seasons,early,12,7,0
+South Korea,2023-26,Reference,Stressed seasons,usual,0,2,0
+South Korea,2023-26,Reference,Stressed seasons,late,0,0,0
+South Korea,2023-26,Reference,Extra weather,early,8,12,0
+South Korea,2023-26,Reference,Extra weather,usual,0,29,4
+South Korea,2023-26,Reference,Extra weather,late,0,3,0
+South Korea,2023-26,Reference,Warm,early,13,2,0
+South Korea,2023-26,Reference,Warm,usual,1,1,0
+South Korea,2023-26,Reference,Warm,late,0,0,0
+South Korea,2023-26,Reference,Cold,early,0,0,0
+South Korea,2023-26,Reference,Cold,usual,0,1,0
+South Korea,2023-26,Reference,Cold,late,0,0,0
+South Korea,2023-26,Reference,2023,early,12,7,0
+South Korea,2023-26,Reference,2023,usual,0,2,0
+South Korea,2023-26,Reference,2023,late,0,0,0
+South Korea,2023-26,Reference,2024,early,6,2,0
+South Korea,2023-26,Reference,2024,usual,1,11,0
+South Korea,2023-26,Reference,2024,late,0,2,0
+South Korea,2023-26,Reference,2025,early,0,3,0
+South Korea,2023-26,Reference,2025,usual,0,15,3
+South Korea,2023-26,Reference,2025,late,0,1,0
+South Korea,2023-26,Reference,2026,early,2,8,0
+South Korea,2023-26,Reference,2026,usual,0,8,1
+South Korea,2023-26,Reference,2026,late,0,2,0
+South Korea,2023-26,Seasonal,All,early,25,15,0
+South Korea,2023-26,Seasonal,All,usual,3,29,9
+South Korea,2023-26,Seasonal,All,late,1,4,0
+South Korea,2023-26,Seasonal,Unusual,early,14,1,0
+South Korea,2023-26,Seasonal,Unusual,usual,0,3,0
+South Korea,2023-26,Seasonal,Unusual,late,0,0,0
+South Korea,2023-26,Seasonal,Other,early,11,14,0
+South Korea,2023-26,Seasonal,Other,usual,3,26,9
+South Korea,2023-26,Seasonal,Other,late,1,4,0
+South Korea,2023-26,Seasonal,Stressed seasons,early,19,0,0
+South Korea,2023-26,Seasonal,Stressed seasons,usual,1,1,0
+South Korea,2023-26,Seasonal,Stressed seasons,late,0,0,0
+South Korea,2023-26,Seasonal,Extra weather,early,6,14,0
+South Korea,2023-26,Seasonal,Extra weather,usual,2,22,9
+South Korea,2023-26,Seasonal,Extra weather,late,0,3,0
+South Korea,2023-26,Seasonal,Warm,early,14,1,0
+South Korea,2023-26,Seasonal,Warm,usual,0,2,0
+South Korea,2023-26,Seasonal,Warm,late,0,0,0
+South Korea,2023-26,Seasonal,Cold,early,0,0,0
+South Korea,2023-26,Seasonal,Cold,usual,0,1,0
+South Korea,2023-26,Seasonal,Cold,late,0,0,0
+South Korea,2023-26,Seasonal,2023,early,19,0,0
+South Korea,2023-26,Seasonal,2023,usual,1,1,0
+South Korea,2023-26,Seasonal,2023,late,0,0,0
+South Korea,2023-26,Seasonal,2024,early,6,2,0
+South Korea,2023-26,Seasonal,2024,usual,2,10,0
+South Korea,2023-26,Seasonal,2024,late,1,1,0
+South Korea,2023-26,Seasonal,2025,early,0,3,0
+South Korea,2023-26,Seasonal,2025,usual,0,9,9
+South Korea,2023-26,Seasonal,2025,late,0,1,0
+South Korea,2023-26,Seasonal,2026,early,0,10,0
+South Korea,2023-26,Seasonal,2026,usual,0,9,0
+South Korea,2023-26,Seasonal,2026,late,0,2,0
+South Korea,2023-26,Tuned,All,early,30,10,0
+South Korea,2023-26,Tuned,All,usual,11,26,4
+South Korea,2023-26,Tuned,All,late,3,2,0
+South Korea,2023-26,Tuned,Unusual,early,15,0,0
+South Korea,2023-26,Tuned,Unusual,usual,3,0,0
+South Korea,2023-26,Tuned,Unusual,late,0,0,0
+South Korea,2023-26,Tuned,Other,early,15,10,0
+South Korea,2023-26,Tuned,Other,usual,8,26,4
+South Korea,2023-26,Tuned,Other,late,3,2,0
+South Korea,2023-26,Tuned,Stressed seasons,early,19,0,0
+South Korea,2023-26,Tuned,Stressed seasons,usual,1,1,0
+South Korea,2023-26,Tuned,Stressed seasons,late,0,0,0
+South Korea,2023-26,Tuned,Extra weather,early,11,9,0
+South Korea,2023-26,Tuned,Extra weather,usual,9,20,4
+South Korea,2023-26,Tuned,Extra weather,late,2,1,0
+South Korea,2023-26,Tuned,Warm,early,15,0,0
+South Korea,2023-26,Tuned,Warm,usual,2,0,0
+South Korea,2023-26,Tuned,Warm,late,0,0,0
+South Korea,2023-26,Tuned,Cold,early,0,0,0
+South Korea,2023-26,Tuned,Cold,usual,1,0,0
+South Korea,2023-26,Tuned,Cold,late,0,0,0
+South Korea,2023-26,Tuned,2023,early,19,0,0
+South Korea,2023-26,Tuned,2023,usual,1,1,0
+South Korea,2023-26,Tuned,2023,late,0,0,0
+South Korea,2023-26,Tuned,2024,early,7,1,0
+South Korea,2023-26,Tuned,2024,usual,7,5,0
+South Korea,2023-26,Tuned,2024,late,1,1,0
+South Korea,2023-26,Tuned,2025,early,1,2,0
+South Korea,2023-26,Tuned,2025,usual,2,13,3
+South Korea,2023-26,Tuned,2025,late,1,0,0
+South Korea,2023-26,Tuned,2026,early,3,7,0
+South Korea,2023-26,Tuned,2026,usual,1,7,1
+South Korea,2023-26,Tuned,2026,late,1,1,0
+Switzerland,2013-23,Cautious,All,early,561,71,9
+Switzerland,2013-23,Cautious,All,usual,117,55,38
+Switzerland,2013-23,Cautious,All,late,52,45,116
+Switzerland,2013-23,Cautious,Unusual,early,257,4,2
+Switzerland,2013-23,Cautious,Unusual,usual,40,3,13
+Switzerland,2013-23,Cautious,Unusual,late,21,9,35
+Switzerland,2013-23,Cautious,Other,early,304,67,7
+Switzerland,2013-23,Cautious,Other,usual,77,52,25
+Switzerland,2013-23,Cautious,Other,late,31,36,81
+Switzerland,2013-23,Cautious,Stressed seasons,early,314,12,1
+Switzerland,2013-23,Cautious,Stressed seasons,usual,55,10,19
+Switzerland,2013-23,Cautious,Stressed seasons,late,17,19,84
+Switzerland,2013-23,Cautious,Warm,early,257,4,2
+Switzerland,2013-23,Cautious,Warm,usual,40,2,2
+Switzerland,2013-23,Cautious,Warm,late,21,7,4
+Switzerland,2013-23,Cautious,Cold,early,0,0,0
+Switzerland,2013-23,Cautious,Cold,usual,0,1,11
+Switzerland,2013-23,Cautious,Cold,late,0,2,31
+Switzerland,2013-23,Cautious,2013,early,1,4,0
+Switzerland,2013-23,Cautious,2013,usual,0,6,17
+Switzerland,2013-23,Cautious,2013,late,0,9,82
+Switzerland,2013-23,Cautious,2014,early,63,3,1
+Switzerland,2013-23,Cautious,2014,usual,7,0,0
+Switzerland,2013-23,Cautious,2014,late,3,3,0
+Switzerland,2013-23,Cautious,2015,early,43,17,0
+Switzerland,2013-23,Cautious,2015,usual,17,19,0
+Switzerland,2013-23,Cautious,2015,late,5,10,5
+Switzerland,2013-23,Cautious,2016,early,43,11,0
+Switzerland,2013-23,Cautious,2016,usual,17,10,3
+Switzerland,2013-23,Cautious,2016,late,12,6,7
+Switzerland,2013-23,Cautious,2017,early,41,1,0
+Switzerland,2013-23,Cautious,2017,usual,7,1,1
+Switzerland,2013-23,Cautious,2017,late,4,0,1
+Switzerland,2013-23,Cautious,2018,early,32,25,6
+Switzerland,2013-23,Cautious,2018,usual,0,8,16
+Switzerland,2013-23,Cautious,2018,late,0,1,18
+Switzerland,2013-23,Cautious,2019,early,73,2,0
+Switzerland,2013-23,Cautious,2019,usual,12,1,0
+Switzerland,2013-23,Cautious,2019,late,6,3,1
+Switzerland,2013-23,Cautious,2020,early,64,1,0
+Switzerland,2013-23,Cautious,2020,usual,3,1,0
+Switzerland,2013-23,Cautious,2020,late,0,2,0
+Switzerland,2013-23,Cautious,2021,early,56,4,2
+Switzerland,2013-23,Cautious,2021,usual,16,7,0
+Switzerland,2013-23,Cautious,2021,late,12,6,1
+Switzerland,2013-23,Cautious,2022,early,77,2,0
+Switzerland,2013-23,Cautious,2022,usual,13,1,1
+Switzerland,2013-23,Cautious,2022,late,0,3,1
+Switzerland,2013-23,Cautious,2023,early,68,1,0
+Switzerland,2013-23,Cautious,2023,usual,25,1,0
+Switzerland,2013-23,Cautious,2023,late,10,2,0
+Switzerland,2013-23,Extended,All,early,528,113,0
+Switzerland,2013-23,Extended,All,usual,101,98,11
+Switzerland,2013-23,Extended,All,late,34,95,84
+Switzerland,2013-23,Extended,Unusual,early,256,7,0
+Switzerland,2013-23,Extended,Unusual,usual,38,12,6
+Switzerland,2013-23,Extended,Unusual,late,18,17,30
+Switzerland,2013-23,Extended,Other,early,272,106,0
+Switzerland,2013-23,Extended,Other,usual,63,86,5
+Switzerland,2013-23,Extended,Other,late,16,78,54
+Switzerland,2013-23,Extended,Stressed seasons,early,313,14,0
+Switzerland,2013-23,Extended,Stressed seasons,usual,52,26,6
+Switzerland,2013-23,Extended,Stressed seasons,late,15,37,68
+Switzerland,2013-23,Extended,Warm,early,256,7,0
+Switzerland,2013-23,Extended,Warm,usual,38,5,1
+Switzerland,2013-23,Extended,Warm,late,18,13,1
+Switzerland,2013-23,Extended,Cold,early,0,0,0
+Switzerland,2013-23,Extended,Cold,usual,0,7,5
+Switzerland,2013-23,Extended,Cold,late,0,4,29
+Switzerland,2013-23,Extended,2013,early,1,4,0
+Switzerland,2013-23,Extended,2013,usual,0,17,6
+Switzerland,2013-23,Extended,2013,late,0,23,68
+Switzerland,2013-23,Extended,2014,early,63,4,0
+Switzerland,2013-23,Extended,2014,usual,6,1,0
+Switzerland,2013-23,Extended,2014,late,2,4,0
+Switzerland,2013-23,Extended,2015,early,33,27,0
+Switzerland,2013-23,Extended,2015,usual,8,28,0
+Switzerland,2013-23,Extended,2015,late,1,18,1
+Switzerland,2013-23,Extended,2016,early,36,18,0
+Switzerland,2013-23,Extended,2016,usual,14,14,2
+Switzerland,2013-23,Extended,2016,late,8,15,2
+Switzerland,2013-23,Extended,2017,early,41,1,0
+Switzerland,2013-23,Extended,2017,usual,7,2,0
+Switzerland,2013-23,Extended,2017,late,3,2,0
+Switzerland,2013-23,Extended,2018,early,27,36,0
+Switzerland,2013-23,Extended,2018,usual,0,21,3
+Switzerland,2013-23,Extended,2018,late,0,7,12
+Switzerland,2013-23,Extended,2019,early,70,5,0
+Switzerland,2013-23,Extended,2019,usual,12,1,0
+Switzerland,2013-23,Extended,2019,late,5,4,1
+Switzerland,2013-23,Extended,2020,early,63,2,0
+Switzerland,2013-23,Extended,2020,usual,3,1,0
+Switzerland,2013-23,Extended,2020,late,0,2,0
+Switzerland,2013-23,Extended,2021,early,49,13,0
+Switzerland,2013-23,Extended,2021,usual,15,8,0
+Switzerland,2013-23,Extended,2021,late,5,14,0
+Switzerland,2013-23,Extended,2022,early,77,2,0
+Switzerland,2013-23,Extended,2022,usual,12,3,0
+Switzerland,2013-23,Extended,2022,late,0,4,0
+Switzerland,2013-23,Extended,2023,early,68,1,0
+Switzerland,2013-23,Extended,2023,usual,24,2,0
+Switzerland,2013-23,Extended,2023,late,10,2,0
+Switzerland,2013-23,Mixed,All,early,578,61,2
+Switzerland,2013-23,Mixed,All,usual,141,55,14
+Switzerland,2013-23,Mixed,All,late,83,50,80
+Switzerland,2013-23,Mixed,Unusual,early,262,1,0
+Switzerland,2013-23,Mixed,Unusual,usual,40,8,8
+Switzerland,2013-23,Mixed,Unusual,late,31,8,26
+Switzerland,2013-23,Mixed,Other,early,316,60,2
+Switzerland,2013-23,Mixed,Other,usual,101,47,6
+Switzerland,2013-23,Mixed,Other,late,52,42,54
+Switzerland,2013-23,Mixed,Stressed seasons,early,321,5,1
+Switzerland,2013-23,Mixed,Stressed seasons,usual,64,12,8
+Switzerland,2013-23,Mixed,Stressed seasons,late,30,26,64
+Switzerland,2013-23,Mixed,Warm,early,262,1,0
+Switzerland,2013-23,Mixed,Warm,usual,39,4,1
+Switzerland,2013-23,Mixed,Warm,late,30,1,1
+Switzerland,2013-23,Mixed,Cold,early,0,0,0
+Switzerland,2013-23,Mixed,Cold,usual,1,4,7
+Switzerland,2013-23,Mixed,Cold,late,1,7,25
+Switzerland,2013-23,Mixed,2013,early,0,5,0
+Switzerland,2013-23,Mixed,2013,usual,3,12,8
+Switzerland,2013-23,Mixed,2013,late,1,26,64
+Switzerland,2013-23,Mixed,2014,early,67,0,0
+Switzerland,2013-23,Mixed,2014,usual,7,0,0
+Switzerland,2013-23,Mixed,2014,late,6,0,0
+Switzerland,2013-23,Mixed,2015,early,48,12,0
+Switzerland,2013-23,Mixed,2015,usual,30,6,0
+Switzerland,2013-23,Mixed,2015,late,13,5,2
+Switzerland,2013-23,Mixed,2016,early,40,14,0
+Switzerland,2013-23,Mixed,2016,usual,15,13,2
+Switzerland,2013-23,Mixed,2016,late,14,10,1
+Switzerland,2013-23,Mixed,2017,early,42,0,0
+Switzerland,2013-23,Mixed,2017,usual,9,0,0
+Switzerland,2013-23,Mixed,2017,late,5,0,0
+Switzerland,2013-23,Mixed,2018,early,35,27,1
+Switzerland,2013-23,Mixed,2018,usual,1,19,4
+Switzerland,2013-23,Mixed,2018,late,0,6,13
+Switzerland,2013-23,Mixed,2019,early,75,0,0
+Switzerland,2013-23,Mixed,2019,usual,12,1,0
+Switzerland,2013-23,Mixed,2019,late,10,0,0
+Switzerland,2013-23,Mixed,2020,early,64,0,1
+Switzerland,2013-23,Mixed,2020,usual,4,0,0
+Switzerland,2013-23,Mixed,2020,late,2,0,0
+Switzerland,2013-23,Mixed,2021,early,59,3,0
+Switzerland,2013-23,Mixed,2021,usual,19,4,0
+Switzerland,2013-23,Mixed,2021,late,16,3,0
+Switzerland,2013-23,Mixed,2022,early,79,0,0
+Switzerland,2013-23,Mixed,2022,usual,15,0,0
+Switzerland,2013-23,Mixed,2022,late,4,0,0
+Switzerland,2013-23,Mixed,2023,early,69,0,0
+Switzerland,2013-23,Mixed,2023,usual,26,0,0
+Switzerland,2013-23,Mixed,2023,late,12,0,0
+Switzerland,2013-23,Moderated,All,early,550,89,2
+Switzerland,2013-23,Moderated,All,usual,107,80,23
+Switzerland,2013-23,Moderated,All,late,42,69,102
+Switzerland,2013-23,Moderated,Unusual,early,256,7,0
+Switzerland,2013-23,Moderated,Unusual,usual,39,6,11
+Switzerland,2013-23,Moderated,Unusual,late,20,12,33
+Switzerland,2013-23,Moderated,Other,early,294,82,2
+Switzerland,2013-23,Moderated,Other,usual,68,74,12
+Switzerland,2013-23,Moderated,Other,late,22,57,69
+Switzerland,2013-23,Moderated,Stressed seasons,early,313,14,0
+Switzerland,2013-23,Moderated,Stressed seasons,usual,54,15,15
+Switzerland,2013-23,Moderated,Stressed seasons,late,15,24,81
+Switzerland,2013-23,Moderated,Warm,early,256,7,0
+Switzerland,2013-23,Moderated,Warm,usual,39,4,1
+Switzerland,2013-23,Moderated,Warm,late,20,10,2
+Switzerland,2013-23,Moderated,Cold,early,0,0,0
+Switzerland,2013-23,Moderated,Cold,usual,0,2,10
+Switzerland,2013-23,Moderated,Cold,late,0,2,31
+Switzerland,2013-23,Moderated,2013,early,1,4,0
+Switzerland,2013-23,Moderated,2013,usual,0,9,14
+Switzerland,2013-23,Moderated,2013,late,0,10,81
+Switzerland,2013-23,Moderated,2014,early,63,4,0
+Switzerland,2013-23,Moderated,2014,usual,7,0,0
+Switzerland,2013-23,Moderated,2014,late,2,4,0
+Switzerland,2013-23,Moderated,2015,early,38,22,0
+Switzerland,2013-23,Moderated,2015,usual,12,24,0
+Switzerland,2013-23,Moderated,2015,late,1,17,2
+Switzerland,2013-23,Moderated,2016,early,42,12,0
+Switzerland,2013-23,Moderated,2016,usual,14,13,3
+Switzerland,2013-23,Moderated,2016,late,10,12,3
+Switzerland,2013-23,Moderated,2017,early,41,1,0
+Switzerland,2013-23,Moderated,2017,usual,7,2,0
+Switzerland,2013-23,Moderated,2017,late,3,2,0
+Switzerland,2013-23,Moderated,2018,early,32,29,2
+Switzerland,2013-23,Moderated,2018,usual,0,19,5
+Switzerland,2013-23,Moderated,2018,late,0,4,15
+Switzerland,2013-23,Moderated,2019,early,72,3,0
+Switzerland,2013-23,Moderated,2019,usual,12,1,0
+Switzerland,2013-23,Moderated,2019,late,6,3,1
+Switzerland,2013-23,Moderated,2020,early,63,2,0
+Switzerland,2013-23,Moderated,2020,usual,3,1,0
+Switzerland,2013-23,Moderated,2020,late,0,2,0
+Switzerland,2013-23,Moderated,2021,early,53,9,0
+Switzerland,2013-23,Moderated,2021,usual,15,8,0
+Switzerland,2013-23,Moderated,2021,late,10,9,0
+Switzerland,2013-23,Moderated,2022,early,77,2,0
+Switzerland,2013-23,Moderated,2022,usual,13,1,1
+Switzerland,2013-23,Moderated,2022,late,0,4,0
+Switzerland,2013-23,Moderated,2023,early,68,1,0
+Switzerland,2013-23,Moderated,2023,usual,24,2,0
+Switzerland,2013-23,Moderated,2023,late,10,2,0
+Switzerland,2013-23,Reference,All,early,528,113,0
+Switzerland,2013-23,Reference,All,usual,101,98,11
+Switzerland,2013-23,Reference,All,late,34,95,84
+Switzerland,2013-23,Reference,Unusual,early,256,7,0
+Switzerland,2013-23,Reference,Unusual,usual,38,12,6
+Switzerland,2013-23,Reference,Unusual,late,18,17,30
+Switzerland,2013-23,Reference,Other,early,272,106,0
+Switzerland,2013-23,Reference,Other,usual,63,86,5
+Switzerland,2013-23,Reference,Other,late,16,78,54
+Switzerland,2013-23,Reference,Stressed seasons,early,313,14,0
+Switzerland,2013-23,Reference,Stressed seasons,usual,52,26,6
+Switzerland,2013-23,Reference,Stressed seasons,late,15,37,68
+Switzerland,2013-23,Reference,Warm,early,256,7,0
+Switzerland,2013-23,Reference,Warm,usual,38,5,1
+Switzerland,2013-23,Reference,Warm,late,18,13,1
+Switzerland,2013-23,Reference,Cold,early,0,0,0
+Switzerland,2013-23,Reference,Cold,usual,0,7,5
+Switzerland,2013-23,Reference,Cold,late,0,4,29
+Switzerland,2013-23,Reference,2013,early,1,4,0
+Switzerland,2013-23,Reference,2013,usual,0,17,6
+Switzerland,2013-23,Reference,2013,late,0,23,68
+Switzerland,2013-23,Reference,2014,early,63,4,0
+Switzerland,2013-23,Reference,2014,usual,6,1,0
+Switzerland,2013-23,Reference,2014,late,2,4,0
+Switzerland,2013-23,Reference,2015,early,33,27,0
+Switzerland,2013-23,Reference,2015,usual,8,28,0
+Switzerland,2013-23,Reference,2015,late,1,18,1
+Switzerland,2013-23,Reference,2016,early,36,18,0
+Switzerland,2013-23,Reference,2016,usual,14,14,2
+Switzerland,2013-23,Reference,2016,late,8,15,2
+Switzerland,2013-23,Reference,2017,early,41,1,0
+Switzerland,2013-23,Reference,2017,usual,7,2,0
+Switzerland,2013-23,Reference,2017,late,3,2,0
+Switzerland,2013-23,Reference,2018,early,27,36,0
+Switzerland,2013-23,Reference,2018,usual,0,21,3
+Switzerland,2013-23,Reference,2018,late,0,7,12
+Switzerland,2013-23,Reference,2019,early,70,5,0
+Switzerland,2013-23,Reference,2019,usual,12,1,0
+Switzerland,2013-23,Reference,2019,late,5,4,1
+Switzerland,2013-23,Reference,2020,early,63,2,0
+Switzerland,2013-23,Reference,2020,usual,3,1,0
+Switzerland,2013-23,Reference,2020,late,0,2,0
+Switzerland,2013-23,Reference,2021,early,49,13,0
+Switzerland,2013-23,Reference,2021,usual,15,8,0
+Switzerland,2013-23,Reference,2021,late,5,14,0
+Switzerland,2013-23,Reference,2022,early,77,2,0
+Switzerland,2013-23,Reference,2022,usual,12,3,0
+Switzerland,2013-23,Reference,2022,late,0,4,0
+Switzerland,2013-23,Reference,2023,early,68,1,0
+Switzerland,2013-23,Reference,2023,usual,24,2,0
+Switzerland,2013-23,Reference,2023,late,10,2,0
+Switzerland,2013-23,Seasonal,All,early,550,89,2
+Switzerland,2013-23,Seasonal,All,usual,106,83,21
+Switzerland,2013-23,Seasonal,All,late,40,74,99
+Switzerland,2013-23,Seasonal,Unusual,early,256,7,0
+Switzerland,2013-23,Seasonal,Unusual,usual,38,7,11
+Switzerland,2013-23,Seasonal,Unusual,late,18,14,33
+Switzerland,2013-23,Seasonal,Other,early,294,82,2
+Switzerland,2013-23,Seasonal,Other,usual,68,76,10
+Switzerland,2013-23,Seasonal,Other,late,22,60,66
+Switzerland,2013-23,Seasonal,Stressed seasons,early,313,14,0
+Switzerland,2013-23,Seasonal,Stressed seasons,usual,53,17,14
+Switzerland,2013-23,Seasonal,Stressed seasons,late,15,26,79
+Switzerland,2013-23,Seasonal,Warm,early,256,7,0
+Switzerland,2013-23,Seasonal,Warm,usual,38,5,1
+Switzerland,2013-23,Seasonal,Warm,late,18,12,2
+Switzerland,2013-23,Seasonal,Cold,early,0,0,0
+Switzerland,2013-23,Seasonal,Cold,usual,0,2,10
+Switzerland,2013-23,Seasonal,Cold,late,0,2,31
+Switzerland,2013-23,Seasonal,2013,early,1,4,0
+Switzerland,2013-23,Seasonal,2013,usual,0,9,14
+Switzerland,2013-23,Seasonal,2013,late,0,12,79
+Switzerland,2013-23,Seasonal,2014,early,63,4,0
+Switzerland,2013-23,Seasonal,2014,usual,7,0,0
+Switzerland,2013-23,Seasonal,2014,late,2,4,0
+Switzerland,2013-23,Seasonal,2015,early,38,22,0
+Switzerland,2013-23,Seasonal,2015,usual,12,24,0
+Switzerland,2013-23,Seasonal,2015,late,1,17,2
+Switzerland,2013-23,Seasonal,2016,early,42,12,0
+Switzerland,2013-23,Seasonal,2016,usual,14,13,3
+Switzerland,2013-23,Seasonal,2016,late,9,13,3
+Switzerland,2013-23,Seasonal,2017,early,41,1,0
+Switzerland,2013-23,Seasonal,2017,usual,7,2,0
+Switzerland,2013-23,Seasonal,2017,late,3,2,0
+Switzerland,2013-23,Seasonal,2018,early,32,29,2
+Switzerland,2013-23,Seasonal,2018,usual,0,20,4
+Switzerland,2013-23,Seasonal,2018,late,0,5,14
+Switzerland,2013-23,Seasonal,2019,early,72,3,0
+Switzerland,2013-23,Seasonal,2019,usual,12,1,0
+Switzerland,2013-23,Seasonal,2019,late,5,4,1
+Switzerland,2013-23,Seasonal,2020,early,63,2,0
+Switzerland,2013-23,Seasonal,2020,usual,3,1,0
+Switzerland,2013-23,Seasonal,2020,late,0,2,0
+Switzerland,2013-23,Seasonal,2021,early,53,9,0
+Switzerland,2013-23,Seasonal,2021,usual,15,8,0
+Switzerland,2013-23,Seasonal,2021,late,10,9,0
+Switzerland,2013-23,Seasonal,2022,early,77,2,0
+Switzerland,2013-23,Seasonal,2022,usual,12,3,0
+Switzerland,2013-23,Seasonal,2022,late,0,4,0
+Switzerland,2013-23,Seasonal,2023,early,68,1,0
+Switzerland,2013-23,Seasonal,2023,usual,24,2,0
+Switzerland,2013-23,Seasonal,2023,late,10,2,0
+Switzerland,2013-23,Tuned,All,early,561,71,9
+Switzerland,2013-23,Tuned,All,usual,117,55,38
+Switzerland,2013-23,Tuned,All,late,52,45,116
+Switzerland,2013-23,Tuned,Unusual,early,257,4,2
+Switzerland,2013-23,Tuned,Unusual,usual,40,3,13
+Switzerland,2013-23,Tuned,Unusual,late,21,9,35
+Switzerland,2013-23,Tuned,Other,early,304,67,7
+Switzerland,2013-23,Tuned,Other,usual,77,52,25
+Switzerland,2013-23,Tuned,Other,late,31,36,81
+Switzerland,2013-23,Tuned,Stressed seasons,early,314,12,1
+Switzerland,2013-23,Tuned,Stressed seasons,usual,55,10,19
+Switzerland,2013-23,Tuned,Stressed seasons,late,17,19,84
+Switzerland,2013-23,Tuned,Warm,early,257,4,2
+Switzerland,2013-23,Tuned,Warm,usual,40,2,2
+Switzerland,2013-23,Tuned,Warm,late,21,7,4
+Switzerland,2013-23,Tuned,Cold,early,0,0,0
+Switzerland,2013-23,Tuned,Cold,usual,0,1,11
+Switzerland,2013-23,Tuned,Cold,late,0,2,31
+Switzerland,2013-23,Tuned,2013,early,1,4,0
+Switzerland,2013-23,Tuned,2013,usual,0,6,17
+Switzerland,2013-23,Tuned,2013,late,0,9,82
+Switzerland,2013-23,Tuned,2014,early,63,3,1
+Switzerland,2013-23,Tuned,2014,usual,7,0,0
+Switzerland,2013-23,Tuned,2014,late,3,3,0
+Switzerland,2013-23,Tuned,2015,early,43,17,0
+Switzerland,2013-23,Tuned,2015,usual,17,19,0
+Switzerland,2013-23,Tuned,2015,late,5,10,5
+Switzerland,2013-23,Tuned,2016,early,43,11,0
+Switzerland,2013-23,Tuned,2016,usual,17,10,3
+Switzerland,2013-23,Tuned,2016,late,12,6,7
+Switzerland,2013-23,Tuned,2017,early,41,1,0
+Switzerland,2013-23,Tuned,2017,usual,7,1,1
+Switzerland,2013-23,Tuned,2017,late,4,0,1
+Switzerland,2013-23,Tuned,2018,early,32,25,6
+Switzerland,2013-23,Tuned,2018,usual,0,8,16
+Switzerland,2013-23,Tuned,2018,late,0,1,18
+Switzerland,2013-23,Tuned,2019,early,73,2,0
+Switzerland,2013-23,Tuned,2019,usual,12,1,0
+Switzerland,2013-23,Tuned,2019,late,6,3,1
+Switzerland,2013-23,Tuned,2020,early,64,1,0
+Switzerland,2013-23,Tuned,2020,usual,3,1,0
+Switzerland,2013-23,Tuned,2020,late,0,2,0
+Switzerland,2013-23,Tuned,2021,early,56,4,2
+Switzerland,2013-23,Tuned,2021,usual,16,7,0
+Switzerland,2013-23,Tuned,2021,late,12,6,1
+Switzerland,2013-23,Tuned,2022,early,77,2,0
+Switzerland,2013-23,Tuned,2022,usual,13,1,1
+Switzerland,2013-23,Tuned,2022,late,0,3,1
+Switzerland,2013-23,Tuned,2023,early,68,1,0
+Switzerland,2013-23,Tuned,2023,usual,25,1,0
+Switzerland,2013-23,Tuned,2023,late,10,2,0
+Switzerland,2024-25,Cautious,All,early,80,1,0
+Switzerland,2024-25,Cautious,All,usual,7,3,1
+Switzerland,2024-25,Cautious,All,late,1,3,2
+Switzerland,2024-25,Cautious,Unusual,early,45,1,0
+Switzerland,2024-25,Cautious,Unusual,usual,3,0,0
+Switzerland,2024-25,Cautious,Unusual,late,1,2,1
+Switzerland,2024-25,Cautious,Other,early,35,0,0
+Switzerland,2024-25,Cautious,Other,usual,4,3,1
+Switzerland,2024-25,Cautious,Other,late,0,1,1
+Switzerland,2024-25,Cautious,Stressed seasons,early,80,1,0
+Switzerland,2024-25,Cautious,Stressed seasons,usual,7,3,1
+Switzerland,2024-25,Cautious,Stressed seasons,late,1,3,2
+Switzerland,2024-25,Cautious,Warm,early,45,1,0
+Switzerland,2024-25,Cautious,Warm,usual,3,0,0
+Switzerland,2024-25,Cautious,Warm,late,1,2,1
+Switzerland,2024-25,Cautious,2024,early,28,1,0
+Switzerland,2024-25,Cautious,2024,usual,3,0,0
+Switzerland,2024-25,Cautious,2024,late,1,2,1
+Switzerland,2024-25,Cautious,2025,early,52,0,0
+Switzerland,2024-25,Cautious,2025,usual,4,3,1
+Switzerland,2024-25,Cautious,2025,late,0,1,1
+Switzerland,2024-25,Extended,All,early,79,2,0
+Switzerland,2024-25,Extended,All,usual,5,6,0
+Switzerland,2024-25,Extended,All,late,1,5,0
+Switzerland,2024-25,Extended,Unusual,early,44,2,0
+Switzerland,2024-25,Extended,Unusual,usual,1,2,0
+Switzerland,2024-25,Extended,Unusual,late,1,3,0
+Switzerland,2024-25,Extended,Other,early,35,0,0
+Switzerland,2024-25,Extended,Other,usual,4,4,0
+Switzerland,2024-25,Extended,Other,late,0,2,0
+Switzerland,2024-25,Extended,Stressed seasons,early,79,2,0
+Switzerland,2024-25,Extended,Stressed seasons,usual,5,6,0
+Switzerland,2024-25,Extended,Stressed seasons,late,1,5,0
+Switzerland,2024-25,Extended,Warm,early,44,2,0
+Switzerland,2024-25,Extended,Warm,usual,1,2,0
+Switzerland,2024-25,Extended,Warm,late,1,3,0
+Switzerland,2024-25,Extended,2024,early,27,2,0
+Switzerland,2024-25,Extended,2024,usual,1,2,0
+Switzerland,2024-25,Extended,2024,late,1,3,0
+Switzerland,2024-25,Extended,2025,early,52,0,0
+Switzerland,2024-25,Extended,2025,usual,4,4,0
+Switzerland,2024-25,Extended,2025,late,0,2,0
+Switzerland,2024-25,Mixed,All,early,81,0,0
+Switzerland,2024-25,Mixed,All,usual,7,4,0
+Switzerland,2024-25,Mixed,All,late,3,1,2
+Switzerland,2024-25,Mixed,Unusual,early,46,0,0
+Switzerland,2024-25,Mixed,Unusual,usual,2,1,0
+Switzerland,2024-25,Mixed,Unusual,late,2,1,1
+Switzerland,2024-25,Mixed,Other,early,35,0,0
+Switzerland,2024-25,Mixed,Other,usual,5,3,0
+Switzerland,2024-25,Mixed,Other,late,1,0,1
+Switzerland,2024-25,Mixed,Stressed seasons,early,81,0,0
+Switzerland,2024-25,Mixed,Stressed seasons,usual,7,4,0
+Switzerland,2024-25,Mixed,Stressed seasons,late,3,1,2
+Switzerland,2024-25,Mixed,Warm,early,46,0,0
+Switzerland,2024-25,Mixed,Warm,usual,2,1,0
+Switzerland,2024-25,Mixed,Warm,late,2,1,1
+Switzerland,2024-25,Mixed,2024,early,29,0,0
+Switzerland,2024-25,Mixed,2024,usual,2,1,0
+Switzerland,2024-25,Mixed,2024,late,2,1,1
+Switzerland,2024-25,Mixed,2025,early,52,0,0
+Switzerland,2024-25,Mixed,2025,usual,5,3,0
+Switzerland,2024-25,Mixed,2025,late,1,0,1
+Switzerland,2024-25,Moderated,All,early,79,2,0
+Switzerland,2024-25,Moderated,All,usual,6,5,0
+Switzerland,2024-25,Moderated,All,late,1,5,0
+Switzerland,2024-25,Moderated,Unusual,early,44,2,0
+Switzerland,2024-25,Moderated,Unusual,usual,2,1,0
+Switzerland,2024-25,Moderated,Unusual,late,1,3,0
+Switzerland,2024-25,Moderated,Other,early,35,0,0
+Switzerland,2024-25,Moderated,Other,usual,4,4,0
+Switzerland,2024-25,Moderated,Other,late,0,2,0
+Switzerland,2024-25,Moderated,Stressed seasons,early,79,2,0
+Switzerland,2024-25,Moderated,Stressed seasons,usual,6,5,0
+Switzerland,2024-25,Moderated,Stressed seasons,late,1,5,0
+Switzerland,2024-25,Moderated,Warm,early,44,2,0
+Switzerland,2024-25,Moderated,Warm,usual,2,1,0
+Switzerland,2024-25,Moderated,Warm,late,1,3,0
+Switzerland,2024-25,Moderated,2024,early,27,2,0
+Switzerland,2024-25,Moderated,2024,usual,2,1,0
+Switzerland,2024-25,Moderated,2024,late,1,3,0
+Switzerland,2024-25,Moderated,2025,early,52,0,0
+Switzerland,2024-25,Moderated,2025,usual,4,4,0
+Switzerland,2024-25,Moderated,2025,late,0,2,0
+Switzerland,2024-25,Reference,All,early,79,2,0
+Switzerland,2024-25,Reference,All,usual,5,6,0
+Switzerland,2024-25,Reference,All,late,1,5,0
+Switzerland,2024-25,Reference,Unusual,early,44,2,0
+Switzerland,2024-25,Reference,Unusual,usual,1,2,0
+Switzerland,2024-25,Reference,Unusual,late,1,3,0
+Switzerland,2024-25,Reference,Other,early,35,0,0
+Switzerland,2024-25,Reference,Other,usual,4,4,0
+Switzerland,2024-25,Reference,Other,late,0,2,0
+Switzerland,2024-25,Reference,Stressed seasons,early,79,2,0
+Switzerland,2024-25,Reference,Stressed seasons,usual,5,6,0
+Switzerland,2024-25,Reference,Stressed seasons,late,1,5,0
+Switzerland,2024-25,Reference,Warm,early,44,2,0
+Switzerland,2024-25,Reference,Warm,usual,1,2,0
+Switzerland,2024-25,Reference,Warm,late,1,3,0
+Switzerland,2024-25,Reference,2024,early,27,2,0
+Switzerland,2024-25,Reference,2024,usual,1,2,0
+Switzerland,2024-25,Reference,2024,late,1,3,0
+Switzerland,2024-25,Reference,2025,early,52,0,0
+Switzerland,2024-25,Reference,2025,usual,4,4,0
+Switzerland,2024-25,Reference,2025,late,0,2,0
+Switzerland,2024-25,Seasonal,All,early,79,2,0
+Switzerland,2024-25,Seasonal,All,usual,5,6,0
+Switzerland,2024-25,Seasonal,All,late,1,5,0
+Switzerland,2024-25,Seasonal,Unusual,early,44,2,0
+Switzerland,2024-25,Seasonal,Unusual,usual,1,2,0
+Switzerland,2024-25,Seasonal,Unusual,late,1,3,0
+Switzerland,2024-25,Seasonal,Other,early,35,0,0
+Switzerland,2024-25,Seasonal,Other,usual,4,4,0
+Switzerland,2024-25,Seasonal,Other,late,0,2,0
+Switzerland,2024-25,Seasonal,Stressed seasons,early,79,2,0
+Switzerland,2024-25,Seasonal,Stressed seasons,usual,5,6,0
+Switzerland,2024-25,Seasonal,Stressed seasons,late,1,5,0
+Switzerland,2024-25,Seasonal,Warm,early,44,2,0
+Switzerland,2024-25,Seasonal,Warm,usual,1,2,0
+Switzerland,2024-25,Seasonal,Warm,late,1,3,0
+Switzerland,2024-25,Seasonal,2024,early,27,2,0
+Switzerland,2024-25,Seasonal,2024,usual,1,2,0
+Switzerland,2024-25,Seasonal,2024,late,1,3,0
+Switzerland,2024-25,Seasonal,2025,early,52,0,0
+Switzerland,2024-25,Seasonal,2025,usual,4,4,0
+Switzerland,2024-25,Seasonal,2025,late,0,2,0
+Switzerland,2024-25,Tuned,All,early,80,1,0
+Switzerland,2024-25,Tuned,All,usual,7,3,1
+Switzerland,2024-25,Tuned,All,late,1,3,2
+Switzerland,2024-25,Tuned,Unusual,early,45,1,0
+Switzerland,2024-25,Tuned,Unusual,usual,3,0,0
+Switzerland,2024-25,Tuned,Unusual,late,1,2,1
+Switzerland,2024-25,Tuned,Other,early,35,0,0
+Switzerland,2024-25,Tuned,Other,usual,4,3,1
+Switzerland,2024-25,Tuned,Other,late,0,1,1
+Switzerland,2024-25,Tuned,Stressed seasons,early,80,1,0
+Switzerland,2024-25,Tuned,Stressed seasons,usual,7,3,1
+Switzerland,2024-25,Tuned,Stressed seasons,late,1,3,2
+Switzerland,2024-25,Tuned,Warm,early,45,1,0
+Switzerland,2024-25,Tuned,Warm,usual,3,0,0
+Switzerland,2024-25,Tuned,Warm,late,1,2,1
+Switzerland,2024-25,Tuned,2024,early,28,1,0
+Switzerland,2024-25,Tuned,2024,usual,3,0,0
+Switzerland,2024-25,Tuned,2024,late,1,2,1
+Switzerland,2024-25,Tuned,2025,early,52,0,0
+Switzerland,2024-25,Tuned,2025,usual,4,3,1
+Switzerland,2024-25,Tuned,2025,late,0,1,1

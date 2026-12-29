@@ -1,0 +1,165 @@
+location,lat,lon,alt,station,km
+Switzerland/Enges,47.056436,7.012192,820,ENS,0.0
+Switzerland/Fiesch,46.400261,8.127792,1100,FIS,0.0
+Switzerland/Liddes,45.988267,7.180528,1350,LID,0.0
+Switzerland/Les Ponts-de-Martel,47.002858,6.728592,1120,LPM,0.0
+Switzerland/Orvin,47.157753,7.214464,700,ORV,0.0
+Switzerland/Posieux,46.761672,7.098294,680,POS,0.0
+Switzerland/Schiers,46.965036,9.685814,800,SCR,0.0
+Switzerland/Seewis Dorf,46.965358,9.632064,960,GRU,2.344919567354087
+Switzerland/Trient,46.048003,6.993797,1300,TRT,0.0
+Switzerland/Vallorbe,46.712292,6.379286,850,VOR,0.0
+Switzerland/Zofingen,47.291794,7.941003,440,ZON,0.0
+Switzerland/Biel,47.151194,7.254139,490,BNN,0.0
+Switzerland/Flawil,47.415283,9.182167,630,FWI,0.0
+Switzerland/Liestal,47.481403,7.730519,350,LIT,0.0
+Switzerland/Murg,47.108222,9.217372,500,MUG,0.0
+Switzerland/Rafz,47.620414,8.542733,515,RAF,0.0
+Switzerland/Seon,47.338319,8.153353,550,SEO,0.0
+Switzerland/Versoix,46.290431,6.137128,440,VES,0.0
+"Switzerland/Wattwil, SG",47.289853,9.104422,625,WAT,0.0
+Switzerland/Wiliberg,47.279603,8.027331,650,WIB,1.2175451337941192
+Switzerland/Zürich-Albisgütli,47.350869,8.510678,530,ZAL,0.0
+Switzerland/Andeer,46.600961,9.422614,985,ANR,0.0
+Switzerland/Orbe / Bochuz,46.722633,6.536061,485,OBO,0.0
+Switzerland/Simplon-Dorf,46.195022,8.056794,1475,SID,0.0
+Switzerland/Cartigny,46.177483,6.014089,400,CAR,0.0
+Switzerland/Couvet,46.9213,6.637761,750,COE,0.0
+Switzerland/Sarnen,46.894217,8.252236,500,SNN,0.0
+"Switzerland/Wald, ZH",47.277122,8.916314,620,WAL,0.0
+Switzerland/L'Abergement,46.756178,6.490211,660,ABT,0.0
+Switzerland/Aurigeno,46.236078,8.725292,350,AUR,0.0
+Switzerland/Brusio-Piazzo,46.265447,10.115375,850,BPI,0.0
+Switzerland/Disentis,46.699461,8.850803,1200,DST,0.0
+Switzerland/Escholzmatt,46.898653,7.932344,910,EHT,0.0
+Switzerland/Elm,46.921942,9.172731,1000,ELP,0.0
+Switzerland/Gadmen,46.736853,8.351842,1205,GAM,0.0
+Switzerland/Gryon,46.274817,7.065661,1100,GON,0.0
+Switzerland/Le Locle,47.047992,6.754314,1020,LOL,0.0
+Switzerland/Meiringen I,46.75275,8.137867,900,MEG,0.0
+Switzerland/Möhlin,47.561983,7.850547,305,MOI,0.0
+Switzerland/Sargans II,47.050589,9.439256,480,SGS,0.0
+Switzerland/Thusis,46.709511,9.44165,700,TUS,0.0
+Switzerland/Vals,46.622889,9.182461,1250,VAS,0.0
+Switzerland/Vergeletto,46.225417,8.605172,1100,VEG,0.0
+Switzerland/La Valsainte,46.648728,7.182475,1050,VSA,0.0
+Switzerland/Wädenswil,47.223239,8.679778,480,WAD,0.0
+Switzerland/Zürich-MeteoSchweiz,47.378142,8.565853,555,ZHP,0.0
+Switzerland/Bauma,47.364822,8.881672,640,BUA,0.0
+Switzerland/Les Plans-sur-Bex,46.256639,7.092033,1100,PLB,0.0
+Switzerland/Prato-Sornico,46.394025,8.655608,750,PSO,0.0
+Switzerland/Entlebuch,46.987397,8.068953,765,ENB,0.0
+Switzerland/Zweisimmen,46.555264,7.373433,965,ZWS,0.0
+Switzerland/Longirod,46.498772,6.26595,900,LOG,0.0
+Switzerland/Merishausen,47.763636,8.612414,540,MEH,0.0
+Switzerland/Sihlbrugg,47.219356,8.5767,480,SIG,0.0
+Switzerland/Chur,46.868244,9.5419,640,CHR,0.0
+Switzerland/Oeschberg,47.126578,7.613264,485,OES,0.0
+Switzerland/Grossdietwil,47.166089,7.887067,610,GDW,0.0
+Switzerland/Moutier,47.279386,7.385775,530,MTI,0.0
+Switzerland/Davos-Dorf,46.808986,9.836586,1560,DAD,0.0
+Switzerland/Adelboden,46.492022,7.561067,1350,ADB,0.0
+Switzerland/Changins,46.395917,6.229419,435,CHI,0.0
+Switzerland/Basel-Binningen,47.548594,7.582372,315,BAB,0.0
+Switzerland/Cevio-Cavergno,46.315447,8.598925,430,CEC,0.0
+Switzerland/Horgen,47.265269,8.582169,450,HOR,0.0
+Switzerland/Locarno,46.169278,8.798214,200,LCN,0.0
+Switzerland/Moudon,46.646331,6.777689,600,MDN,0.0
+Switzerland/Winterthur,47.474228,8.795444,580,WTH,0.0
+Switzerland/Zürich-Witikon,47.3591,8.590272,620,ZWI,0.0
+Switzerland/Les Diablerets,46.355131,7.118014,1100,DIL,0.0
+Switzerland/Leysin,46.340108,7.009622,1250,LEY,0.0
+Switzerland/Cernier,47.098392,6.986644,900,CER,0.0
+Switzerland/Herzogenbuchsee,47.18465,7.702511,450,HZB,0.0
+Switzerland/Appenzell,47.331994,9.415403,775,APL,0.0
+Switzerland/Bondo GR,46.337594,9.555908,825,BOD,0.0
+Switzerland/Domat / Ems,46.834311,9.457442,580,DOM,0.0
+Switzerland/Fanas,46.983531,9.660289,910,FAN,0.0
+Switzerland/Grüsch,46.983786,9.64715,650,GRU,0.0
+Switzerland/Jenaz,46.928553,9.710558,800,JEN,0.0
+Switzerland/Laufenburg,47.561031,8.063136,330,LBU,0.0
+Switzerland/Linthal,46.915883,8.993658,695,LIN,0.0
+Switzerland/Näfels,47.092389,9.071936,440,NAF,0.0
+Switzerland/Schönenwerd,47.365283,7.999019,450,SCW,0.0
+Switzerland/Sent,46.815436,10.335078,1440,SEN,0.0
+Switzerland/St. Luc,46.222336,7.594153,1650,SLU,0.0
+Switzerland/Stampa,46.34585,9.595214,1000,SPP,0.0
+Switzerland/Villnachern,47.470556,8.154928,415,VIL,0.0
+Switzerland/Wynau,47.256317,7.808556,450,WYA,0.0
+Switzerland/Diessenhofen,47.690281,8.744,410,DIH,0.0
+Switzerland/Edlibach,47.179358,8.573208,750,EDB,0.0
+Switzerland/Zizers,46.931325,9.566175,600,ZIZ,0.0
+Switzerland/Eschen-Boja,47.218989,9.520044,580,EBO,0.0
+Switzerland/Neuhausen,47.681939,8.615533,435,NHA,0.0
+Switzerland/Döttingen,47.568867,8.249947,350,DOT,0.0
+Switzerland/Einsiedeln,47.131972,8.748844,910,EIS,0.0
+Switzerland/Heiden,47.442925,9.533178,800,HED,0.0
+Switzerland/Luzern,47.062769,8.342442,580,LZE,0.0
+"Switzerland/Muri, AG",47.265317,8.332283,550,MRI,0.0
+Switzerland/Oberehrendingen,47.481914,8.332208,490,OHD,1.038374097958606
+Switzerland/Vira / Gambarogno,46.143428,8.841697,210,VIR,0.0
+Switzerland/Altdorf,46.872614,8.658569,470,ALD,0.0
+Switzerland/Leytron,46.18625,7.21845,480,LET,0.0
+Switzerland/Martina,46.884997,10.464608,1050,MTN,0.0
+Switzerland/Morgins VS,46.2415,6.850589,1380,MOG,0.0
+Switzerland/Osterfingen,47.656878,8.490242,410,OST,0.0
+Switzerland/Rorschach,47.472492,9.494931,450,ROR,0.0
+Switzerland/Oberlangenegg,46.808222,7.716267,910,OLG,0.0
+Switzerland/Olivone,46.527333,8.932936,894,OVO,0.0
+Switzerland/Les Rangiers,47.381992,7.215775,865,RGS,0.0
+Switzerland/Romanshorn,47.563608,9.376172,405,RON,0.0
+Switzerland/Hallau,47.698183,8.457489,430,HLU,0.0
+"Switzerland/Stein, AR II",47.381969,9.348772,825,PST,0.0
+Switzerland/Azmoos,47.076869,9.479753,480,AZM,0.0
+Switzerland/Chardonne,46.474036,6.835272,500,CDO,0.0
+Switzerland/Birmensdorf,47.342472,8.444342,500,BID,0.0
+Switzerland/Worb BE,46.924433,7.577772,600,WOR,0.0
+Switzerland/Gundetswil,47.536489,8.819919,460,GUD,0.0
+Switzerland/Scuol,46.794394,10.296356,1240,SCL,0.0
+Switzerland/Sagno TI,45.857811,9.033789,670,SGO,0.0
+Switzerland/Blonay,46.464014,6.891869,600,BLO,0.0
+Switzerland/Estavayer-le-Lac,46.841619,6.848706,450,ELA,0.0
+Switzerland/Comprovasco / Motto,46.442531,8.950197,500,MOT,0.0
+Switzerland/Bellelay,47.265314,7.165786,930,BEL,0.0
+Switzerland/Locarno-Monti,46.172556,8.787417,370,LOM,0.0
+Switzerland/Frauenfeld,47.560647,8.887883,405,FFE,0.0
+Switzerland/Hard b. Weinfelden,47.567569,9.125747,450,HBW,0.0
+Switzerland/Höfen,46.717125,7.569428,720,HOF,0.0
+Switzerland/Lanterswil,47.514847,9.098194,570,LAW,0.0
+"Switzerland/Raperswilen, TG",47.632486,9.048642,595,RAW,0.0
+Switzerland/Silenen,46.782531,8.669625,510,SLN,0.0
+Switzerland/Visp,46.293494,7.892842,650,VIP,0.0
+"Switzerland/Wil, SG",47.461458,9.056733,600,WIL,0.0
+Switzerland/Wolhusen,47.064342,8.071028,580,WOL,0.0
+Switzerland/Wengen,46.603731,7.921556,1300,WEG,0.0
+Switzerland/Wetzikon,47.320664,8.814333,555,WEK,0.0
+Switzerland/Chaumont,47.049108,6.978031,1150,CHT,0.0
+Switzerland/Le SÈpey,46.365406,7.065819,1265,DIL,4.1275244624380605
+Switzerland/La BrÈvine,46.982014,6.599133,1050,BVI,0.0
+Switzerland/Dornach,47.481642,7.611114,300,DOR,0.0
+Switzerland/Sta. Maria (Val Mustair),46.603092,10.421956,1390,STM,0.0
+Switzerland/Buchs,47.158028,9.469656,450,BUH,0.0
+Switzerland/Wildhaus,47.205022,9.352617,1100,WIH,0.0
+Switzerland/Boudry,46.949492,6.834386,450,BOY,0.0
+Switzerland/Grellingen,47.441186,7.597728,350,GLI,0.0
+Switzerland/Gstaad,46.438214,7.269478,1100,GST,7.675295563851285
+Switzerland/Therwil,47.499697,7.558086,310,THE,0.0
+Switzerland/Hochdorf,47.166514,8.28935,490,HOC,0.0
+Switzerland/Seewil,47.048228,7.409689,560,SEL,0.0
+Switzerland/Unterseen,46.684958,7.854311,565,UNT,1.5461051551559397
+Switzerland/Jegenstorf II,47.049108,7.507072,525,JET,0.0
+Switzerland/Rancate,45.870208,8.967242,353,RAC,0.0
+Switzerland/Alchenflüh ,47.079619,7.5848,513,ALC,0.0
+Switzerland/Langnau i.E.,46.939633,7.806425,744,LAG,0.0
+Switzerland/Neuch‚tel,47.000444,6.935714,550,NEC,0.0
+Switzerland/Ballens,46.554378,6.374472,700,BAE,0.0
+Switzerland/Osogna,46.311967,8.987064,276,OSO,0.0
+Switzerland/Ried / Frutigen,46.570078,7.619381,1090,RFR,0.0
+Switzerland/Faido,46.477881,8.800878,715,FDO,0.0
+Switzerland/Payerne,46.811581,6.942469,490,PAY,0.0
+"Switzerland/Reinach, BL",47.493131,7.589494,303,RCH,0.0
+Switzerland/Mugena,46.046497,8.888964,784,MGN,0.0
+Switzerland/Echandens,46.537211,6.543094,422,ECD,0.0
+Switzerland/Mellingen,47.420981,8.273286,356,MIG,0.0
+Switzerland/St. Gallen / Winkeln,47.403389,9.326614,655,PST,2.913581954993507
+Switzerland/Kandersteg,46.495636,7.671325,1175,KAN,0.0
